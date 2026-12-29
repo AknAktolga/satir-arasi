@@ -1,0 +1,240 @@
+id: fisherman
+title: The Fisherman and His Wife
+tr: Balıkçı ve Karısı
+level: A2
+author: Grimm Kardeşler
+kind: Uyarlama
+about: Fakir bir balıkçı konuşan bir balık yakalar. Karısının istekleri ise hiç bitmez.
+names: Peter, Anna
+---
+## The Little Hut | Küçük Kulübe
+Once upon a time, a fisherman lived near the sea with his wife. | Bir zamanlar bir balıkçı, karısıyla birlikte denizin yakınında yaşarmış. | once upon a time=bir zamanlar
+His name was Peter, and her name was Anna. | Adamın adı Peter, kadının adı Anna'ymış.
+They were very poor. | Çok fakirlermiş.
+They lived in a small, dirty hut with one room. | Tek odalı, küçük ve kirli bir kulübede yaşarlarmış.
+The roof was old, and the rain came in every winter. | Çatı eskiymiş ve her kış içeri yağmur girermiş. | came in=içeri girerdi
+
+Every morning, Peter got up early and went to the sea. | Peter her sabah erken kalkıp denize gidermiş. | got up=kalktı
+He sat on a rock and fished all day. | Bir kayanın üstüne oturur, bütün gün balık tutarmış. | fished=balık tuttu; all day=bütün gün
+Sometimes he caught two or three fish. | Bazen iki üç balık yakalarmış.
+Sometimes he caught nothing, and they went to bed hungry. | Bazen hiçbir şey yakalayamaz, aç yatarlarmış. | went to bed=yattılar
+But Peter was not an unhappy man. | Ama Peter mutsuz bir adam değilmiş.
+He loved the sound of the water and the smell of the salt. | Suyun sesini ve tuzun kokusunu severmiş.
+
+Anna did not love these things. | Anna bunları sevmezmiş.
+"Look at our house," she often said. | "Evimize bak," dermiş sık sık. | look at=bakmak
+"The walls are wet, the floor is cold, and I am tired of it." | "Duvarlar ıslak, yer soğuk ve ben bundan bıktım." | tired of=bıkmış
+Peter never knew what to say. | Peter ne diyeceğini hiç bilemezmiş. | what to say=ne diyeceğini
+So he usually said nothing and went back to the sea. | Bu yüzden genellikle bir şey demez, denize geri dönermiş. | went back=geri döndü
+
+## The Golden Fish | Altın Balık
+One day, the sea was quiet and very clear. | Bir gün deniz sakin ve çok berrakmış. | one day=bir gün; clear=berrak
+Peter could see the stones at the bottom. | Peter dipteki taşları görebiliyormuş. | at the bottom=dipte
+He waited for a long time, but no fish came. | Uzun süre beklemiş ama hiç balık gelmemiş. | for a long time=uzun süre
+Then, suddenly, something heavy pulled the line. | Sonra birden ağır bir şey oltayı çekmiş. | line=olta ipi
+Peter stood up and pulled with both hands. | Peter ayağa kalkıp iki eliyle çekmiş. | stood up=ayağa kalktı
+The line went down, deep into the water, but he did not stop. | Olta suyun derinine inmiş ama Peter bırakmamış. | line=olta ipi; went down=aşağı indi
+At last, a big golden fish came out of the sea. | Sonunda denizden büyük, altın renkli bir balık çıkmış. | at last=sonunda; came out of=içinden çıktı
+It was more beautiful than any fish in the world. | Dünyadaki bütün balıklardan daha güzelmiş. | more beautiful than=-den daha güzel; any=herhangi bir
+
+Then the fish opened its mouth and spoke. | Derken balık ağzını açıp konuşmuş.
+"Please listen to me, fisherman," it said. | "Lütfen beni dinle, balıkçı," demiş. | listen to=dinlemek
+"I am not a real fish. | "Ben gerçek bir balık değilim.
+I am a prince, and a witch changed me into a fish." | Ben bir prensim ve bir cadı beni balığa dönüştürdü." | changed ... into=-e dönüştürdü
+"Please don't kill me. | "Lütfen beni öldürme.
+I won't taste good, and you won't be happy. | Tadım güzel olmaz, sen de mutlu olmazsın. | taste good=tadı güzel olmak
+Put me back into the water and let me go." | Beni suya geri koy ve bırak gideyim." | put ... back=geri koymak; let me go=bırak gideyim
+
+Peter was very surprised, but he was a kind man. | Peter çok şaşırmış ama iyi kalpli bir adammış. | kind=iyi kalpli
+"You don't need to say so many words," he answered. | "Bu kadar çok söz söylemene gerek yok," diye cevap vermiş. | don't need to=gerek yok; so many=bu kadar çok
+"I don't want to eat a fish that can talk!" | "Konuşabilen bir balığı yemek istemem!"
+He put the fish back into the clear water. | Balığı berrak suya geri bırakmış. | put ... back=geri koydu; clear=berrak
+The fish swam down to the bottom and left a thin red line behind it. | Balık dibe doğru yüzmüş, arkasında ince kırmızı bir çizgi bırakmış. | left ... behind=arkasında bıraktı; line=çizgi
+Then Peter got up and went home to his wife. | Sonra Peter kalkıp eve, karısının yanına gitmiş. | got up=kalktı; went home=eve gitti
+
+"Did you catch anything today?" asked Anna. | "Bugün bir şey yakaladın mı?" diye sormuş Anna.
+"No," said Peter. | "Hayır," demiş Peter.
+"I caught one fish, but it was a prince, so I let it go." | "Bir balık yakaladım ama prensmiş, ben de bıraktım gitti." | let it go=onu bıraktım
+Anna put down her spoon and looked at him. | Anna kaşığını bırakıp ona bakmış. | put down=elinden bıraktı; looked at=baktı
+"And what did you ask for?" | "Peki ondan ne istedin?" | ask for=istemek
+"Nothing," said her husband. | "Hiçbir şey," demiş kocası.
+"What could I ask for?" | "Ne isteyebilirdim ki?" | ask for=istemek
+
+"Oh, Peter!" she cried. | "Ah, Peter!" diye haykırmış Anna. | cried=haykırdı
+"We live in this terrible hut, and you ask for nothing! | "Biz bu berbat kulübede yaşıyoruz, sen hiçbir şey istemiyorsun! | ask for=istemek
+Go back and call the fish. | Geri dön ve balığı çağır. | go back=geri dönmek; call=çağırmak
+Tell it that we want a nice little house. | Ona güzel, küçük bir ev istediğimizi söyle.
+It will give us one, because you saved its life." | Bize bir tane verir, çünkü onun hayatını kurtardın." | one=bir tane
+Peter did not want to go, but he did not want to fight with his wife. | Peter gitmek istemiyormuş ama karısıyla kavga etmek de istemiyormuş. | fight=kavga etmek
+So he walked back to the sea. | Böylece denize geri yürümüş. | walked back=geri yürüdü
+
+## The First Wish | İlk Dilek
+When he arrived, the water was not clear any more. | Oraya vardığında su artık berrak değilmiş. | clear=berrak; any more=artık
+It was green and yellow. | Yeşil ve sarıymış.
+Peter stood on the rock and called: | Peter kayanın üstünde durup seslenmiş: | called=seslendi
+"Fish, golden fish, come here to me! | "Balık, altın balık, gel yanıma!
+My wife wants something from the sea." | Karım denizden bir şey istiyor."
+
+The fish came up and put its head out of the water. | Balık yukarı çıkıp başını sudan uzatmış. | came up=yukarı çıktı; put ... out of=dışarı uzattı
+"Well, what does she want?" it asked. | "Peki, ne istiyor?" diye sormuş. | well=peki
+"She says that I should ask you for something," said Peter. | "Senden bir şey istemem gerektiğini söylüyor," demiş Peter. | ask ... for=-den istemek
+"She doesn't want to live in the hut any longer. | "Artık kulübede yaşamak istemiyor. | any longer=artık
+She would like to have a nice little house." | Güzel, küçük bir evi olsun istiyor." | would like=istemek
+"Go home," said the fish. | "Evine git," demiş balık. | go home=eve gitmek
+"She has it already." | "Ona şimdiden sahip."
+
+Peter went home, and the hut was not there. | Peter eve gitmiş, kulübe yerinde yokmuş. | went home=eve gitti
+In its place there was a pretty white house with a red door. | Yerinde kırmızı kapılı, şirin, beyaz bir ev varmış. | in its place=onun yerinde; pretty=şirin
+Anna was sitting on a bench in front of it. | Anna evin önünde bir bankta oturuyormuş. | in front of=önünde
+She took his hand and said, "Come in and look!" | Elini tutup "İçeri gel de bak!" demiş. | come in=içeri gel
+There was a living room, a bedroom, and a kitchen. | Bir oturma odası, bir yatak odası ve bir mutfak varmış. | living room=oturma odası; there was=vardı
+There were new plates and cups on the table. | Masanın üstünde yeni tabaklar ve fincanlar varmış. | there were=vardı
+Behind the house, there was a small garden with apple trees, flowers, and ten chickens. | Evin arkasında elma ağaçları, çiçekler ve on tavuk olan küçük bir bahçe varmış. | there was=vardı
+
+"Isn't this nice?" said Anna. | "Güzel değil mi?" demiş Anna.
+"Yes," said Peter, "it is beautiful. | "Evet," demiş Peter, "çok güzel.
+Now we can live happily here." | Artık burada mutlu yaşayabiliriz."
+"We will think about that," said his wife. | "Onu düşünürüz," demiş karısı. | think about=hakkında düşünmek
+Then they ate a good dinner and went to bed. | Sonra güzel bir akşam yemeği yiyip yatmışlar. | went to bed=yattılar
+
+## The Castle | Şato
+Everything was fine for one or two weeks. | Bir iki hafta her şey yolundaymış. | fine=yolunda
+Then Anna began to walk around the house with an angry face. | Sonra Anna evin içinde kızgın bir yüzle dolaşmaya başlamış. | walk around=dolaşmak
+"Listen, husband," she said one morning. | "Dinle kocacığım," demiş bir sabah.
+"This house is too small for us, and the garden is tiny. | "Bu ev bize çok küçük, bahçe de minicik. | too=fazla, gereğinden çok
+The fish can give us a bigger house. | Balık bize daha büyük bir ev verebilir.
+I want to live in a great stone castle. | Taştan, büyük bir şatoda yaşamak istiyorum. | great=büyük
+Go and tell the fish." | Git, balığa söyle."
+
+"But why, my dear?" asked Peter. | "Ama neden, canım?" diye sormuş Peter. | my dear=canım
+"This house is good enough for two people." | "Bu ev iki kişi için yeterince iyi."
+"Good enough is not good," she answered. | "Yeterince iyi, iyi demek değildir," diye cevap vermiş.
+"It is easy for the fish, so go!" | "Balık için kolay, hadi git!"
+Peter's heart was heavy, and he did not want to go. | Peter'ın içi sıkılmış, gitmek istememiş. | heart was heavy=içi sıkıntılıydı
+"This is not right," he said to himself. | "Bu doğru değil," demiş kendi kendine. | said to himself=kendi kendine dedi; right=doğru
+But he went. | Ama gitmiş.
+
+Now the water was dark blue and grey, but it was still quiet. | Su şimdi lacivert ve griymiş ama hâlâ sakinmiş. | dark blue=lacivert; still=hâlâ
+Peter called the fish, and it came. | Peter balığı çağırmış, o da gelmiş. | called=çağırdı
+"What does she want now?" asked the fish. | "Şimdi ne istiyor?" diye sormuş balık.
+"She wants to live in a stone castle," said Peter, and he looked at his feet. | "Taş bir şatoda yaşamak istiyor," demiş Peter ve ayaklarına bakmış. | looked at=baktı
+"Go home. She is standing at the door." | "Evine git. Kapıda duruyor." | go home=eve gitmek; at the door=kapıda
+
+Peter walked home and saw a huge castle on the hill. | Peter eve yürümüş ve tepede kocaman bir şato görmüş. | walked home=eve yürüdü
+Anna was standing on the steps, and she was smiling. | Anna merdivenlerde duruyor, gülümsüyormuş. | steps=basamaklar
+Inside, the floors were made of white stone, and there were servants everywhere. | İçeride yerler beyaz taştanmış ve her yerde hizmetçiler varmış. | made of=-den yapılmış; there were=vardı
+Golden chairs stood around long tables, and the tables were full of food and wine. | Uzun masaların çevresinde altın sandalyeler varmış, masalar yemek ve şarapla doluymuş. | stood=duruyordu; full of=ile dolu
+Outside, there was a great park with horses, cows, and hundreds of birds. | Dışarıda atların, ineklerin ve yüzlerce kuşun olduğu büyük bir park varmış. | there was=vardı; great=büyük; hundreds of=yüzlerce
+"Now," said Peter, "this must be enough." | "Artık," demiş Peter, "bu kadarı yetmeli." | must be=olmalı
+"Maybe," said Anna. | "Belki," demiş Anna.
+"First, let's sleep." | "Önce uyuyalım." | let's=hadi
+
+## The King | Kral
+The next morning, Anna woke up first. | Ertesi sabah önce Anna uyanmış. | the next morning=ertesi sabah; woke up=uyandı
+From her window, she could see fields, rivers, and villages. | Penceresinden tarlaları, nehirleri ve köyleri görebiliyormuş.
+She pushed Peter's arm and said, "Husband, get up and look out of the window! | Peter'ın kolunu dürtüp "Kocacığım, kalk da pencereden bak!" demiş. | get up=kalkmak; look out of=-den dışarı bakmak; pushed=itti, dürttü
+Couldn't we be king of all this land? | "Bütün bu toprakların kralı olamaz mıyız? | land=toprak, ülke
+Go to the fish and say that we want to be king." | Balığa git ve kral olmak istediğimizi söyle."
+"But I don't want to be king!" said Peter. | "Ama ben kral olmak istemiyorum!" demiş Peter.
+"If you don't want to be king, then I will be king," she answered. | "Sen kral olmak istemiyorsan ben olurum," diye cevap vermiş.
+
+"Oh, wife, I can't ask it for that." | "Ah karıcığım, ondan bunu isteyemem." | ask ... for=-den istemek
+"Why not? | "Neden olmasın? | why not=neden olmasın
+Go now, because I must be king!" | Hemen git, çünkü kral olmam gerek!"
+So Peter went, and he was very sad. | Böylece Peter gitmiş, çok üzgünmüş.
+This time, the sea was black and grey, and it smelled bad. | Bu sefer deniz siyah ve griymiş, kötü kokuyormuş. | this time=bu sefer; smelled bad=kötü koktu
+"Fish, golden fish, come here to me! | "Balık, altın balık, gel yanıma!
+My wife wants something from the sea." | Karım denizden bir şey istiyor."
+"What does she want now?" asked the fish. | "Şimdi ne istiyor?" diye sormuş balık.
+"She wants to be king," said Peter quietly. | "Kral olmak istiyor," demiş Peter kısık sesle.
+"Go home. She is king already." | "Evine git. Şimdiden kral oldu." | go home=eve gitmek
+
+When Peter came home, the castle was much bigger and had a high tower. | Peter eve döndüğünde şato çok daha büyükmüş ve yüksek bir kulesi varmış. | came home=eve geldi; much bigger=çok daha büyük
+Soldiers stood in front of the gate, and he heard drums and trumpets. | Kapının önünde askerler duruyormuş; Peter davul ve trompet sesleri duymuş. | in front of=önünde
+His wife was sitting on a high golden chair, with a crown on her head. | Karısı başında bir taçla, yüksek, altın bir koltukta oturuyormuş. | chair=koltuk
+On each side of her stood six young women in a line. | İki yanında altışar genç kadın sıra hâlinde duruyormuş. | on each side of=her iki yanında; in a line=sıra hâlinde
+Peter looked at her for a while. | Peter ona bir süre bakmış. | looked at=baktı; for a while=bir süre
+"So, wife, are you king now?" | "Demek şimdi kral oldun, ha karıcığım?" | so=demek
+"Yes," she said, "now I am king." | "Evet," demiş, "artık kralım."
+"That is good," said Peter. | "Bu iyi," demiş Peter.
+"Now we don't need to ask for anything else." | "Artık başka bir şey istememize gerek yok." | don't need to=gerek yok; ask for=istemek; anything else=başka bir şey
+
+"No, husband," said Anna, and she could not sit still. | "Hayır kocacığım," demiş Anna, yerinde duramıyormuş. | sit still=kıpırdamadan oturmak
+"The days are long here, and I am already bored. | "Burada günler uzun ve ben şimdiden sıkıldım. | bored=sıkılmış
+I am king, but now I want to be emperor." | Kralım ama şimdi imparator olmak istiyorum."
+"Wife, the fish cannot do that! | "Karıcığım, balık bunu yapamaz!
+There is only one emperor in the whole country." | Koca ülkede yalnızca bir imparator var." | there is=var
+"I am the king, and you are only my husband. | "Ben kralım, sen yalnızca benim kocamsın.
+Go immediately!" | Hemen git!"
+
+## The Emperor | İmparator
+Peter had to go, but he was afraid. | Peter gitmek zorundaymış ama korkuyormuş. | had to=zorundaydı
+"This will not end well," he thought. | "Bunun sonu iyi olmayacak," diye düşünmüş. | end well=iyi bitmek
+"The fish will get tired of us." | "Balık bizden bıkacak." | get tired of=-den bıkmak
+The sea was black and thick, and a strong wind was blowing over it. | Deniz siyah ve koyuymuş, üstünde güçlü bir rüzgâr esiyormuş. | thick=koyu, yoğun
+White waves hit the rock again and again. | Beyaz dalgalar tekrar tekrar kayaya vuruyormuş. | again and again=tekrar tekrar
+"Oh, fish," Peter shouted, "my wife wants to be emperor!" | "Ah balık," diye bağırmış Peter, "karım imparator olmak istiyor!"
+"Go home," said the fish. "She is emperor already." | "Evine git," demiş balık. "Şimdiden imparator oldu." | go home=eve gitmek
+
+At home, everything was made of gold. | Evde her şey altındanmış. | at home=evde; made of=-den yapılmış
+Anna was sitting on a chair that was as high as a house. | Anna bir ev kadar yüksek bir koltukta oturuyormuş. | as high as=kadar yüksek; chair=koltuk
+Her crown was so heavy that she could not move her head easily. | Tacı o kadar ağırmış ki başını kolayca oynatamıyormuş. | so ... that=o kadar ... ki
+Kings and princes were waiting in front of her, and nobody was speaking. | Krallar ve prensler önünde bekliyor, kimse konuşmuyormuş. | in front of=önünde
+Peter went near and said, "Wife, are you emperor now?" | Peter yaklaşıp "Karıcığım, şimdi imparator mu oldun?" demiş. | went near=yaklaştı
+"Yes, I am emperor." | "Evet, imparatorum."
+"Then be happy with it," he said. | "O zaman bununla mutlu ol," demiş. | happy with=-den memnun
+"There is nothing higher than an emperor." | "İmparatordan yüksek bir şey yoktur." | there is nothing=hiçbir şey yok
+
+Anna did not answer. | Anna cevap vermemiş.
+She sat there like a piece of wood and looked into the distance. | Orada bir odun parçası gibi oturup uzaklara bakmış. | a piece of=bir parça; like=gibi; into the distance=uzaklara
+That night, Peter slept deeply, because he was very tired. | O gece Peter derin uyumuş, çünkü çok yorgunmuş.
+But Anna could not sleep at all. | Ama Anna hiç uyuyamamış. | at all=hiç
+She turned from one side to the other and thought, "What else can I be?" | Bir o yana bir bu yana dönüp "Başka ne olabilirim?" diye düşünmüş. | from one side to the other=bir o yana bir bu yana; what else=başka ne
+
+## The Sun and the Moon | Güneş ve Ay
+At last, the sky became red, and the sun began to rise. | Sonunda gökyüzü kızarmış ve güneş doğmaya başlamış. | at last=sonunda; rise=doğmak
+Anna sat up in bed and watched it. | Anna yatakta doğrulup onu izlemiş. | sat up=doğruldu
+"The sun didn't ask me," she thought. | "Güneş bana sormadı," diye düşünmüş.
+"It comes up without my order. | "Benim emrim olmadan doğuyor. | comes up=doğuyor; order=emir
+Why can't I tell the sun and the moon to rise?" | Neden güneşe ve aya doğmalarını emredemiyorum?" | tell=söylemek, emretmek; rise=doğmak
+She pushed her husband hard and shouted, "Wake up! | Kocasını sertçe dürtüp bağırmış: "Uyan! | wake up=uyanmak; hard=sertçe; pushed=dürttü
+Go to the fish and tell it that I want to control the sun and the moon!" | Balığa git ve güneşle ayı yönetmek istediğimi söyle!"
+
+Peter was so frightened that he fell out of bed. | Peter o kadar korkmuş ki yataktan düşmüş. | so ... that=o kadar ... ki; fell out of=-den düştü
+"What did you say, wife?" | "Ne dedin karıcığım?"
+"If I can't make the sun rise, I will never have a quiet hour again." | "Güneşi doğduramazsam bir daha asla huzurlu bir saatim olmayacak." | make the sun rise=güneşi doğdurmak; quiet=huzurlu
+"Please, Anna," he said, and he went down on his knees. | "Lütfen Anna," demiş ve dizlerinin üstüne çökmüş. | went down on his knees=diz çöktü
+"The fish cannot do that. | "Balık bunu yapamaz.
+Be happy, and stay emperor." | Mutlu ol ve imparator olarak kal."
+Her eyes became wild, and she screamed, "I can't wait any longer! Go!" | Gözleri dönmüş ve "Daha fazla bekleyemem! Git!" diye çığlık atmış. | became wild=çılgına döndü; any longer=daha fazla
+
+Peter put on his clothes and ran out like a madman. | Peter giysilerini giyip deli gibi dışarı koşmuş. | put on=giydi; ran out=dışarı koştu; like=gibi
+Outside, there was a terrible storm. | Dışarıda korkunç bir fırtına varmış. | there was=vardı
+Trees and houses were falling, and rocks were rolling into the sea. | Ağaçlar ve evler devriliyor, kayalar denize yuvarlanıyormuş. | falling=devriliyor
+The sky was completely black, and the waves were as high as mountains. | Gökyüzü kapkaraymış, dalgalar dağlar kadar yüksekmiş. | as high as=kadar yüksek; completely black=kapkara
+Peter shouted, but he could not hear his own voice: | Peter bağırmış ama kendi sesini duyamıyormuş: | his own=kendi
+"Fish, golden fish, come here to me! | "Balık, altın balık, gel yanıma!
+My wife wants something from the sea." | Karım denizden bir şey istiyor."
+
+"Well, what does she want now?" asked the fish. | "Peki, şimdi ne istiyor?" diye sormuş balık. | well=peki
+"Oh," said Peter, "she wants to control the sun and the moon." | "Ah," demiş Peter, "güneşi ve ayı yönetmek istiyor."
+The fish looked at him for a moment. | Balık ona bir an bakmış. | looked at=baktı; for a moment=bir an
+"Go home," it said. | "Evine git," demiş. | go home=eve gitmek
+"She is sitting in the old hut again." | "Yine eski kulübede oturuyor."
+
+## The Quiet Sea | Sakin Deniz
+Then the storm stopped, and the sun came out. | Sonra fırtına durmuş ve güneş çıkmış. | came out=çıktı
+The sea was quiet and clear again. | Deniz yine sakin ve berrakmış. | clear=berrak
+Peter walked home slowly, and he did not see a castle or any soldiers. | Peter yavaş yavaş eve yürümüş, ne şato ne de asker görmüş. | walked home=eve yürüdü
+He saw the little hut with the old roof. | Eski çatılı küçük kulübeyi görmüş.
+Anna was sitting at the door in her old dress. | Anna eski elbisesiyle kapıda oturuyormuş. | at the door=kapıda
+She did not shout, and she did not cry. | Ne bağırıyor ne de ağlıyormuş.
+For a long time, they sat together and said nothing. | Uzun süre birlikte oturup hiçbir şey söylememişler. | for a long time=uzun süre
+
+"I had everything," Anna said at last, "but I only saw the things that I didn't have." | "Her şeyim vardı," demiş Anna sonunda, "ama ben yalnızca sahip olmadıklarımı gördüm." | at last=sonunda
+Peter looked at the water. | Peter suya bakmış. | looked at=baktı
+"Tomorrow, I will mend the roof," he said. | "Yarın çatıyı onaracağım," demiş.
+"And I will help you," she answered. | "Ben de sana yardım ederim," diye cevap vermiş.
+The next day, Peter went fishing, and he caught three small fish. | Ertesi gün Peter balığa gitmiş ve üç küçük balık yakalamış. | the next day=ertesi gün; went fishing=balığa gitti
+None of them could talk. | Hiçbiri konuşamıyormuş. | none of them=hiçbiri
+They cooked them over the fire, and that evening nobody asked for more. | Onları ateşte pişirmişler ve o akşam kimse daha fazlasını istememiş. | asked for=istedi; more=daha fazlası

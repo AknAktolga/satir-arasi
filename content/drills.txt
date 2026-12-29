@@ -1,0 +1,269 @@
+id: d001
+type: drill
+title: A Normal Day
+tr: Sıradan Bir Gün
+level: A2
+focus: Geniş zaman
+note: Her zaman ya da düzenli yaptığın şeyler için geniş zaman kullanılır. He, she ve it ile fiile -s gelir: I work, she works. Olumsuzda don't / doesn't kullanılır ve fiil yalın kalır.
+names: Emma
+---
+I get up at seven o'clock every morning. | Her sabah saat yedide kalkarım. | get up=kalkmak
+I drink a glass of water, and then I make coffee. | Bir bardak su içerim, sonra kahve yaparım.
+My sister Emma doesn't drink coffee. | Kız kardeşim Emma kahve içmez.
+She prefers tea, and she always drinks it by the window. | O çayı tercih eder ve onu hep pencerenin yanında içer. | by=yanında
+We don't talk much in the morning. | Sabahları pek konuşmayız.
+I leave home at eight, and I walk to the station. | Sekizde evden çıkarım ve istasyona yürürüm. | leave home=evden çıkmak
+The train usually comes on time, but sometimes it is late. | Tren genellikle vaktinde gelir ama bazen gecikir. | on time=vaktinde
+I work in a small office near the river. | Nehrin yakınında küçük bir ofiste çalışırım.
+Emma works at a hospital, so her days are longer than mine. | Emma hastanede çalışır, bu yüzden onun günleri benimkinden uzundur.
+She helps many people, and she never complains. | Birçok insana yardım eder ve hiç şikâyet etmez.
+
+In the evening, we cook together. | Akşamları birlikte yemek yaparız. | in the evening=akşamleyin
+I cut the vegetables, and she makes the soup. | Ben sebzeleri keserim, o çorbayı yapar.
+We don't watch television while we eat. | Yemek yerken televizyon izlemeyiz.
+We ask each other one question: "What was good today?" | Birbirimize tek bir soru sorarız: "Bugün güzel olan neydi?" | each other=birbirimize
+It is a small habit, but it changes the whole day. | Küçük bir alışkanlıktır ama bütün günü değiştirir.
+Do you have a habit like that? | Senin de böyle bir alışkanlığın var mı? | like that=öyle, onun gibi
+===
+id: d002
+type: drill
+title: At the Café
+tr: Kafede
+level: A2
+focus: Bir şey istemek
+note: "I want" kaba gelebilir. Bunun yerine I'd like, Can I have ve Could I get kullan. Sona please eklemek cümleyi daha da yumuşatır.
+---
+Good morning! Can I have a coffee, please? | Günaydın! Bir kahve alabilir miyim, lütfen? | good morning=günaydın; can i have=alabilir miyim
+I'd like a large one, with a little milk. | Büyük boy istiyorum, biraz sütlü. | i'd like=istiyorum (kibar); one=olan (kahve yerine); a little=biraz
+Could I have some sugar, too? | Biraz da şeker alabilir miyim? | could i have=alabilir miyim (kibar)
+Thank you. That's very kind of you. | Teşekkür ederim. Çok naziksiniz. | thank you=teşekkür ederim; kind of you=naziksiniz
+I'd also like something to eat. | Yiyecek bir şey de istiyorum. | i'd ... like=istiyorum (kibar); something to eat=yiyecek bir şey
+What do you have today? | Bugün neleriniz var?
+Can I see the menu, please? | Menüyü görebilir miyim, lütfen?
+The apple cake looks good. | Elmalı kek güzel görünüyor.
+Could I get a small piece of that? | Ondan küçük bir dilim alabilir miyim? | could i get=alabilir miyim; piece of=dilim, parça
+
+Excuse me, could you help me? | Affedersiniz, bana yardım edebilir misiniz? | excuse me=affedersiniz; could you=-ebilir misiniz (kibar)
+Could you bring me another spoon, please? | Bana bir kaşık daha getirebilir misiniz, lütfen? | could you=-ebilir misiniz (kibar); another=bir ... daha
+Can we sit near the window? | Pencerenin yanına oturabilir miyiz?
+It's a little cold here. Could you close the door? | Burası biraz soğuk. Kapıyı kapatabilir misiniz? | a little=biraz; could you=-ebilir misiniz (kibar)
+Thank you, that's much better. | Teşekkürler, şimdi çok daha iyi. | thank you=teşekkür ederim; much better=çok daha iyi
+
+Can I pay by card? | Kartla ödeyebilir miyim? | by card=kartla
+Could I have the bill, please? | Hesabı alabilir miyim, lütfen? | could i have=alabilir miyim (kibar); bill=hesap
+Everything was very good. Have a nice day! | Her şey çok güzeldi. İyi günler! | have a nice day=iyi günler
+===
+id: d003
+type: drill
+title: The Lost Key
+tr: Kayıp Anahtar
+level: A2
+focus: Geçmiş zaman
+note: Bitmiş olaylar için geçmiş zaman kullanılır. Düzenli fiiller -ed alır (walked). Sık kullanılanların çoğu düzensizdir (went, found, took). Olumsuzda didn't gelir ve fiil yalın kalır.
+---
+Last Friday, I came home late. | Geçen cuma eve geç geldim. | came home=eve geldim
+It was dark, and it rained all evening. | Hava karanlıktı ve bütün akşam yağmur yağdı. | all evening=bütün akşam
+I stood in front of my door and looked for my key. | Kapımın önünde durdum ve anahtarımı aradım. | in front of=önünde; looked for=aradım
+It wasn't in my pocket, and it wasn't in my bag. | Cebimde değildi, çantamda da değildi.
+I called my brother, but he didn't answer. | Erkek kardeşimi aradım ama açmadı. | called=aradı (telefonla)
+Then I remembered the café. | Sonra kafeyi hatırladım.
+I ate lunch there at noon, and I put my things on the table. | Öğlen orada yemek yemiş, eşyalarımı masaya koymuştum. | at noon=öğlen
+So I walked back in the rain. | Bunun üzerine yağmurda geri yürüdüm. | walked back=geri yürüdüm
+
+The café was closed, but I saw a light inside. | Kafe kapalıydı ama içeride bir ışık gördüm. | closed=kapalı
+I knocked, and an old man opened the door. | Kapıyı çaldım ve yaşlı bir adam açtı.
+"Did you find a key today?" I asked. | "Bugün bir anahtar buldunuz mu?" diye sordum.
+He smiled and took a small box from the desk. | Gülümsedi ve masadan küçük bir kutu aldı.
+He had eleven keys in it! | İçinde on bir anahtar vardı!
+"People forget everything here," he said. | "İnsanlar burada her şeyi unutuyor," dedi.
+I found my key and thanked him. | Anahtarımı buldum ve ona teşekkür ettim.
+He didn't let me go immediately. | Hemen gitmeme izin vermedi. | let me go=gitmeme izin vermek
+He made me a cup of hot tea first. | Önce bana bir fincan sıcak çay yaptı. | a cup of=bir fincan
+I lost a key that day, but I found a friend. | O gün bir anahtar kaybettim ama bir dost buldum.
+===
+id: d004
+type: drill
+title: Plans for Saturday
+tr: Cumartesi Planları
+level: A2
+focus: Gelecek: going to ve will
+note: Önceden verdiğin kararlarda "going to" kullan: I'm going to visit. O an karar verdiğinde, söz verirken ya da tahminde "will" kullan: I'll help you.
+names: Tom
+---
+This Saturday, I'm going to visit my grandmother. | Bu cumartesi büyükannemi ziyaret edeceğim. | going to=-ecek (planlanmış)
+She lives in a small village by the lake. | Göl kıyısındaki küçük bir köyde yaşıyor. | by=kıyısında
+I'm going to take the early bus, because I want to have breakfast with her. | Erken otobüse bineceğim, çünkü onunla kahvaltı etmek istiyorum. | going to=-ecek (planlanmış); take the ... bus=otobüse binmek; have breakfast=kahvaltı etmek
+We're going to make bread together. | Birlikte ekmek yapacağız. | going to=-ecek (planlanmış)
+She isn't going to use a recipe. | Tarif kullanmayacak. | going to=-ecek (planlanmış)
+She never does. | Hiç kullanmaz zaten.
+After lunch, we're going to walk around the lake. | Öğle yemeğinden sonra gölün çevresinde yürüyeceğiz. | going to=-ecek (planlanmış); walk around=çevresinde yürümek
+My brother Tom isn't going to come, because he has an exam on Monday. | Erkek kardeşim Tom gelmeyecek, çünkü pazartesi sınavı var. | going to=-ecek (planlanmış)
+
+I think the weather will be good. | Sanırım hava güzel olacak.
+If it rains, we'll stay at home and play cards. | Yağmur yağarsa evde kalıp kart oynarız. | at home=evde; play cards=kart oynamak
+She will probably win, as always. | Muhtemelen o kazanacak, her zamanki gibi. | as always=her zamanki gibi
+Will she ask me about my job? | Bana işimi soracak mı?
+Yes, she will, and I'll tell her everything. | Evet, soracak, ben de ona her şeyi anlatacağım.
+I won't look at my phone all day. | Bütün gün telefonuma bakmayacağım. | look at=bakmak; all day=bütün gün
+That's a promise. | Söz.
+Oh, you need fresh eggs? | Aa, taze yumurta mı lazım?
+No problem, I'll bring you some! | Sorun değil, sana getiririm! | no problem=sorun değil; some=biraz, birkaç tane
+===
+id: d005
+type: drill
+title: If I Had More Time
+tr: Daha Çok Zamanım Olsaydı
+level: B1
+focus: Would ile hayal kurmak
+note: Gerçek olmayan bir durumu hayal ederken "if + geçmiş zaman, would + fiil" kullanılır. Buradaki geçmiş zaman geçmişi değil, hayali anlatır: If I had time, I would read.
+---
+If I had more time, I would learn to play the piano. | Daha çok zamanım olsaydı piyano çalmayı öğrenirdim. | play the piano=piyano çalmak
+I wouldn't try to become famous. | Ünlü olmaya çalışmazdım.
+I would just play for myself in the evenings. | Sadece akşamları kendim için çalardım. | play=(çalgı) çalmak; just=sadece
+If I lived near the sea, I would swim every morning, even in winter. | Denize yakın yaşasaydım her sabah yüzerdim, kışın bile. | even in winter=kışın bile
+My friends would think I was crazy, but I wouldn't care. | Arkadaşlarım deli olduğumu düşünürdü ama umursamazdım.
+If money weren't a problem, I would work only four days a week. | Para sorun olmasaydı haftada yalnızca dört gün çalışırdım. | a week=haftada
+On the fifth day, I would teach children to read. | Beşinci gün çocuklara okumayı öğretirdim.
+
+What would you do if you could start again? | Baştan başlayabilseydin ne yapardın? | start again=yeniden başlamak
+Would you choose the same job? | Aynı işi mi seçerdin?
+Would you live in the same city? | Aynı şehirde mi yaşardın?
+I asked my father this question once. | Bir keresinde bu soruyu babama sordum. | once=bir keresinde
+He said, "I would change many small things, but I would marry your mother again." | "Pek çok küçük şeyi değiştirirdim," dedi, "ama annenle yine evlenirdim."
+
+It is easy to dream about a different life. | Başka bir hayat düşlemek kolaydır. | dream about=-i hayal etmek
+But then I ask myself a harder question. | Ama sonra kendime daha zor bir soru sorarım.
+If I really wanted these things, wouldn't I find ten minutes today? | Bunları gerçekten isteseydim, bugün on dakika bulmaz mıydım?
+===
+id: d006
+type: drill
+title: A Polite Problem
+tr: Kibar Bir Sorun
+level: B1
+focus: Kibarca rica etmek
+note: Would you mind'dan sonra fiil -ing alır: Would you mind closing the door? "Mind" sakınca görmek demektir; bu yüzden kabul ederken "No, not at all" denir. I was wondering if... en yumuşak rica biçimlerindendir.
+names: Baker
+---
+Hello, Mr. Baker. I'm your new neighbour from upstairs. | Merhaba Bay Baker. Ben üst kattaki yeni komşunuzum. | from upstairs=üst kattan
+I'm sorry to bother you so late. | Bu kadar geç rahatsız ettiğim için özür dilerim. | sorry to bother you=rahatsız ettiğim için özür dilerim
+I was wondering if you could help me with something. | Bir konuda bana yardım edebilir misiniz diye soracaktım. | i was wondering if=acaba ... mı diye soracaktım
+Would you mind turning the music down a little? | Müziğin sesini biraz kısmanızın sakıncası var mı? | would you mind=sakıncası var mı; turning ... down=sesini kısmak; a little=biraz
+I have to get up at five tomorrow. | Yarın beşte kalkmam gerekiyor. | have to=zorunda olmak; get up=kalkmak
+Oh, thank you. I really appreciate it. | Ah, teşekkür ederim. Gerçekten minnettarım. | thank you=teşekkür ederim; appreciate it=minnettar olmak
+
+Actually, could I ask you for one more favour? | Aslında sizden bir iyilik daha isteyebilir miyim? | ask ... for=-den istemek; one more=bir tane daha
+Would it be possible to borrow your ladder this weekend? | Bu hafta sonu merdiveninizi ödünç almam mümkün olur mu? | would it be possible=mümkün olur mu
+I would like to paint my kitchen, but I can't reach the ceiling. | Mutfağımı boyamak istiyorum ama tavana yetişemiyorum. | would like to=istemek (kibar)
+I would bring it back on Sunday evening. | Pazar akşamı geri getiririm. | bring ... back=geri getirmek
+If you need it yourself, please don't worry. | Size lazımsa lütfen dert etmeyin.
+I could ask someone else. | Başka birinden isteyebilirim. | someone else=başka biri
+
+By the way, would you like to come for dinner next week? | Bu arada, gelecek hafta yemeğe gelmek ister misiniz? | by the way=bu arada; would you like=ister misiniz; next week=gelecek hafta
+Do you mind if I cook something spicy? | Acılı bir şey pişirsem sizin için sorun olur mu? | do you mind if=... sakıncası var mı
+Great! Could you let me know which day suits you? | Harika! Hangi gün size uygun, bana haber verir misiniz? | let me know=bana haber vermek; suits=uygun geliyor; great=harika
+You're welcome, and good night! | Rica ederim, iyi geceler! | you're welcome=rica ederim; good night=iyi geceler
+===
+id: d007
+type: drill
+title: Have You Ever?
+tr: Hiç Yaptın mı?
+level: B1
+focus: Present perfect: deneyimler
+note: Ne zaman olduğu söylenmeyen deneyimlerde have/has + fiilin üçüncü hâli kullanılır: I have been to Italy. Zamanı söylersen geçmiş zamana dönersin: I went there in May.
+names: Italy, Rome, Spanish, Lisbon
+---
+I have visited nine countries, but I have never been to Italy. | Dokuz ülke gezdim ama İtalya'ya hiç gitmedim. | been to=-e gitmiş
+I have read books about Rome, and I have watched films about it. | Roma hakkında kitaplar okudum, filmler izledim.
+I have even learned to make fresh pasta. | Taze makarna yapmayı bile öğrendim.
+But I haven't bought a ticket yet. | Ama henüz bilet almadım. | yet=henüz
+Have you ever wanted something for so long that you became afraid of it? | Bir şeyi, ondan korkacak kadar uzun süre istediğin oldu mu hiç? | so long that=o kadar uzun ki; afraid of=-den korkan
+
+My friend is very different from me. | Arkadaşım benden çok farklıdır. | different from=-den farklı
+She has lived in five cities, and she has changed jobs seven times. | Beş şehirde yaşadı ve yedi kez iş değiştirdi.
+She has slept in airports, lost her passport, and missed many trains. | Havaalanlarında uyudu, pasaportunu kaybetti, bir sürü tren kaçırdı. | missed=kaçırdı
+She has never regretted it. | Hiç pişman olmadı.
+Last year, she moved to Lisbon without knowing anyone. | Geçen yıl kimseyi tanımadan Lizbon'a taşındı. | last year=geçen yıl
+Since then, she has made many friends. | O zamandan beri çok arkadaş edindi. | since then=o zamandan beri; made ... friends=arkadaş edindi
+
+"What have you done this year that scared you?" she asked me yesterday. | "Bu yıl seni korkutan ne yaptın?" diye sordu dün bana.
+I thought about it for a long time. | Uzun süre düşündüm. | thought about=hakkında düşündüm; for a long time=uzun süre
+I have worked hard, and I have been careful. | Çok çalıştım, dikkatli oldum. | worked hard=çok çalıştım
+But I haven't surprised myself for years. | Ama yıllardır kendimi şaşırtmadım. | for years=yıllardır
+So I have just done something new. | O yüzden az önce yeni bir şey yaptım. | just=az önce
+I have bought the ticket. | Bileti aldım.
+===
+id: d008
+type: drill
+title: The Road Not Taken Home
+tr: Eve Giden Öbür Yol
+level: B2
+focus: Geçmişe dair varsayım
+note: Artık değişmeyecek geçmişi hayal ederken "if + had + üçüncü hâl, would have + üçüncü hâl" kullanılır: If I had left earlier, I would have caught the train. Konuşurken would have çoğunlukla "would've" gibi duyulur.
+names: Daniel
+---
+If I had taken my usual road home that evening, I would never have met Daniel. | O akşam eve her zamanki yoldan gitseydim Daniel'la hiç tanışmazdım.
+The main street was closed, so I turned into a street I didn't know. | Ana cadde kapalıydı, ben de bilmediğim bir sokağa saptım. | main street=ana cadde; closed=kapalı; turned into=-e saptım
+My car broke down in front of a small bookshop. | Arabam küçük bir kitapçının önünde bozuldu. | broke down=bozuldu; in front of=önünde
+If my phone hadn't been dead, I would have called for help and waited in the car. | Telefonumun şarjı bitmemiş olsaydı yardım çağırır, arabada beklerdim. | dead=şarjı bitmiş; called for help=yardım çağırdı
+Instead, I went in and asked whether I could use theirs. | Onun yerine içeri girip onlarınkini kullanabilir miyim diye sordum. | went in=içeri girdim
+
+Daniel, the owner, made coffee while we waited for the mechanic. | Dükkânın sahibi Daniel, biz tamirciyi beklerken kahve yaptı. | waited for=bekledik
+We argued about novels for two hours. | İki saat romanlar üstüne tartıştık. | argued about=hakkında tartıştık
+If the mechanic had arrived on time, we might have exchanged only a few polite words. | Tamirci vaktinde gelseydi belki yalnızca birkaç nazik söz ederdik. | on time=vaktinde; might have exchanged=belki ... ederdik; a few=birkaç
+A month later, he offered me a job, and I left the office I had hated for years. | Bir ay sonra bana iş teklif etti ve yıllardır nefret ettiğim ofisten ayrıldım. | for years=yıllardır; left=ayrıldım
+
+I sometimes wonder what would have happened otherwise. | Bazen aksi hâlde ne olurdu diye merak ediyorum.
+I would probably have stayed where I was, and I would have called it bad luck. | Muhtemelen olduğum yerde kalır, buna kötü şans derdim. | called it=ona ... derdim; bad luck=kötü şans
+I could have been angry about the closed road, and in fact I was. | Kapalı yola kızabilirdim, aslında kızmıştım da. | angry about=-e kızgın; in fact=aslında; closed=kapalı
+If somebody had told me that evening how lucky I was, I wouldn't have believed a word of it. | O akşam biri bana ne kadar şanslı olduğumu söyleseydi tek kelimesine inanmazdım. | a word of it=tek kelimesine
+===
+id: d009
+type: drill
+title: Agreeing to Disagree
+tr: Medenice Anlaşamamak
+level: B2
+focus: Fikir belirtme ve karşı çıkma
+note: Karşı çıkmadan önce karşındakinin haklı yanını kabul etmek tartışmayı yumuşatır: I see your point, but... / That may be true. However,... Kesin konuşmak istemediğinde tend to ve might kullan.
+---
+In my opinion, people should work from home whenever they can. | Bence insanlar mümkün olduğunda evden çalışmalı. | in my opinion=bence; work from home=evden çalışmak
+I see your point, but I'm not entirely convinced. | Ne demek istediğini anlıyorum ama tam ikna olmadım. | see your point=ne demek istediğini anlamak; convinced=ikna olmuş
+Working at home saves time, there is no doubt about that. | Evde çalışmak zaman kazandırıyor, buna kuşku yok. | at home=evde; saves time=zaman kazandırıyor; there is no doubt about=-e kuşku yok
+On the other hand, it can be surprisingly lonely. | Öte yandan insanı şaşırtacak kadar yalnız bırakabiliyor. | on the other hand=öte yandan
+That may be true for some people. | Bu bazı insanlar için doğru olabilir.
+However, an office can be lonely as well, especially if nobody listens to you. | Ancak ofis de insana yalnızlık verebilir, özellikle kimse seni dinlemiyorsa. | as well=de, da; listens to=dinliyor
+
+Fair enough, but aren't you ignoring something important? | Haklısın ama önemli bir şeyi göz ardı etmiyor musun? | fair enough=haklısın, kabul
+New employees tend to learn by watching others. | Yeni çalışanlar genellikle başkalarını izleyerek öğrenir. | tend to=eğiliminde olmak, genellikle
+As far as I'm concerned, that is the strongest argument for the office. | Bana kalırsa ofis lehine en güçlü sav bu. | as far as i'm concerned=bana kalırsa; argument for=lehine sav
+I hadn't looked at it that way, to be honest. | Doğrusu ben öyle bakmamıştım. | looked at it that way=öyle bakmak; to be honest=dürüst olmak gerekirse
+Still, I would argue that two days a week in the office might be enough. | Yine de haftada iki gün ofisin yetebileceğini savunurum. | still=yine de; a week=haftada; argue=savunmak
+I could live with that, as long as everyone came on the same days. | Herkes aynı günlerde geldiği sürece buna razı olurum. | live with that=buna razı olmak; as long as=-diği sürece
+
+So we don't agree completely, but we are closer than we thought. | Yani tam anlaşamıyoruz ama sandığımızdan daha yakınız.
+A good discussion doesn't need a winner. | İyi bir tartışmanın galibe ihtiyacı yoktur.
+It needs two people who are willing to change their minds. | Fikrini değiştirmeye açık iki kişiye ihtiyacı vardır. | willing to=-e istekli; change their minds=fikrini değiştirmek
+===
+id: d010
+type: drill
+title: The Bread That Built a City
+tr: Bir Şehri Kuran Ekmek
+level: B2
+focus: Edilgen çatı
+note: İşi kimin yaptığı bilinmiyorsa ya da önemli değilse edilgen kullanılır: be + fiilin üçüncü hâli. Zamanı be taşır: is made, was made, has been made, will be made.
+---
+Bread has been eaten for thousands of years, and it is still baked in almost every country. | Ekmek binlerce yıldır yeniyor ve hâlâ hemen hemen her ülkede pişiriliyor. | thousands of=binlerce; has been eaten=yenmiştir; is ... baked=pişirilir; still=hâlâ
+The first loaves were probably made by accident. | İlk somunlar muhtemelen kazara yapıldı. | by accident=kazara; were ... made=yapıldı
+Grain was mixed with water, left near a fire, and forgotten. | Tahıl suyla karıştırıldı, ateşin yanında bırakıldı ve unutuldu. | was mixed with=ile karıştırıldı; left=bırakıldı
+What was found the next morning could be carried, shared, and stored. | Ertesi sabah bulunan şey taşınabiliyor, paylaşılabiliyor ve saklanabiliyordu. | what was found=bulunan şey; the next morning=ertesi sabah; could be carried=taşınabilirdi
+
+As more grain was grown, fewer people were needed in the fields. | Daha çok tahıl yetiştirildikçe tarlalarda daha az insana ihtiyaç duyuldu. | as=-dikçe; was grown=yetiştirildi; were needed=ihtiyaç duyuldu
+Some of them became builders, and others became teachers or soldiers. | Kimileri inşaatçı oldu, kimileri öğretmen ya da asker. | some of them=bazıları; others=diğerleri
+Walls were raised, roads were laid, and laws were written down. | Duvarlar yükseltildi, yollar döşendi, yasalar yazıya geçirildi. | were raised=yükseltildi; were laid=döşendi; were written down=yazıya geçirildi
+In some cities, workers were even paid in bread. | Bazı şehirlerde işçilere ücret bile ekmekle ödeniyordu. | were ... paid=ödeme yapılıyordu
+When it was not delivered, the work was stopped. | Ekmek ulaştırılmadığında iş durduruluyordu. | was not delivered=teslim edilmedi; was stopped=durduruldu
+
+Today, most bread is produced by machines, and it is rarely thought about. | Bugün ekmeğin çoğu makinelerle üretiliyor ve üzerine pek düşünülmüyor. | is produced by=tarafından üretiliyor; thought about=üzerine düşünülen
+Huge amounts of it are thrown away every day. | Her gün muazzam miktarda ekmek çöpe atılıyor. | amounts of=miktarda; are thrown away=çöpe atılıyor
+Yet the smell of a fresh loaf is still recognised by everyone. | Oysa taze bir somunun kokusunu hâlâ herkes tanır. | yet=oysa; is ... recognised by=tarafından tanınır; still=hâlâ
+We like to say that cities were built by kings. | Şehirleri kralların kurduğunu söylemeyi severiz. | were built by=tarafından kuruldu
+Perhaps it should be said that they were built by bakers. | Belki de şehirleri fırıncıların kurduğu söylenmeli. | should be said=söylenmeli; were built by=tarafından kuruldu

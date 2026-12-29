@@ -1,0 +1,252 @@
+id: league
+title: The Red-Headed League
+tr: Kızıl Saçlılar Derneği
+level: B2
+author: Arthur Conan Doyle
+kind: Uyarlama
+about: Bir dükkâncıya yalnızca kızıl saçlı olduğu için tuhaf ve bol paralı bir iş verilir. Sherlock Holmes nedenini merak eder.
+names: Holmes, Watson, Sherlock, Jabez, Wilson, Vincent, Spaulding, Duncan, Ross, Ezekiah, Hopkins, Clay, Jones, Merryweather, Archie, London, China, America, Baker, Fleet, Britannica, Saxe-Coburg, Scotland, Yard, Pennsylvania, French, Abbots, Eton, Oxford, Morris, William
+---
+## A Client with Fiery Hair | Alev Saçlı Müşteri
+One day last autumn, I called on my friend Sherlock Holmes and found him deep in conversation with a stout elderly gentleman. | Geçen sonbahar bir gün dostum Sherlock Holmes'a uğradım ve onu tıknaz, yaşlıca bir beyle koyu bir sohbette buldum. | called on=uğradı, ziyaret etti; deep in conversation=sohbete dalmış
+The man's face was red, but his hair was redder still. | Adamın yüzü kırmızıydı ama saçı daha da kırmızıydı. | redder still=daha da kırmızı
+I apologised for interrupting and was about to leave when Holmes pulled me into the room. | Böldüğüm için özür dileyip çıkmak üzereydim ki Holmes beni odaya çekti. | apologised for=-den dolayı özür diledi; about to=-mek üzere
+"You could not have come at a better time, my dear Watson," he said warmly. | "Daha iyi bir zamanda gelemezdin, sevgili Watson," dedi içtenlikle. | could not have come=gelemezdin; my dear=sevgili
+"This gentleman, Mr. Wilson, has begun to tell me one of the strangest stories I have heard for some time." | "Bu bey, Bay Wilson, bana bir süredir duyduğum en tuhaf hikâyelerden birini anlatmaya başladı." | for some time=bir süredir; one of=-den biri
+
+I sat down and tried, as my friend always did, to learn something from the visitor's appearance. | Oturdum ve dostumun her zaman yaptığı gibi ziyaretçinin görünüşünden bir şeyler çıkarmaya çalıştım. | sat down=oturdu; as=gibi
+I did not gain very much. | Pek bir şey elde edemedim.
+He looked like an average British tradesman: heavy, slow, and rather pleased with himself. | Sıradan bir İngiliz esnafına benziyordu: ağır, yavaş ve kendinden epey hoşnut. | looked like=-e benziyordu; pleased with himself=kendinden hoşnut
+There was nothing remarkable about him except his blazing red hair. | Alev gibi kızıl saçı dışında dikkat çekici hiçbir yanı yoktu. | there was nothing=hiçbir şey yoktu; blazing red=alev kırmızısı
+Holmes noticed my look and smiled. | Holmes bakışımı fark edip gülümsedi. | look=bakış
+"Beyond the obvious facts that he has done manual work, that he has been in China, and that he has been writing a great deal lately, I can deduce nothing else," he said. | "Bir zamanlar el işi yaptığı, Çin'de bulunduğu ve son zamanlarda epeyce yazı yazdığı gibi apaçık gerçeklerin ötesinde bir şey çıkaramıyorum," dedi. | beyond=ötesinde, dışında; manual work=el işi, beden işi; a great deal=epeyce
+
+Mr. Wilson jumped in his chair. | Bay Wilson koltuğunda sıçradı.
+"How in the name of good fortune did you know all that?" he asked. | "Tanrı aşkına, bütün bunları nasıl bildiniz?" diye sordu. | in the name of good fortune=Tanrı aşkına
+"Your right hand is larger than your left, so you have worked with it," said Holmes. | "Sağ eliniz solunuzdan büyük, demek ki onunla çalışmışsınız," dedi Holmes. | right=sağ; left=sol; so=demek ki
+"Your right sleeve is shiny, and your left elbow has a smooth patch where you rest it on the desk. | "Sağ kolunuz parlamış, sol dirseğinizde de masaya dayadığınız yerde aşınmış bir bölge var. | right=sağ; left=sol; rest=dayamak; patch=bölge, leke; sleeve=giysi kolu
+What else could that mean but writing? | Bu, yazı yazmaktan başka ne anlama gelebilir? | what else=başka ne; but=-den başka
+As for China, the fish tattooed above your wrist could only have been done there." | Çin'e gelince, bileğinizin üstündeki balık dövmesi ancak orada yapılmış olabilir." | as for=-e gelince; could only have been done=ancak ... yapılmış olabilir
+Mr. Wilson laughed heavily. | Bay Wilson kahkahayla güldü. | laughed heavily=gür bir sesle güldü
+"I thought at first that you had done something clever," he said, "but I see that there was nothing in it after all." | "Önce zekice bir şey yaptınız sandım," dedi, "ama görüyorum ki aslında bir marifeti yokmuş." | at first=başta; after all=sonuçta, meğer; nothing in it=bir marifeti yok
+"I begin to think, Watson," said Holmes, "that I make a mistake in explaining." | "Watson," dedi Holmes, "galiba açıklamakla hata ediyorum." | make a mistake=hata yapmak
+
+## The Advertisement | İlan
+Mr. Wilson then handed us a newspaper that was two months old. | Bay Wilson sonra bize iki ay öncesine ait bir gazete uzattı. | handed=uzattı, verdi
+I read the advertisement aloud. | İlanı yüksek sesle okudum.
+"To the Red-Headed League: there is now another vacancy, open to members only. | "Kızıl Saçlılar Derneği'ne: Yalnızca üyelere açık yeni bir kadro boşalmıştır. | there is=var; open to=-e açık; red-headed=kızıl saçlı; league=dernek, birlik
+The salary is four pounds a week for very light work. | Çok hafif bir iş karşılığında haftalık ücret dört sterlindir. | a week=haftada; pounds=sterlin; light=hafif
+All red-headed men who are healthy and over the age of twenty-one may apply in person on Monday, at eleven o'clock, to Duncan Ross, at the offices of the League." | Yirmi bir yaşını geçmiş, sağlıklı bütün kızıl saçlı erkekler pazartesi saat on birde Dernek bürosunda Duncan Ross'a şahsen başvurabilir." | over the age of=... yaşın üstünde; in person=şahsen; red-headed=kızıl saçlı; league=dernek, birlik
+"What on earth does this mean?" I exclaimed, after I had read it twice. | İki kez okuduktan sonra "Bu da ne demek oluyor?" diye haykırdım. | what on earth=(şaşkınlık) ne ... Allah aşkına
+Holmes rubbed his hands together, as he always did when he was in high spirits. | Holmes keyfi yerindeyken hep yaptığı gibi ellerini ovuşturdu. | rubbed his hands together=ellerini ovuşturdu; in high spirits=keyfi yerinde; as=gibi
+
+"I have a small pawnbroker's shop at Saxe-Coburg Square," our visitor began. | "Saxe-Coburg Meydanı'nda küçük bir rehinci dükkânım var," diye başladı ziyaretçimiz.
+"It is not a large business, and lately it has barely given me a living. | "Büyük bir iş değil, son zamanlarda karnımı zor doyuruyor. | given me a living=geçimimi sağladı
+I used to employ two assistants, but now I can afford only one, and I couldn't pay even him if he weren't willing to work for half wages." | Eskiden iki yardımcı çalıştırırdım ama şimdi yalnızca birine gücüm yetiyor; o da yarım maaşa razı olmasa ona bile ödeyemezdim." | used to=eskiden -ardı; willing to=-e razı, gönüllü; half wages=yarım maaş
+"What is the name of this obliging young man?" asked Holmes. | "Bu yardımsever gencin adı ne?" diye sordu Holmes.
+"His name is Vincent Spaulding, and he is not so young either. | "Adı Vincent Spaulding, pek genç de sayılmaz. | not so ... either=pek ... de değil
+I could not wish for a smarter assistant, and I know very well that he could earn twice as much elsewhere. | Daha akıllı bir yardımcı dileyemezdim; başka yerde iki katını kazanabileceğini de gayet iyi biliyorum. | wish for=dilemek; twice as much=iki katı
+But if he is satisfied, why should I put ideas in his head?" | Ama o hâlinden memnunsa neden aklına fikir sokayım?" | put ideas in his head=aklına fikir sokmak
+
+"Why, indeed?" said Holmes. | "Neden sokasınız, gerçekten?" dedi Holmes. | why indeed=neden, gerçekten; indeed=gerçekten
+"You are lucky to have an employee who comes under the full market price. | "Piyasanın altına çalışan birini bulduğunuz için şanslısınız. | under the full market price=piyasa fiyatının altında; comes=(burada) mal oluyor
+Your assistant is perhaps as remarkable as your advertisement." | Yardımcınız belki de ilanınız kadar ilginç." | as remarkable as=kadar dikkat çekici
+"Oh, he has his faults, too," said Mr. Wilson. | "Ah, onun da kusurları var," dedi Bay Wilson.
+"Nobody was ever so mad about photography. | "Fotoğrafçılığa bu kadar düşkün kimse görmedim. | mad about=-e çok düşkün
+He takes pictures when he ought to be improving his mind, and then he dives down into the cellar like a rabbit into its hole to develop them. | Kendini geliştireceği yerde fotoğraf çekiyor, sonra da onları banyo etmek için deliğine giren tavşan gibi mahzene dalıyor. | takes pictures=fotoğraf çekiyor; ought to=-meli; like=gibi; develop=(film) banyo etmek; dives down into=içine dalıyor
+That is his main fault, but on the whole he is a good worker." | En büyük kusuru bu ama genel olarak iyi çalışır." | on the whole=genel olarak
+
+## An Unusual Office | Tuhaf Bir Büro
+"It was Spaulding who showed me the advertisement," Mr. Wilson went on. | "İlanı bana gösteren Spaulding'di," diye devam etti Bay Wilson. | went on=devam etti; it was ... who=-en kişi ...-di
+"He looked at my hair and said he wished that he had been born with red hair himself. | "Saçıma baktı ve keşke kendisinin de kızıl saçlı doğmuş olsaydı dediğini söyledi. | looked at=baktı; wished that=keşke dedi; been born with=ile doğmak
+According to him, the League had been founded by an American millionaire, Ezekiah Hopkins, who was very peculiar in his ways. | Ona göre Dernek, huyları çok tuhaf olan Amerikalı bir milyoner, Ezekiah Hopkins tarafından kurulmuştu. | according to=-e göre; league=dernek; in his ways=huyları bakımından
+He was red-headed himself, and when he died, he left his enormous fortune to provide easy jobs for men whose hair was of that colour. | Kendisi de kızıl saçlıymış; ölünce muazzam servetini saçı o renkte olan erkeklere kolay işler sağlansın diye bırakmış. | fortune=servet; red-headed=kızıl saçlı; left=(miras) bıraktı
+Now, as you can see for yourselves, gentlemen, my hair is of a very full and rich tint. | Gördüğünüz gibi beyler, benim saçım çok dolgun ve canlı bir tondadır. | as you can see=gördüğünüz gibi; for yourselves=kendiniz; now=şimdi, işte; rich=canlı, zengin (renk)
+So I ordered Spaulding to shut the shop for the day and to come with me. | Bu yüzden Spaulding'e o günlük dükkânı kapatıp benimle gelmesini söyledim. | for the day=o günlük; so=bu yüzden
+
+"I never hope to see such a sight again, Mr. Holmes. | "Böyle bir manzarayı bir daha göreceğimi sanmam, Bay Holmes.
+From north, south, east, and west, every man who had a shade of red in his hair had come to answer the advertisement. | Kuzeyden, güneyden, doğudan ve batıdan, saçında azıcık kızıllık olan her erkek ilana başvurmaya gelmişti. | a shade of=-in bir tonu; answer=yanıt vermek, başvurmak
+Fleet Street was choked with red-headed people, and the court looked like an orange seller's cart. | Fleet Sokağı kızıl saçlılarla tıklım tıklımdı, avlu portakalcı arabasına benziyordu. | choked with=ile tıkanmış; looked like=-e benziyordu; court=avlu; red-headed=kızıl saçlı; orange=portakal
+When I saw how many were waiting, I would have given up in despair, but Spaulding would not hear of it. | Bekleyenlerin sayısını görünce umutsuzluğa kapılıp vazgeçecektim ama Spaulding buna yanaşmadı. | given up=vazgeçmiş; in despair=umutsuzlukla; would not hear of it=lafını bile ettirmedi; how many=kaç kişi
+How he did it I cannot imagine, but he pushed and pulled until he got me through the crowd and right up to the steps." | Nasıl yaptı bilmem ama ite kaka beni kalabalıktan geçirip merdivenlerin dibine kadar getirdi." | got me through=beni içinden geçirdi; right up to=tam -e kadar; steps=basamaklar
+
+"There was nothing in the office but a couple of wooden chairs and a table, behind which sat a small man whose hair was even redder than mine. | "Büroda birkaç tahta sandalye ile bir masadan başka bir şey yoktu; masanın ardında saçı benimkinden bile kızıl, ufak tefek bir adam oturuyordu. | nothing ... but=-den başka hiçbir şey; a couple of=birkaç; there was=vardı; behind which=onun arkasında
+He always managed to find some fault that would disqualify each candidate. | Her adayı eleyecek bir kusur bulmayı başarıyordu. | managed to=-i başardı
+However, when our turn came, he took a step backwards, put his head on one side, and gazed at my hair until I felt quite embarrassed. | Ancak sıra bize gelince bir adım geri çekildi, başını yana eğdi ve ben iyice utanana kadar saçıma baktı. | took a step backwards=bir adım geri attı; on one side=bir yana; gazed at=gözünü dikip baktı; turn=sıra
+Then suddenly he seized my hair in both his hands and pulled until I yelled with pain. | Sonra birden saçımı iki eliyle kavradı ve ben acıdan bağırana kadar çekti. | with pain=acıdan
+'There is water in your eyes,' he said, 'so everything is as it should be. | 'Gözleriniz yaşardı,' dedi, 'demek her şey olması gerektiği gibi. | there is=var; as it should be=olması gerektiği gibi; so=demek ki
+We have to be careful, because we have twice been deceived by wigs and once by paint.' | Dikkatli olmamız gerekiyor, çünkü iki kez perukla, bir kez de boyayla aldatıldık.' | have to=zorundayız; been deceived=aldatıldı
+He stepped over to the window and shouted at the top of his voice that the vacancy was filled." | Pencereye gidip avazı çıktığı kadar, kadronun dolduğunu bağırdı." | at the top of his voice=avazı çıktığı kadar; stepped over to=-e doğru gitti; filled=dolmuş
+
+"What were the hours, and what was the work?" asked Holmes. | "Çalışma saatleri neydi, iş neydi?" diye sordu Holmes.
+"The hours were from ten to two, and the pay was four pounds a week. | "Saatler ondan ikiye kadardı, ücret haftada dört sterlindi. | pounds=sterlin; a week=haftada; pay=ücret
+A pawnbroker's business is mostly done in the evening, so it suited me very well to earn a little in the mornings. | Rehincilik işi çoğunlukla akşamları olur, o yüzden sabahları biraz kazanmak çok işime geldi. | suited me=işime geldi; a little=biraz
+There was only one strict condition: I had to stay in the building the whole time. | Tek bir katı koşul vardı: Bütün süre boyunca binada kalmak zorundaydım. | there was=vardı; had to=zorundaydı; the whole time=bütün süre
+If I left, for illness or business or anything else, I would lose the position for ever. | Hastalık, iş ya da başka bir nedenle çıkarsam görevi temelli kaybedecektim. | anything else=başka bir şey; for ever=sonsuza dek; left=ayrıldı; position=görev, iş
+And the work was to copy out the Encyclopaedia Britannica." | İş ise Britannica Ansiklopedisi'ni elle kopyalamaktı." | copy out=elle kopyalamak
+
+## The League Is Dissolved | Dernek Dağılıyor
+"That evening, I was in low spirits again, for I had persuaded myself that the whole affair must be a trick. | "O akşam yine moralim bozuktu, çünkü bütün bu işin bir oyun olduğuna kendimi inandırmıştım. | in low spirits=morali bozuk; for=çünkü; must be=olmalı
+It seemed impossible that anyone would pay such a sum for something as simple as copying. | Birinin kopya çekmek kadar basit bir şeye böyle bir para ödemesi imkânsız görünüyordu. | as simple as=kadar basit; copying=kopya çıkarma; sum=para tutarı
+Still, I bought a bottle of ink and some paper, and in the morning I went to the office. | Yine de bir şişe mürekkep ve biraz kâğıt aldım, sabah da büroya gittim. | still=yine de
+To my surprise and delight, everything was in order. | Şaşkınlık ve sevinçle gördüm ki her şey yolundaydı. | to my surprise and delight=şaşırdım ve sevindim ki; in order=yolunda
+Mr. Ross started me off on the letter A and left me, but he dropped in from time to time to see that all was right. | Bay Ross beni A harfinden başlatıp gitti ama her şey yolunda mı diye ara sıra uğruyordu. | started me off=beni başlattı; dropped in=uğradı; from time to time=ara sıra; right=yolunda
+On Saturday, he put down four golden sovereigns for my week's work. | Cumartesi günü haftalık emeğim için masaya dört altın lira koydu. | put down=masaya koydu
+It was the same the next week, and the week after. | Ertesi hafta ve ondan sonraki hafta da aynısı oldu. | the next week=ertesi hafta; the week after=ondan sonraki hafta
+
+"Eight weeks passed like this, and I had written about Abbots and Archery and Architecture, and hoped to get on to the letter B before long. | "Sekiz hafta böyle geçti; Abbots, Archery, Architecture maddelerini yazmıştım, yakında B harfine geçmeyi umuyordum. | like this=böyle; get on to=-e geçmek; before long=çok geçmeden
+And then, suddenly, the whole business came to an end." | Sonra birden bütün iş son buldu." | came to an end=sona erdi
+"To an end?" | "Son mu buldu?" | to an end=sona
+"Yes, sir, this very morning. | "Evet efendim, daha bu sabah. | this very morning=daha bu sabah
+I went to my work as usual at ten o'clock, but the door was locked, with a little square of cardboard nailed to it." | Her zamanki gibi saat onda işime gittim ama kapı kilitliydi, üstüne de küçük, kare bir karton çivilenmişti." | as usual=her zamanki gibi; nailed to=-e çivilenmiş
+He held up a piece of white cardboard. | Beyaz bir karton parçası kaldırıp gösterdi. | held up=havaya kaldırdı; a piece of=bir parça
+It read: "The Red-Headed League is dissolved. October 9." | Üstünde şöyle yazıyordu: "Kızıl Saçlılar Derneği dağılmıştır. 9 Ekim." | read=(üstünde) yazıyordu; red-headed=kızıl saçlı; league=dernek; dissolved=dağılmış, feshedilmiş
+
+Holmes and I looked at this short announcement and the sad face behind it, and we both burst out laughing. | Holmes'la bu kısa duyuruya ve ardındaki üzgün yüze baktık, ikimiz de kahkahayı bastık. | looked at=baktı; burst out laughing=kahkahayı bastı
+"I cannot see that there is anything very funny," cried our client, turning as red as his hair. | "Bunda çok komik bir şey göremiyorum," diye haykırdı müşterimiz, saçı kadar kızararak. | there is=var; as red as=kadar kırmızı; cried=haykırdı; turning=dönüşerek
+"No, no," said Holmes, pushing him back into his chair. | "Hayır, hayır," dedi Holmes, onu koltuğuna geri oturtarak. | pushing him back into=onu geri oturtarak
+"I really wouldn't miss your case for the world. | "Olayınızı dünyada kaçırmam. | for the world=dünyada (olmaz); miss=kaçırmak; case=olay, dava
+But there is, if you will excuse me, something just a little funny about it. | Ama kusura bakmayın, işin azıcık komik bir yanı var. | if you will excuse me=kusura bakmazsanız; there is=var
+What did you do when you found the card on the door?" | Kapıdaki kartı bulunca ne yaptınız?"
+
+"I was astonished, sir, and I did not know what to do. | "Hayrete düştüm efendim, ne yapacağımı bilemedim. | what to do=ne yapacağını
+Nobody in the building had ever heard of the League. | Binada Dernek'i duyan tek kişi yoktu. | heard of=adını duymuş; league=dernek
+The landlord told me that the red-headed man was a lawyer called William Morris, who had been using the room until his new offices were ready. | Ev sahibi, kızıl saçlı adamın William Morris adında bir avukat olduğunu, yeni bürosu hazır olana dek odayı kullandığını söyledi. | red-headed=kızıl saçlı; called=adlı
+I went to his new address, but it was a factory that made artificial knees!" | Yeni adresine gittim ama orası yapay diz üreten bir fabrikaydı!"
+"As far as you are personally concerned," remarked Holmes, "you have no great complaint against this extraordinary league. | "Size kalırsa," dedi Holmes, "bu olağanüstü dernekten pek şikâyetçi olmamanız gerek. | as far as you are ... concerned=sizin açınızdan; personally=şahsen; league=dernek; great=büyük
+On the contrary, you are richer by some thirty pounds, to say nothing of all the knowledge you have gained about every subject under the letter A. | Tam tersine otuz sterlin kadar zenginleştiniz; A harfindeki her konuda edindiğiniz bilgi de cabası. | on the contrary=tam tersine; to say nothing of=... da cabası; some thirty=otuz kadar; pounds=sterlin
+But tell me about this assistant of yours. How long had he been with you before he noticed the advertisement?" | Ama bana şu yardımcınızı anlatın. İlanı fark etmeden önce ne kadardır yanınızdaydı?" | of yours=sizin; how long=ne kadar süredir
+"About a month. He is small, quick in his ways, with no hair on his face, though he is over thirty, and he has a white splash of acid on his forehead." | "Bir ay kadar. Ufak tefek, eli çabuk, otuzunu geçmiş olsa da yüzünde kıl yok, alnında da beyaz bir asit izi var." | about=yaklaşık; quick in his ways=eli çabuk; splash of acid=asit izi; though=-e rağmen, olsa da
+Holmes sat up in his chair in considerable excitement. | Holmes büyük bir heyecanla koltuğunda doğruldu. | sat up=doğruldu; in ... excitement=heyecanla
+"I thought as much," he said. "I hope that by Monday we may come to a conclusion." | "Tahmin etmiştim," dedi. "Pazartesiye kadar bir sonuca varacağımızı umuyorum." | i thought as much=tahmin etmiştim; come to a conclusion=sonuca varmak; by monday=pazartesiye kadar
+
+## The Knees of the Trousers | Pantolonun Dizleri
+"Well, Watson," said Holmes when our visitor had gone, "what do you make of it all?" | "Ee Watson," dedi Holmes ziyaretçimiz gidince, "bütün bunlardan ne anlıyorsun?" | what do you make of=-den ne anlıyorsun; well=ee, peki
+"I make nothing of it," I answered frankly. "It is a most mysterious business." | "Hiçbir şey anlamıyorum," diye açıkça cevap verdim. "Son derece gizemli bir iş." | make nothing of=-den bir şey anlamamak; a most=son derece
+"As a rule," said Holmes, "the more bizarre a thing is, the less mysterious it proves to be. | "Kural olarak," dedi Holmes, "bir şey ne kadar tuhafsa sonunda o kadar az gizemli çıkar. | as a rule=genellikle, kural olarak; the more ... the less=ne kadar çok ... o kadar az; proves to be=(sonunda) çıkıyor
+It is your ordinary, featureless crimes that are really puzzling, just as an ordinary face is the most difficult to identify." | Asıl kafa karıştıranlar sıradan, özelliksiz suçlardır; tıpkı sıradan bir yüzün tanınması en zor yüz olması gibi." | just as=tıpkı ... gibi; it is ... that=asıl ... olan
+"What are you going to do, then?" | "Peki ne yapacaksın?" | going to=-ecek; then=öyleyse
+"To smoke," he answered. "It is quite a three-pipe problem, and I beg that you won't speak to me for fifty minutes." | "Pipo içeceğim," dedi. "Bu tam üç pipoluk bir sorun; rica ederim elli dakika benimle konuşma." | three-pipe problem=üç pipo içecek kadar düşündüren sorun; beg that=rica etmek
+
+He curled himself up in his chair, with his thin knees drawn up to his nose, and sat there with his eyes closed. | Koltuğunda kıvrıldı, ince dizlerini burnuna kadar çekti ve gözleri kapalı oturdu. | curled himself up=kıvrıldı; drawn up to=-e kadar çekilmiş
+I had come to the conclusion that he had fallen asleep when he suddenly sprang up like a man who had made up his mind. | Uyuyakaldığına karar vermiştim ki kararını vermiş biri gibi birden ayağa fırladı. | come to the conclusion=sonuca varmış; fallen asleep=uyuyakalmış; sprang up=ayağa fırladı; made up his mind=kararını vermiş; like=gibi
+We travelled by underground and walked to Saxe-Coburg Square, a shabby little place with four lines of dingy brick houses. | Metroyla gittik, sonra Saxe-Coburg Meydanı'na yürüdük; dört sıra kasvetli tuğla evin çevrelediği köhne, küçük bir yerdi. | by underground=metroyla; lines=sıralar
+Holmes stopped in front of Mr. Wilson's shop and looked it all over with his head on one side. | Holmes Bay Wilson'ın dükkânının önünde durdu ve başını yana eğip her yanını inceledi. | in front of=önünde; looked it all over=baştan aşağı inceledi; on one side=bir yana
+Then he thumped vigorously on the pavement with his stick two or three times and knocked at the door. | Sonra bastonuyla kaldırıma iki üç kez kuvvetlice vurdu ve kapıyı çaldı. | knocked at the door=kapıyı çaldı; stick=baston; thumped ... on=-e vurdu
+A bright-looking young fellow opened it at once and asked him to step in. | Zeki görünüşlü genç bir adam kapıyı hemen açtı ve onu içeri buyur etti. | bright-looking=zeki görünüşlü; at once=hemen; step in=içeri girmek; fellow=adam
+"Thank you," said Holmes, "I only wished to ask you the way from here to the Strand." | "Teşekkürler," dedi Holmes, "yalnızca buradan Strand'a nasıl gidildiğini soracaktım." | the way=yol; the strand=Strand (Londra'da cadde); wished to=istemiştim
+"Third right, fourth left," answered the assistant promptly, and he closed the door. | "Üçüncü sağ, dördüncü sol," diye hemen cevap verdi yardımcı ve kapıyı kapattı. | right=sağ; left=sol
+
+"A smart fellow," observed Holmes as we walked away. | "Akıllı adam," dedi Holmes uzaklaşırken. | fellow=adam; walked away=uzaklaştı; observed=dedi, belirtti; as=-ken
+"In my judgement, he is the fourth smartest man in London." | "Bence Londra'nın en akıllı dördüncü adamı." | in my judgement=bence
+"Evidently, Mr. Wilson's assistant counts for a good deal in this mystery," I said. | "Belli ki bu gizemde Bay Wilson'ın yardımcısının payı büyük," dedim. | counts for a good deal=büyük önem taşıyor
+"I am sure that you asked the way merely in order to see him." | "Yolu yalnızca onu görmek için sorduğundan eminim." | in order to=-mek için; the way=yol
+"Not him. The knees of his trousers." | "Onu değil. Pantolonunun dizlerini."
+"And what did you see?" | "Peki ne gördün?"
+"What I expected to see." | "Görmeyi beklediğim şeyi." | what i expected=beklediğim şey
+"And why did you beat the pavement?" | "Peki kaldırıma neden vurdun?" | beat=vurmak
+"My dear doctor, this is a time for observation, not for talk. | "Sevgili doktor, şimdi konuşma değil, gözlem zamanı. | my dear=sevgili
+We are spies in an enemy's country." | Düşman topraklarındaki casuslarız."
+
+When we turned the corner, we found ourselves in one of the busiest streets in the city. | Köşeyi dönünce kendimizi şehrin en işlek caddelerinden birinde bulduk. | turned the corner=köşeyi döndük; one of=-den biri; found ourselves=kendimizi bulduk
+It was difficult to realise that these fine shops stood back to back with the quiet square which we had just left. | Bu şık dükkânların, az önce ayrıldığımız sessiz meydanla sırt sırta olduğuna inanmak zordu. | back to back with=ile sırt sırta; fine=şık; left=ayrıldık; stood=duruyordu
+"Let me see," said Holmes, glancing along the line. | "Bakalım," dedi Holmes sıraya göz atarak. | let me see=bakalım; glancing along=boyunca göz atarak; line=sıra
+"There is the tobacconist, the little newspaper shop, the branch of the City and Suburban Bank, and the vegetarian restaurant. | "Tütüncü, küçük gazeteci, City and Suburban Bankası'nın şubesi ve vejetaryen lokantası. | there is=var; branch=şube
+And now, doctor, we have done our work, so it is time we had some play." | İşimizi bitirdik doktor, artık biraz eğlenme vakti geldi." | it is time=vakti geldi; play=eğlence
+That afternoon he sat in a concert hall, wrapped in perfect happiness, gently waving his long, thin fingers in time to the music. | O öğleden sonra bir konser salonunda, mutluluğa gömülmüş hâlde oturdu; uzun, ince parmaklarını müziğe uydurup hafifçe sallıyordu. | wrapped in=-e bürünmüş; in time to=-e tempo tutarak; concert hall=konser salonu
+But I felt that an evil time might be coming for those whom he had set himself to hunt down. | Ama peşine düştüğü kişileri kötü günlerin beklediğini hissediyordum. | set himself to=-i iş edindi; hunt down=peşine düşüp yakalamak
+"A considerable crime is being planned," he told me afterwards. | "Büyük bir suç planlanıyor," dedi bana sonra. | is being planned=planlanıyor; considerable=büyük, önemli
+"I have every reason to believe that we will be in time to stop it. | "Onu durdurmaya yetişeceğimize inanmak için her nedenim var. | in time to=yetişecek biçimde
+Meet me at Baker Street at ten tonight, and kindly put your army revolver in your pocket." | Bu gece onda Baker Sokağı'nda buluşalım; lütfen ordu tabancanı da cebine koy." | kindly=lütfen
+
+## In the Bank Cellar | Banka Mahzeninde
+I trust that I am not more stupid than my neighbours, but I was always troubled by a sense of my own stupidity when I worked with Sherlock Holmes. | Çevremdekilerden daha aptal olduğumu sanmam ama Sherlock Holmes'la çalışırken hep kendi aptallığımı hissedip rahatsız olurdum. | troubled by=-den rahatsız; a sense of=... duygusu; my own=kendi; trust=(burada) sanmak, güvenmek
+I had heard what he had heard, and I had seen what he had seen. | Onun duyduğunu duymuş, gördüğünü görmüştüm. | what=-diği şey
+Yet from his words it was evident that he saw clearly not only what had happened but also what was about to happen. | Oysa sözlerinden, yalnızca olanı değil, olacağı da açıkça gördüğü belliydi. | not only ... but also=yalnızca ... değil, aynı zamanda; about to=-mek üzere; yet=oysa
+
+When I arrived, I found Holmes with two men. | Vardığımda Holmes'u iki adamla buldum.
+One of them was Peter Jones, the police agent, and the other was a long, thin, sad-faced man named Merryweather, who was the director of the bank. | Biri polis memuru Peter Jones, öbürü bankanın müdürü olan, uzun boylu, zayıf, üzgün yüzlü Merryweather'dı. | one of them=onlardan biri; the other=öbürü; named=adında; sad-faced=üzgün yüzlü; peter=özel ad
+"I hope a wild goose may not prove to be the end of our chase," observed Mr. Merryweather gloomily. | "Umarım bu iş boşa kürek çekmek olmaz," dedi Bay Merryweather kasvetle. | wild goose=yaban kazı ("wild goose chase": boşuna uğraş); prove to be=çıkmak; observed=dedi
+"You will play for a higher stake tonight than you have ever done yet," said Holmes, "and the play will be more exciting. | "Bu gece şimdiye kadarkinden daha büyük oynayacaksınız," dedi Holmes, "ve oyun daha heyecanlı olacak. | play for a higher stake=daha büyük oynamak; play=oyun; stake=ortaya konan para
+For you, Mr. Merryweather, the stake will be some thirty thousand pounds. | Sizin için ortadaki para otuz bin sterlin kadar, Bay Merryweather. | stake=ortaya konan para; some thirty thousand=otuz bin kadar; pounds=sterlin
+And for you, Jones, it will be the man upon whom you wish to lay your hands." | Senin içinse Jones, ele geçirmek istediğin adam." | lay your hands=ele geçirmek; upon whom=kimin üstüne; wish to=istemek
+"John Clay, the murderer, thief, and forger," said Jones. | "John Clay; katil, hırsız, kalpazan," dedi Jones. | john=özel ad
+"He is a young man, but he is at the head of his profession. | "Genç bir adam ama mesleğinin zirvesinde. | at the head of=-in başında, zirvesinde
+His grandfather was a royal duke, and he himself has been to Eton and Oxford. | Dedesi kraliyet düküydü, kendisi de Eton'da ve Oxford'da okudu. | he himself=kendisi; been to=-e gitmiş
+I have been on his track for years and have never set eyes on him yet." | Yıllardır izini sürüyorum ama yüzünü bir kez bile görmedim." | on his track=izinde; for years=yıllardır; set eyes on=görmek
+
+We drove through an endless maze of gas-lit streets until we reached the bank. | Bankaya varana dek gaz lambalarıyla aydınlanan, uçsuz bucaksız bir sokak labirentinden geçtik. | drove through=içinden (arabayla) geçti; gas-lit=gaz lambasıyla aydınlatılan
+Mr. Merryweather led us down some winding stone steps and through a heavy gate into a huge cellar, which was piled with massive boxes. | Bay Merryweather bizi kıvrılan taş basamaklardan indirdi ve ağır bir kapıdan geçirip dev sandıkların yığılı olduğu koca bir mahzene götürdü. | led us down=bizi aşağı götürdü; piled with=ile yığılı; steps=basamaklar
+"You are not very vulnerable from above," Holmes remarked, holding up his lantern. | "Yukarıdan pek saldırıya açık değilsiniz," dedi Holmes fenerini kaldırarak. | holding up=kaldırarak; from above=yukarıdan
+"Nor from below," said Mr. Merryweather, striking his stick upon the stones on the floor. | "Aşağıdan da değiliz," dedi Bay Merryweather, bastonunu yerdeki taşlara vurarak. | nor=... de değil; from below=aşağıdan; striking=vurarak; stick=baston
+"Why, dear me, it sounds quite hollow!" he cried in surprise. | "Aman, sesi bomboş geliyor!" diye şaşkınlıkla haykırdı. | why dear me=aman Tanrım; why=(şaşırma) aa; dear me=aman; cried=haykırdı; in surprise=şaşkınlıkla; sounds=sesi geliyor
+"I must really ask you to be a little more quiet," said Holmes severely. | "Sizden biraz daha sessiz olmanızı rica etmek zorundayım," dedi Holmes sertçe. | a little=biraz
+"Would you have the goodness to sit down upon one of those boxes, and not to interfere?" | "Lütfen şu sandıklardan birine oturup karışmamak nezaketini gösterir misiniz?" | have the goodness to=... nezaketini göstermek; sit down=oturmak; one of=-den biri; boxes=sandıklar
+
+"It is our French gold," whispered the director. | "Konu bizim Fransız altınları," diye fısıldadı müdür.
+"We had occasion some months ago to strengthen our resources, and we borrowed thirty thousand gold coins from the Bank of France. | "Birkaç ay önce kaynaklarımızı güçlendirmemiz gerekti ve Fransa Bankası'ndan otuz bin altın borç aldık. | had occasion ... to=-mesi gerekti; france=Fransa
+It has become known that they are still lying in these boxes." | Bunların hâlâ bu sandıklarda durduğu duyuldu." | become known=duyulmuş; lying=duruyor; boxes=sandıklar
+"We must put the screen over that lantern," said Holmes, "and sit in the dark. | "Şu feneri örtmeli," dedi Holmes, "ve karanlıkta oturmalıyız. | in the dark=karanlıkta; screen=örtü, perde
+These are daring men, and although we will take them at a disadvantage, they may do us some harm unless we are careful. | Bunlar gözü pek adamlar; onları hazırlıksız yakalayacak olsak da dikkatli olmazsak bize zarar verebilirler. | at a disadvantage=elverişsiz durumda; do us some harm=bize zarar vermek
+They have only one way out, and that is back through the house into the square. | Tek çıkış yolları var, o da evden geri meydana çıkmak. | way out=çıkış yolu; back through=içinden geri; square=meydan
+I hope that you have done what I asked you, Jones?" | Umarım senden istediğimi yaptın, Jones?" | what i asked you=senden istediğim şey
+"I have an inspector and two officers waiting at the front door." | "Ön kapıda bir müfettişle iki memur bekletiyorum." | front door=ön kapı
+"Then we have stopped all the holes. And now we must be silent and wait." | "O hâlde bütün delikleri tıkadık. Şimdi sessizce beklemeliyiz." | stopped=tıkadık
+
+## A Light in the Floor | Yerdeki Işık
+What a time it seemed! | Ne kadar da uzun geldi o bekleyiş! | what a time=ne uzun süre
+It was only an hour and a quarter, yet it appeared to me that the night must have almost gone. | Yalnızca bir saat on beş dakikaydı ama bana gece neredeyse bitmiş gibi geldi. | an hour and a quarter=bir saat on beş dakika; yet=ama; must have ... gone=geçmiş olmalı; appeared to me=bana öyle geldi
+My limbs were weary and stiff, for I was afraid to change my position. | Kollarım bacaklarım yorulmuş, tutulmuştu, çünkü kıpırdamaya korkuyordum. | for=çünkü; position=duruş
+From where I sat, I could look over the box towards the floor. | Oturduğum yerden sandığın üstünden yere doğru bakabiliyordum. | from where=-diği yerden; look over=üstünden bakmak
+Suddenly, my eyes caught the glint of a light. | Birden gözüme bir ışık parıltısı ilişti. | my eyes caught=gözüme ilişti
+At first, it was only a faint spark upon the stone pavement. | Başta taş zeminde yalnızca sönük bir kıvılcımdı. | at first=başta; stone pavement=taş zemin
+Then it lengthened out until it became a yellow line, and then, without any warning or sound, a gap seemed to open. | Sonra uzayıp sarı bir çizgi oldu; derken hiçbir uyarı ve ses olmadan bir yarık açılır gibi oldu. | lengthened out=uzadı; seemed to=gibi göründü; line=çizgi
+A hand appeared, a white, almost womanly hand, which felt about in the centre of the little area of light. | Bir el belirdi; beyaz, neredeyse kadın eli gibi bir el, küçük ışık halkasının ortasını yokladı. | felt about=el yordamıyla yokladı; appeared=belirdi
+
+Its disappearance was only for a moment. | Elin kayboluşu yalnızca bir an sürdü. | for a moment=bir an için
+With a tearing sound, one of the broad white stones turned over upon its side and left a square hole, through which streamed the light of a lantern. | Bir yırtılma sesiyle geniş beyaz taşlardan biri yan döndü ve içinden fener ışığı süzülen kare bir delik bıraktı. | one of=-den biri; turned over upon its side=yan döndü; through which=içinden; streamed=süzüldü, aktı; square=kare
+Over the edge there peeped a clean-cut, boyish face, which looked keenly around. | Kenardan düzgün hatlı, çocuksu bir yüz uzanıp çevreye dikkatle baktı. | clean-cut=düzgün hatlı; there peeped=göründü, dikizledi; looked ... around=çevresine baktı
+In another instant he stood at the side of the hole and was pulling after him a companion with very red hair. | Bir an sonra deliğin kenarında durmuş, ardından kıpkızıl saçlı bir arkadaşını çekiyordu. | in another instant=bir an sonra; at the side of=kenarında; after him=ardından
+"It's all clear," he whispered. "Have you the chisel and the bags? Great Scott! Jump, Archie, jump!" | "Ortalık temiz," diye fısıldadı. "Keskiyle torbalar sende mi? Eyvah! Atla Archie, atla!" | all clear=ortalık temiz; great scott=eyvah, vay canına; have you=sende var mı
+
+Sherlock Holmes had sprung out and seized the intruder by the collar. | Sherlock Holmes öne fırlamış, davetsiz konuğu yakasından yakalamıştı. | sprung out=ortaya fırlamış; by the collar=yakasından
+The other dived down the hole, and I heard the sound of cloth tearing as Jones clutched at his coat. | Öbürü delikten aşağı daldı; Jones paltosuna yapışınca yırtılan kumaşın sesini duydum. | the other=öbürü; dived down=aşağı daldı; clutched at=-e yapıştı; as=-ken, -ince
+The light flashed upon the barrel of a revolver, but Holmes's hunting crop came down on the man's wrist, and the pistol clinked upon the stone floor. | Işık bir tabancanın namlusunda parladı ama Holmes'un kırbacı adamın bileğine indi ve silah taş zeminde şıngırdadı. | hunting crop=av kırbacı; came down on=-e indi; barrel=namlu
+"It's no use, John Clay," said Holmes calmly. "You have no chance at all." | "Boşuna, John Clay," dedi Holmes sakince. "Hiç şansın yok." | it's no use=boşuna; at all=hiç; john=özel ad
+"So I see," the other answered with the utmost coolness. | "Görüyorum," diye son derece soğukkanlı cevap verdi öbürü. | so i see=öyle görünüyor; the other=öbürü; with the utmost coolness=son derece soğukkanlı
+"I fancy that my friend is all right, though." | "Ama arkadaşım kurtulmuştur sanırım." | i fancy=sanırım; all right=iyi, güvende; though=ama, yine de
+"There are three men waiting for him at the door." | "Kapıda onu bekleyen üç adam var." | there are=var; waiting for=-i bekleyen
+"Oh, indeed! You seem to have done the thing very completely. I must compliment you." | "Ya, demek öyle! İşi eksiksiz yapmışsınız. Sizi kutlamalıyım." | indeed=demek öyle; seem to=gibi görünüyor
+"And I you," Holmes answered. "Your red-headed idea was very new and effective." | "Ben de sizi," diye cevap verdi Holmes. "Kızıl saçlılar fikriniz çok yeni ve etkiliydi." | and i you=ben de sizi; red-headed=kızıl saçlı
+
+## Holmes Explains | Holmes Açıklıyor
+"You see, Watson," he explained in the early hours of the morning, as we sat in Baker Street, "it was perfectly obvious from the first what the object of this fantastic business must be. | "Bak Watson," diye açıkladı sabahın erken saatlerinde Baker Sokağı'nda otururken, "bu akıl almaz işin amacının ne olduğu baştan beri apaçıktı. | you see=bak, anlıyorsun ya; from the first=baştan beri; object=amaç; perfectly obvious=apaçık; as=-ken; must be=olmalı
+The advertisement and the copying were simply a way to get a not very bright pawnbroker out of his shop for a number of hours every day. | İlan ve kopyalama işi, pek de zeki olmayan bir rehinciyi her gün birkaç saat dükkânından uzak tutmanın yoluydu yalnızca. | get ... out of=-den çıkarmak; a number of=birkaç; bright=zeki; copying=kopyalama işi; simply=yalnızca
+The method was no doubt suggested to Clay's clever mind by the colour of his accomplice's hair. | Bu yöntemi Clay'in parlak zekâsına suç ortağının saç rengi esinlemiş olmalı. | no doubt=kuşkusuz; suggested to=aklına getirdi
+Four pounds a week was a lure which must draw him, and what was it to them, who were playing for thousands? | Haftada dört sterlin onu mutlaka çekecek bir yemdi; binler için oynayan bu adamlara dört sterlin neydi ki? | pounds=sterlin; a week=haftada; what was it to them=onlar için neydi ki; draw=çekmek; playing for=-i için oynuyor
+
+"From the moment I heard that the assistant worked for half wages, it was obvious that he had some strong motive for being there. | "Yardımcının yarım maaşa çalıştığını duyduğum andan beri, orada bulunmak için güçlü bir nedeni olduğu belliydi. | from the moment=-diği andan beri; half wages=yarım maaş; motive for=... için neden
+The man's business was small, and there was nothing in his house worth such elaborate preparations. | Adamın işi küçüktü, evinde bu kadar ince hazırlığa değecek bir şey yoktu. | worth=-e değer; there was nothing=hiçbir şey yoktu
+It must, then, be something out of the house. | Öyleyse aranan şey evin dışında olmalıydı. | out of=dışında; then=öyleyse; must ... be=olmalı
+What could it be? I thought of the assistant's fondness for photography, and his trick of vanishing into the cellar. | Ne olabilirdi? Yardımcının fotoğraf merakını ve mahzene inip kaybolma âdetini düşündüm. | thought of=-i düşündüm; fondness for=-e düşkünlük; trick of=... âdeti
+The cellar! He was doing something there which took many hours a day for months on end. | Mahzen! Orada aylarca, her gün saatler süren bir şey yapıyordu. | for months on end=aylarca, aralıksız; a day=günde; took=(zaman) aldı
+I could think of nothing except that he was running a tunnel to some other building. | Başka bir binaya tünel kazdığından başka bir şey gelmiyordu aklıma. | think of=akla getirmek; running a tunnel=tünel kazıyor
+
+"I surprised you by beating upon the pavement with my stick. | "Bastonumla kaldırıma vurarak seni şaşırtmıştım. | beating upon=-e vurarak; stick=baston
+I wanted to find out whether the cellar stretched out in front or behind, and it was not in front. | Mahzenin öne mi arkaya mı uzandığını öğrenmek istiyordum; öne değildi. | find out=öğrenmek; stretched out=uzanıyordu; in front=önde
+Then I rang the bell, and, as I hoped, the assistant answered it. | Sonra kapıyı çaldım, umduğum gibi yardımcı açtı. | as i hoped=umduğum gibi; rang the bell=zili çaldım; answered it=kapıyı açtı
+You must yourself have noticed how worn and stained the knees of his trousers were; they spoke of hours of digging. | Pantolonunun dizlerinin ne kadar aşınmış ve lekeli olduğunu sen de fark etmişsindir; saatlerce kazdığını ele veriyordu. | must ... have noticed=fark etmiş olmalısın; spoke of=-i ele veriyordu; how worn=ne kadar aşınmış; yourself=kendin
+The only remaining question was what they were digging for. | Geriye tek soru kalıyordu: Ne için kazıyorlardı? | digging for=bulmak için kazıyor
+I walked around the corner, saw that the bank was next to our friend's shop, and felt that I had solved my problem." | Köşeyi döndüm, bankanın dostumuzun dükkânına bitişik olduğunu gördüm ve sorunu çözdüğümü anladım." | around the corner=köşeyi dönünce; next to=bitişiğinde
+
+"And how could you tell that they would make their attempt tonight?" I asked. | "Peki bu gece deneyeceklerini nereden bildin?" diye sordum. | tell=anlamak, bilmek; make their attempt=denemelerini yapmak
+"When they closed their League offices, it was a sign that they cared no longer about Mr. Wilson's presence; in other words, that they had completed their tunnel. | "Dernek bürosunu kapatmaları, Bay Wilson'ın varlığını artık umursamadıklarını, başka bir deyişle tüneli bitirdiklerini gösteriyordu. | no longer=artık değil; in other words=başka bir deyişle; league=dernek; cared ... about=umursadı
+But it was essential that they should use it soon, as it might be discovered or the gold might be removed. | Ama onu hemen kullanmaları şarttı, çünkü tünel bulunabilir ya da altınlar taşınabilirdi. | as=çünkü; essential=şart, çok önemli
+Saturday would suit them better than any other day, as it would give them two days for their escape." | Cumartesi onlara başka her günden daha uygundu, çünkü kaçmak için iki gün kazandırırdı." | suit=uygun gelmek; as=çünkü
+
+"You reasoned it out beautifully," I exclaimed in unfeigned admiration. | "Harika bir akıl yürütme," diye içten bir hayranlıkla haykırdım. | reasoned it out=akıl yürütüp çözdün; in ... admiration=hayranlıkla
+"It saved me from boredom," he answered, yawning. | "Beni can sıkıntısından kurtardı," diye esneyerek cevap verdi. | saved ... from=-den kurtardı
+"My life is spent in one long effort to escape from the commonplaces of existence, and these little problems help me to do so." | "Hayatım, varoluşun sıradanlığından kaçmak için harcanan uzun bir çabayla geçiyor; bu küçük sorunlar da bana yardımcı oluyor." | is spent in=ile geçiyor; escape from=-den kaçmak; to do so=bunu yapmaya
+"And you are a benefactor of the race," said I. | "Ve insanlığa iyilik ediyorsun," dedim. | the race=insanlık; said i=dedim
+He shrugged his shoulders. | Omuz silkti. | shrugged his shoulders=omuz silkti
+"Well, perhaps, after all, it is of some little use," he remarked. | "Eh, belki de sonuçta azıcık işe yarıyordur," dedi. | well=eh; after all=sonuçta; of some little use=azıcık işe yarar

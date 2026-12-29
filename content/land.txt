@@ -1,0 +1,254 @@
+id: land
+title: How Much Land Does a Man Need?
+tr: İnsana Ne Kadar Toprak Lazım?
+level: B1
+author: Lev Tolstoy
+kind: Uyarlama
+about: Çiftçi Pahom yeterince toprağı olsa kimseden korkmayacağını söyler. Şeytan da bunu duyar.
+names: Pahom, Volga, Bashkirs, Bashkir
+---
+## Two Sisters | İki Kız Kardeş
+A woman from the city came to visit her younger sister in the country. | Şehirde yaşayan bir kadın, köydeki küçük kız kardeşini ziyarete geldi. | in the country=kırsalda, köyde; younger sister=küçük kız kardeş
+The older sister was married to a merchant, and the younger one was married to a farmer. | Abla bir tüccarla, küçük kardeş ise bir çiftçiyle evliydi. | older sister=abla; married to=ile evli; one=olan (kardeş yerine)
+While they were drinking tea, the older sister began to talk about her life in the city. | Çay içerlerken abla şehirdeki hayatını anlatmaya başladı.
+She described her large rooms, her children's fine clothes, and the theatres she visited. | Geniş odalarını, çocuklarının şık giysilerini ve gittiği tiyatroları anlattı. | fine=şık, kaliteli
+The younger sister felt a little hurt, so she defended her own life. | Küçük kardeş biraz kırıldı, bu yüzden kendi hayatını savundu. | a little=biraz; hurt=kırılmış; her own=kendi
+"I wouldn't change places with you," she said. | "Seninle yer değiştirmezdim," dedi. | change places with=ile yer değiştirmek
+"We live simply, but we are free from worry. | "Sade yaşıyoruz ama kaygımız yok. | free from=-den uzak
+You earn more than you need, but you could lose everything in a single day. | Siz ihtiyacınızdan fazlasını kazanıyorsunuz ama her şeyi tek bir günde kaybedebilirsiniz. | a single day=tek bir gün
+A farmer never becomes rich, but he always has enough to eat." | Çiftçi hiçbir zaman zengin olmaz ama her zaman yiyecek kadarı vardır." | enough to eat=yiyecek kadar
+
+"Enough?" laughed the older sister. | "Yetecek kadar mı?" diye güldü abla. | older sister=abla
+"Yes, if you like sharing it with the pigs and the cows! | "Evet, onu domuzlarla ve ineklerle paylaşmayı seviyorsan!
+However hard your husband works, you will die as you are living now, and so will your children." | Kocan ne kadar çok çalışırsa çalışsın, şimdi nasıl yaşıyorsanız öyle öleceksiniz, çocuklarınız da." | however hard=ne kadar çok ... olursa olsun; as=gibi, nasılsa öyle; so will=de öyle olacak
+"What of it?" answered the younger one. | "Ne olmuş yani?" diye cevap verdi küçük kardeş. | what of it=ne olmuş yani; one=olan (kardeş yerine)
+"Our work is rough, but we don't have to bow to anyone. | "İşimiz ağır ama kimseye boyun eğmek zorunda değiliz. | rough=zahmetli, kaba; don't have to=zorunda değiliz; bow to=boyun eğmek
+In the city, you are surrounded by temptations. | Şehirde etrafınız ayartıcı şeylerle dolu. | surrounded by=ile çevrili
+Today everything is fine, but tomorrow your husband may start gambling or drinking." | Bugün her şey yolunda ama yarın kocan kumara ya da içkiye başlayabilir." | fine=yolunda
+
+Pahom, the farmer, was lying on top of the warm stove and listening to the women. | Çiftçi Pahom sıcak sobanın üstünde yatıyor, kadınları dinliyordu. | on top of=üstünde; lying=uzanıyor, yatıyor; listening to=dinliyor
+"It is perfectly true," he thought. | "Tamamen doğru," diye düşündü. | perfectly true=tamamen doğru
+"We are busy with the earth from childhood, so we have no time for foolish ideas. | "Çocukluktan beri toprakla uğraşıyoruz, saçma fikirlere vaktimiz yok. | busy with=ile meşgul; earth=toprak
+Our only trouble is that we don't have enough land. | Tek derdimiz yeterince toprağımızın olmaması. | land=toprak, arazi; trouble=dert
+If I had plenty of land, I wouldn't be afraid of the Devil himself!" | Bol toprağım olsaydı şeytanın kendisinden bile korkmazdım!" | plenty of=bol; land=toprak, arazi; afraid of=-den korkan
+
+The women finished their tea, talked about dresses for a while, and went to sleep. | Kadınlar çaylarını bitirdi, bir süre elbiselerden konuştu ve uyumaya gitti. | for a while=bir süre; went to sleep=uyumaya gitti
+But the Devil had been sitting behind the stove, and he had heard everything. | Ama şeytan sobanın arkasında oturuyordu ve her şeyi duymuştu.
+He was pleased that the farmer had boasted. | Çiftçinin böbürlenmesine sevinmişti. | pleased that=-diğine memnun
+"All right," thought the Devil. | "Pekâlâ," diye düşündü şeytan. | all right=pekâlâ
+"We will have a little contest, you and I. | "Seninle küçük bir yarışma yapacağız.
+I will give you land enough, and by means of that land I will get you into my power." | Sana yeterince toprak vereceğim ve o toprak sayesinde seni avucumun içine alacağım." | land=toprak, arazi; by means of=yoluyla, sayesinde; get you into my power=seni avucumun içine almak
+
+## The First Field | İlk Tarla
+Near the village lived a lady who owned about three hundred acres. | Köyün yakınında üç yüz akre kadar arazisi olan bir hanım yaşıyordu. | about=yaklaşık
+She had always been on good terms with the farmers until she hired an old soldier as her manager. | Yaşlı bir askeri kâhya olarak tutana kadar çiftçilerle arası hep iyi olmuştu. | on good terms with=ile arası iyi; manager=kâhya, yönetici; as=olarak
+This man began to fine people for every small thing. | Bu adam her küçük şey için insanlara para cezası kesmeye başladı. | fine=para cezası kesmek
+However careful Pahom tried to be, a horse would run into the lady's field, or a cow would find its way into her garden. | Pahom ne kadar dikkatli olmaya çalışsa da ya bir at hanımın tarlasına girer ya da bir inek bahçesine dalardı. | however careful=ne kadar dikkatli ... olsa da; would=-ardı (geçmişte tekrarlanan); find its way into=bir yolunu bulup girmek; run into=koşup girmek
+Each time he had to pay, and each time he went home in a bad mood and was unkind to his family. | Her seferinde para ödemek zorunda kalır, her seferinde eve keyifsiz döner, ailesine kötü davranırdı. | each time=her seferinde; had to=zorundaydı; in a bad mood=keyfi kaçık; went home=eve gitti
+
+That winter, the news spread that the lady was going to sell her land. | O kış hanımın toprağını satacağı haberi yayıldı. | was going to=-ecekti; land=toprak, arazi
+The farmers were alarmed. | Çiftçiler telaşlandı. | alarmed=telaşlanmış
+"If a stranger buys it," they said, "he will trouble us with worse fines than the lady's manager." | "Onu bir yabancı alırsa," dediler, "bize hanımın kâhyasından da ağır cezalar keser." | fines=para cezaları; trouble=başına dert açmak; manager=kâhya, yönetici
+They tried to buy the land together, but the Devil made them quarrel, and they could not agree. | Toprağı birlikte almaya çalıştılar ama şeytan aralarını bozdu ve anlaşamadılar. | land=toprak, arazi; made them quarrel=onları kavga ettirdi
+So they decided to buy it separately, each according to his means. | Bunun üzerine herkes bütçesine göre ayrı ayrı almaya karar verdi. | according to his means=bütçesine göre; so=bu yüzden
+Pahom heard that a neighbour was buying fifty acres, and he felt envious. | Pahom bir komşusunun elli akrelik bir yer aldığını duydu ve kıskandı.
+"Look at that," he said to his wife. | "Şuna bak," dedi karısına. | look at=bakmak
+"The land is being sold, and I will get none of it." | "Toprak satılıyor ve bana hiç kalmayacak." | is being sold=satılıyor; land=toprak, arazi; none of it=hiçbiri
+
+They had one hundred roubles saved. | Biriktirilmiş yüz rubleleri vardı. | saved=biriktirilmiş
+They sold a young horse and half of their bees, and they sent one of their sons out to work. | Genç bir atla arılarının yarısını sattılar, oğullarından birini çalışmaya gönderdiler. | half of=yarısı; one of=-den biri
+They borrowed the rest from a brother-in-law. | Gerisini bir akrabadan, kayınbiraderden borç aldılar. | the rest=gerisi; brother-in-law=kayınbirader
+In this way, they scraped together half the price, and Pahom promised to pay the other half within two years. | Böylece fiyatın yarısını zar zor denkleştirdiler; Pahom diğer yarısını iki yıl içinde ödemeye söz verdi. | in this way=böylece; scraped together=zar zor denkleştirdi
+Now he had forty acres of his own, with a little wood on one side. | Artık bir kenarında küçük bir koru olan, kendine ait kırk akrelik bir yeri vardı. | of his own=kendine ait; wood=koru, küçük orman
+
+He borrowed seed and sowed it, and the harvest was good. | Borç tohum alıp ekti ve hasat iyi oldu.
+Within a year, he had paid off all his debts. | Bir yıl içinde bütün borçlarını kapatmıştı. | paid off=borcu kapattı
+So he became a landowner, ploughing his own fields and feeding his animals on his own grass. | Böylece kendi tarlalarını süren, hayvanlarını kendi otuyla besleyen bir toprak sahibi oldu. | his own=kendi; so=böylece
+When he went out to look at his growing corn, his heart filled with joy. | Büyüyen ekinine bakmaya çıktığında yüreği sevinçle dolardı. | went out=dışarı çıktı; look at=bakmak; filled with=ile doldu; corn=ekin
+The grass that grew there and the flowers that bloomed there seemed different from any others. | Orada biten otlar, orada açan çiçekler başka hiçbir yerdekine benzemiyor gibiydi. | different from=-den farklı
+He had passed that land many times before, and it had looked the same as any other land. | Daha önce o topraktan defalarca geçmişti ve orası ona herhangi bir topraktan farksız görünmüştü. | the same as=ile aynı; land=toprak, arazi; many times=defalarca
+Now it seemed quite different. | Şimdi ise bambaşka görünüyordu.
+
+## A Visitor by the Fire | Ateş Başında Bir Konuk
+Everything would have been perfect if the neighbours had respected his fields. | Komşular tarlalarına saygı gösterseydi her şey kusursuz olurdu. | would have been=olurdu
+But their cows wandered into his meadows, and their horses got among his corn. | Ama inekleri onun çayırlarına dalıyor, atları ekininin arasına giriyordu. | got among=arasına girdi; corn=ekin; wandered into=başıboş girdi
+At first, Pahom forgave them, because he knew that they did not have enough land. | Pahom başta onları bağışladı, çünkü yeterince toprakları olmadığını biliyordu. | at first=başta; land=toprak, arazi
+But after a while, he lost his patience and complained to the court. | Ama bir süre sonra sabrı tükendi ve mahkemeye şikâyet etti. | after a while=bir süre sonra; lost his patience=sabrı tükendi
+"If I say nothing, they will destroy everything I have," he thought. | "Bir şey demezsem elimde ne varsa mahvedecekler," diye düşündü.
+So he gave them one lesson, and then another, and two or three farmers were fined. | Böylece onlara önce bir, sonra bir ders daha verdi; iki üç çiftçiye para cezası kesildi. | were fined=para cezası yedi; so=böylece
+After that, his neighbours disliked him and sometimes let their animals in on purpose. | Bundan sonra komşuları ondan hoşlanmaz oldu ve bazen hayvanlarını kasten içeri saldılar. | let ... in=içeri saldı; on purpose=kasten
+Although Pahom had more land, his place in the community was much worse than before. | Pahom'un toprağı artmıştı ama köydeki yeri eskisinden çok daha kötüydü. | much worse=çok daha kötü; land=toprak, arazi; place=yer, konum
+
+One evening, a traveller passed through the village and stayed for the night. | Bir akşam köyden bir yolcu geçti ve gece orada kaldı. | passed through=içinden geçti; for the night=o gece için
+He said that he came from beyond the Volga, where he had been working. | Volga'nın ötesinden, çalıştığı yerden geldiğini söyledi.
+"Many people are settling there now," he said. | "Şimdi oraya pek çok insan yerleşiyor," dedi.
+"Each man who joins the community receives twenty-five acres for free. | "Topluluğa katılan her erkeğe bedava yirmi beş akrelik yer veriliyor. | for free=bedava
+The soil is so good that the rye grows as high as a horse. | Toprak o kadar iyi ki çavdar at boyu uzuyor. | so good that=o kadar iyi ki; as high as=kadar yüksek
+One farmer arrived with nothing but his bare hands, and now he has six horses and two cows." | Bir çiftçi çıplak ellerinden başka hiçbir şeyi olmadan geldi, şimdi altı atı ve iki ineği var." | nothing but=-den başka hiçbir şey
+
+Pahom's heart was filled with desire. | Pahom'un yüreği arzuyla doldu. | filled with=ile dolu
+"Why should I suffer in this narrow hole," he thought, "if one can live so well elsewhere? | "Başka yerde bu kadar iyi yaşanabiliyorsa," diye düşündü, "neden bu daracık delikte sıkıntı çekeyim? | one=insan (genel anlamda)
+I will sell my land and my house here, and with the money I will start again." | Buradaki toprağımı ve evimi satar, o parayla yeniden başlarım." | land=toprak, arazi; start again=yeniden başlamak
+In the summer, he travelled down the Volga by boat and then walked another three hundred miles. | Yazın tekneyle Volga boyunca indi, sonra üç yüz mil daha yürüdü. | by boat=tekneyle; another=daha
+It was just as the stranger had said. | Her şey tam yabancının söylediği gibiydi. | just as=tıpkı ... gibi
+In the spring, he sold everything at a profit and moved his whole family. | Baharda her şeyi kârla sattı ve bütün ailesini taşıdı. | at a profit=kârla
+
+## Never Enough | Hiç Yetmez
+In the new place, Pahom was given a hundred and twenty-five acres for himself and his sons. | Yeni yerde Pahom'a kendisi ve oğulları için yüz yirmi beş akrelik yer verildi. | was given=verildi
+He put up the buildings he needed and bought cattle. | Gereken binaları yaptı ve sığır aldı. | put up=inşa etti
+He was ten times better off than he had been before. | Durumu eskisinden on kat daha iyiydi. | better off=durumu daha iyi; ten times=on kat
+At first, in the excitement of building and settling down, he was pleased with everything. | Başta, ev kurma ve yerleşme heyecanıyla her şeyden memnundu. | at first=başta; settling down=yerleşme; pleased with=-den memnun
+But when he got used to it, he began to think that even here he did not have enough land. | Ama alışınca, burada bile yeterince toprağı olmadığını düşünmeye başladı. | got used to=alıştı; land=toprak, arazi
+
+He wanted to grow wheat every year, and wheat needs fresh soil. | Her yıl buğday yetiştirmek istiyordu, buğday ise dinlenmiş toprak ister. | fresh=taze, dinlenmiş
+So he rented extra fields from a dealer, but they were more than ten miles from the village. | Bu yüzden bir tüccardan ek tarla kiraladı ama tarlalar köyden on milden uzaktı. | so=bu yüzden
+He noticed that some farmers lived on separate farms and were growing rich. | Bazı çiftçilerin ayrı çiftliklerde yaşayıp zenginleştiğini fark etti. | growing rich=zenginleşiyor
+"If I bought land of my own," he thought, "I would be independent, and there would be no more trouble." | "Kendime ait toprak alsam," diye düşündü, "bağımsız olurdum, dert de kalmazdı." | of my own=kendime ait; no more=artık hiç; trouble=dert; land=toprak, arazi
+
+For three years, he rented land and saved money. | Üç yıl boyunca toprak kiraladı ve para biriktirdi. | saved=biriktirdi; land=toprak, arazi
+He could have lived comfortably, but he was tired of asking others for land every year. | Rahatça yaşayabilirdi ama her yıl başkalarından toprak istemekten bıkmıştı. | could have lived=yaşayabilirdi (ama yaşamadı); tired of=-den bıkmış; asking ... for=-den istemek; land=toprak, arazi
+Finally, he found a man who was in difficulties and wanted to sell thirteen hundred acres cheaply. | Sonunda sıkıntıda olan ve bin üç yüz akrelik yerini ucuza satmak isteyen birini buldu. | in difficulties=zor durumda; thirteen hundred=bin üç yüz
+They bargained for a long time and settled on fifteen hundred roubles. | Uzun süre pazarlık ettiler ve bin beş yüz rublede anlaştılar. | for a long time=uzun süre; settled on=-de karar kıldılar; fifteen hundred=bin beş yüz
+The deal was almost done when a passing dealer stopped at Pahom's house to feed his horses. | Anlaşma neredeyse tamamdı ki yoldan geçen bir tüccar atlarını yemlemek için Pahom'un evinde durdu. | passing=yoldan geçen
+
+They drank tea together, and the dealer said that he was returning from the distant land of the Bashkirs. | Birlikte çay içtiler; tüccar uzaktaki Başkurt ülkesinden döndüğünü söyledi. | land=ülke
+"I bought thirteen thousand acres there," he said, "and I paid only one thousand roubles." | "Orada on üç bin akrelik yer aldım," dedi, "ve yalnızca bin ruble ödedim."
+"How is that possible?" asked Pahom. | "Bu nasıl mümkün olur?" diye sordu Pahom.
+"You only need to make friends with the chiefs," the man explained. | "Yapman gereken tek şey reislerle dost olmak," diye açıkladı adam. | make friends with=ile dost olmak
+"I gave them some robes, some carpets, and a box of tea, and I gave wine to those who would drink it. | "Onlara birkaç kaftan, halı ve bir kutu çay verdim, içenlere de şarap. | those who=-en kimseler
+You could not walk around all their land in a year, and nobody has ever ploughed it." | Bir yılda bile bütün topraklarının çevresini dolaşamazsın ve oraları hiç kimse sürmemiş." | walk around=çevresini yürüyerek dolaşmak; land=toprak, arazi
+"Why should I pay fifteen hundred roubles here," thought Pahom, "when I can get ten times as much there?" | "Orada on katını alabilecekken," diye düşündü Pahom, "neden burada bin beş yüz ruble ödeyeyim?" | ten times as much=on katı kadar; fifteen hundred=bin beş yüz; when=-ken, madem ki
+
+## The Land of the Bashkirs | Başkurtların Ülkesi
+Pahom left his wife to look after the farm and started on the journey with one servant. | Pahom çiftliğe bakması için karısını bıraktı ve bir hizmetçiyle yola çıktı. | look after=bakmak, ilgilenmek; started on the journey=yola çıktı
+On the way, they bought tea, wine, and other presents, as the dealer had advised. | Yolda, tüccarın öğütlediği gibi çay, şarap ve başka hediyeler aldılar. | on the way=yolda; as=gibi
+On the seventh day, after more than three hundred miles, they came to the place where the Bashkirs had put up their tents. | Yedinci gün, üç yüz milden fazla yol gittikten sonra Başkurtların çadırlarını kurduğu yere vardılar. | put up=kurdu
+It was exactly as the dealer had described it. | Tam tüccarın anlattığı gibiydi. | exactly as=tam ... gibi
+The people lived on the open plain, by a river, and their horses moved over the grass in great herds. | İnsanlar açık ovada, bir nehir kıyısında yaşıyor, atları büyük sürüler hâlinde otların üstünde dolaşıyordu. | by=kıyısında; plain=ova; great=büyük; in ... herds=sürüler hâlinde
+They were cheerful and friendly, and they spent the whole summer without thinking about work. | Neşeli ve cana yakındılar, bütün yazı iş düşünmeden geçirirlerdi. | thinking about=hakkında düşünmek; spent=geçirdi
+
+As soon as they saw Pahom, they came out of their tents and gathered around him. | Pahom'u görür görmez çadırlarından çıkıp çevresinde toplandılar. | as soon as=-er -mez; came out of=-den çıktı; gathered around=çevresinde toplandı
+He handed out the presents, and the Bashkirs were delighted. | Hediyeleri dağıttı, Başkurtlar çok sevindi. | handed out=dağıttı
+They talked among themselves for a while, and then the interpreter spoke. | Bir süre kendi aralarında konuştular, sonra tercüman söze girdi. | among themselves=kendi aralarında; for a while=bir süre
+"They wish to tell you that they like you," he said. | "Sizi sevdiklerini söylemek istiyorlar," dedi. | wish to=istemek
+"It is our custom to do everything we can to please a guest and to repay him for his gifts. | "Konuğu memnun etmek ve hediyelerine karşılık vermek için elimizden geleni yapmak âdetimizdir. | do everything we can=elimizden geleni yapmak; repay=karşılığını vermek
+Now tell us which of our things please you best." | Şimdi söyleyin, bizde en çok ne hoşunuza gidiyor?" | please=hoşuna gitmek; best=en çok
+"What pleases me best here is your land," answered Pahom. | "Burada en çok hoşuma giden şey toprağınız," diye cevap verdi Pahom. | pleases=hoşuna gidiyor; best=en çok; land=toprak, arazi
+
+While they were discussing this, a man in a large fox-fur cap entered the tent. | Bunu konuşurlarken tilki kürkünden büyük bir kalpak giymiş bir adam çadıra girdi. | cap=kalpak; fox-fur=tilki kürkü
+Everyone became silent and stood up. | Herkes susup ayağa kalktı. | stood up=ayağa kalktı
+"This is our chief," said the interpreter. | "Bu bizim reisimiz," dedi tercüman.
+Pahom immediately gave him the best robe and five pounds of tea. | Pahom hemen ona en iyi kaftanı ve beş libre çay verdi. | pounds=libre (yaklaşık yarım kilo)
+The chief accepted them, sat down in the place of honour, and listened. | Reis hediyeleri kabul etti, baş köşeye oturdu ve dinledi. | sat down=oturdu; place of honour=baş köşe
+"Well, let it be so," he said at last. | "Peki, öyle olsun," dedi sonunda. | well=peki; let it be so=öyle olsun; at last=sonunda
+"Choose whatever land you like; we have plenty of it." | "Beğendiğin toprağı seç; bizde bol bol var." | whatever=hangi ... olursa; plenty of=bol; land=toprak, arazi
+
+"And what will the price be?" asked Pahom. | "Peki fiyatı ne olacak?" diye sordu Pahom.
+"Our price is always the same: one thousand roubles a day." | "Fiyatımız hep aynıdır: Günü bin ruble." | a day=gün başına
+Pahom did not understand. | Pahom anlamadı.
+"A day? What kind of measure is that?" | "Gün mü? Bu nasıl bir ölçü?" | what kind of=ne tür
+"We do not know how to measure land," said the chief, "so we sell it by the day. | "Biz toprak ölçmeyi bilmeyiz," dedi reis, "o yüzden gün hesabıyla satarız. | how to=nasıl ... -ileceğini; by the day=gün hesabıyla; land=toprak, arazi
+As much as you can walk around on your feet in a day is yours. | Bir günde yürüyerek çevresini dolaşabildiğin kadarı senindir. | as much as=kadarı; walk around=çevresini yürüyerek dolaşmak; on your feet=yaya
+But there is one condition: if you don't return on the same day to the spot where you started, your money is lost." | Ama bir şart var: Başladığın yere aynı gün dönmezsen paran yanar." | there is=var; is lost=kaybedilir, yanar
+
+"But how can I mark the way that I have gone?" | "Peki gittiğim yolu nasıl işaretleyeceğim?"
+"We will go to any place you like and stay there. | "İstediğin yere gider, orada bekleriz. | any place you like=istediğin yer
+You must start from that spot and take a spade with you. | O noktadan başlamalı ve yanına bir kürek almalısın. | take ... with you=yanına almak
+Wherever you think it is necessary, dig a hole and pile up the earth. | Gerekli gördüğün her yerde bir çukur kaz ve toprağı yığ. | wherever=her nerede; pile up=yığmak; earth=toprak
+You may make as large a circle as you please, but before the sun sets, you must return." | İstediğin kadar büyük bir daire çizebilirsin ama güneş batmadan dönmelisin." | as large a circle as you please=istediğin kadar büyük bir daire; sets=batıyor
+Pahom was delighted, and they agreed to start early the next morning. | Pahom çok sevindi ve ertesi sabah erkenden başlamaya karar verdiler. | the next morning=ertesi sabah
+
+## The Dream | Rüya
+Pahom lay on a soft bed, but he could not sleep. | Pahom yumuşak bir yatakta yatıyordu ama uyuyamıyordu. | lay=uzanmıştı
+He kept thinking about the land. | Durmadan toprağı düşünüyordu. | kept thinking about=durmadan düşündü; land=toprak, arazi
+"I can easily walk thirty-five miles in a day," he thought. | "Bir günde rahatça otuz beş mil yürürüm," diye düşündü.
+"The days are long now, and within such a circle there will be an enormous amount of land! | "Şimdi günler uzun; öyle bir dairenin içinde muazzam miktarda toprak olur! | amount of=miktarda; such=böyle, öyle; land=toprak, arazi
+I will sell the poorer part and keep the best. | Kötü kısmını satar, en iyisini kendime ayırırım. | poorer=daha verimsiz, daha kötü
+I will buy two teams of oxen and hire two more men." | İki çift öküz alır, iki adam daha tutarım." | teams of oxen=çift öküz
+
+Just before dawn, he fell asleep and had a dream. | Tam şafaktan önce uykuya daldı ve bir rüya gördü. | just before=hemen önce; fell asleep=uykuya daldı; had a dream=rüya gördü
+He was lying in the same tent, and he heard somebody laughing outside. | Aynı çadırda yatıyordu ve dışarıda birinin güldüğünü duydu. | lying=yatıyor
+He went out and saw the chief, who was holding his sides and shaking with laughter. | Dışarı çıktı ve kahkahadan sarsılarak karnını tutan reisi gördü. | went out=dışarı çıktı; holding his sides=(gülmekten) karnını tutuyor; shaking with laughter=kahkahadan sarsılıyor
+"What are you laughing at?" asked Pahom, but as he came nearer, it was no longer the chief. | "Neye gülüyorsun?" diye sordu Pahom ama yaklaşınca onun reis olmadığını gördü. | laughing at=-e gülmek; as=-ken, -dikçe; no longer=artık değil
+It was the dealer who had visited his house. | Evine gelen tüccardı.
+Then it was the traveller from the Volga, who had come to him long ago. | Sonra uzun zaman önce ona gelen Volgalı yolcu oldu. | long ago=uzun zaman önce
+And then he saw that it was the Devil himself, with hoofs and horns, sitting there and laughing. | Ve sonra onun, toynaklı, boynuzlu şeytanın ta kendisi olduğunu gördü; oturmuş gülüyordu. | himself=ta kendisi
+In front of him lay a man with bare feet, dressed only in trousers and a shirt. | Önünde yalnızca pantolon ve gömlek giymiş, yalınayak bir adam yatıyordu. | in front of=önünde; bare feet=yalın ayak; lay=yatıyordu; dressed ... in=giymiş
+Pahom looked more closely and saw that the man was dead, and that it was himself. | Pahom daha yakından baktı ve adamın ölü olduğunu, üstelik kendisi olduğunu gördü. | more closely=daha yakından
+He woke up in terror. | Dehşet içinde uyandı. | woke up=uyandı; in terror=dehşet içinde
+"What things one can dream!" he thought, and he saw that the sky was growing light. | "İnsan neler görüyor rüyasında!" diye düşündü ve gökyüzünün ağardığını gördü. | one=insan (genel anlamda); growing light=ağarıyor
+
+## The Long Walk | Uzun Yürüyüş
+The Bashkirs rode out with him and stopped on a small hill. | Başkurtlar onunla birlikte atla yola çıktı ve küçük bir tepede durdu. | rode out=atla yola çıktı
+The chief stretched out his arm towards the plain. | Reis kolunu ovaya doğru uzattı. | stretched out=uzattı; plain=ova
+"See," he said, "all this, as far as your eye can reach, is ours. | "Bak," dedi, "gözünün alabildiği kadar her yer bizim. | as far as your eye can reach=gözünün alabildiğince
+You may have any part of it you like." | Beğendiğin yerini alabilirsin."
+Pahom's eyes shone, because the land was flat, and as black as the seed of a poppy. | Pahom'un gözleri parladı, çünkü toprak dümdüz ve haşhaş tohumu kadar siyahtı. | as black as=kadar siyah; land=toprak, arazi
+The chief took off his fox-fur cap and placed it on the ground. | Reis tilki kürkü kalpağını çıkarıp yere koydu. | took off=çıkardı; cap=kalpak; fox-fur=tilki kürkü; placed=koydu
+"This will be the mark," he said. "Start from here, and return here." | "İşaretimiz bu olacak," dedi. "Buradan başla, buraya dön."
+Pahom put his money on the cap, took off his coat, and hung a bottle of water from his belt. | Pahom parasını kalpağın üstüne koydu, paltosunu çıkardı ve kemerine bir su şişesi astı. | took off=çıkardı; cap=kalpak
+The sun had hardly appeared when he started walking towards the east, with the spade over his shoulder. | Güneş daha yeni görünmüştü ki omzunda kürekle doğuya doğru yürümeye başladı. | hardly ... when=daha yeni ... -mişti ki
+
+He walked neither slowly nor quickly. | Ne yavaş ne hızlı yürüyordu. | neither ... nor=ne ... ne de
+After a thousand yards, he stopped, dug a hole, and went on. | Bin yarda sonra durdu, bir çukur kazdı ve devam etti. | went on=devam etti
+It was getting warmer, so he took off his boots and pushed them under his belt. | Hava ısınıyordu; çizmelerini çıkarıp kemerine sıkıştırdı. | getting warmer=ısınıyor; took off=çıkardı; pushed=soktu, sıkıştırdı
+Walking was easy now. | Artık yürümek kolaydı.
+"I will go another three miles," he thought, "and then turn to the left. | "Üç mil daha gider," diye düşündü, "sonra sola dönerim. | another=daha; to the left=sola
+This place is so fine that it would be a pity to lose it. | Burası o kadar güzel ki kaybetmek yazık olur. | so fine that=o kadar güzel ki; it would be a pity=yazık olur
+The further one goes, the better the land seems." | İnsan ilerledikçe toprak daha da güzel görünüyor." | the further ... the better=ne kadar ileri, o kadar iyi; one=insan (genel anlamda); land=toprak, arazi
+When he looked back, the hill was hardly visible, and the people on it looked like black ants. | Dönüp baktığında tepe güçlükle seçiliyordu, üstündeki insanlar da kara karıncalara benziyordu. | looked back=dönüp baktı; looked like=-e benziyordu; hardly visible=güçlükle görünen
+
+He dug a large hole and turned sharply to the left. | Büyük bir çukur kazdı ve keskin bir dönüşle sola saptı. | to the left=sola
+The grass was high, and it was very hot. | Otlar yüksekti ve hava çok sıcaktı.
+At noon, he sat down, ate some bread, and drank some water. | Öğlen oturup biraz ekmek yedi, biraz su içti. | sat down=oturdu
+He did not lie down, because he was afraid that he might fall asleep. | Uzanmadı, çünkü uyuyakalmaktan korkuyordu. | lie down=uzanmak; fall asleep=uyuyakalmak
+"An hour to suffer, a lifetime to live," he told himself. | "Bir saat sıkıntı, bir ömür rahatlık," dedi kendi kendine. | told himself=kendi kendine dedi
+He was about to turn left again when he noticed a damp valley. | Yeniden sola dönmek üzereydi ki nemli bir vadi fark etti. | about to=-mek üzere
+"It would be a pity to leave that out," he thought. "Flax would grow well there." | "Orayı dışarıda bırakmak yazık olur," diye düşündü. "Orada keten iyi yetişir." | it would be a pity=yazık olur; leave ... out=dışarıda bırakmak
+So he went around the valley before he dug his second corner. | Böylece ikinci köşesini kazmadan önce vadinin çevresini dolaştı. | went around=çevresini dolaştı; so=böylece
+
+Now he looked at the sun, and it was already halfway to the horizon. | Güneşe baktı; ufka giden yolun yarısını çoktan almıştı. | looked at=baktı; halfway to=-e giden yolun yarısında
+He had walked only two miles of the third side, and the hill was still ten miles away. | Üçüncü kenarın yalnızca iki milini yürümüştü ve tepe hâlâ on mil uzaktaydı.
+"My land will not be a perfect square," he thought, "but I must go straight back now." | "Arazim kusursuz bir kare olmayacak," diye düşündü, "ama artık dosdoğru dönmem gerek." | land=toprak, arazi; go straight back=dosdoğru geri dönmek
+He quickly dug a hole and turned towards the hill. | Çabucak bir çukur kazdı ve tepeye yöneldi.
+
+## Before the Sun Sets | Güneş Batmadan
+Pahom walked with difficulty now. | Pahom artık güçlükle yürüyordu. | with difficulty=güçlükle
+His bare feet were cut and bruised, and his legs were beginning to fail. | Çıplak ayakları kesik ve yara bere içindeydi, bacakları tutmaz oluyordu. | cut=kesik; fail=tutmamak, gücü tükenmek
+He longed to rest, but it was impossible if he wanted to get back before sunset. | Dinlenmeyi çok istiyordu ama gün batmadan dönmek istiyorsa bu imkânsızdı. | longed to=çok istiyordu; get back=geri dönmek
+The sun waits for no man, and it was sinking lower and lower. | Güneş kimseyi beklemez; gitgide alçalıyordu. | waits for=beklemek; lower and lower=gitgide daha alçak
+"Oh dear," he thought, "what if I have tried for too much? | "Eyvah," diye düşündü, "ya çok fazlasına heves ettiysem? | oh dear=eyvah; what if=ya ... ise; tried for=elde etmeye çalıştı
+What if I am too late?" | Ya geç kaldıysam?" | what if=ya ... ise; too late=çok geç
+He began to run, and he threw away his coat, his boots, and his bottle. | Koşmaya başladı; paltosunu, çizmelerini, şişesini attı. | threw away=attı
+He kept only the spade, which he used as a stick. | Yalnızca baston gibi kullandığı küreği tuttu. | as=olarak, gibi
+
+"I have grasped too much," he thought, "and I have ruined the whole thing." | "Çok fazlasına el uzattım," diye düşündü, "ve her şeyi mahvettim." | grasped=elini attı, kavradı
+This fear made him even more breathless. | Bu korku soluğunu daha da kesti. | made him ... breathless=soluğunu kesti; even more=daha da
+His shirt stuck to his body, and his mouth was dry. | Gömleği bedenine yapışmıştı, ağzı kurumuştu. | stuck to=-e yapıştı
+His heart was beating like a hammer. | Kalbi çekiç gibi atıyordu. | like=gibi; beating=atıyor
+He was afraid of dying, but he could not stop. | Ölmekten korkuyordu ama duramıyordu. | afraid of=-den korkan
+"After I have run all that way, they will call me a fool if I stop now," he thought. | "Bunca yolu koştuktan sonra şimdi durursam bana aptal derler," diye düşündü. | all that way=bunca yol; call=demek, adlandırmak
+He could hear the Bashkirs shouting to him, and their cries burned in his heart. | Başkurtların ona bağırdığını duyuyordu; haykırışları yüreğini yakıyordu. | shouting to=-e bağıran; cries=haykırışlar
+
+The sun was close to the edge of the earth, large and red as blood. | Güneş ufkun kenarına yaklaşmıştı; kocaman ve kan gibi kırmızıydı. | close to=-e yakın; edge of the earth=ufuk çizgisi; as=gibi, kadar
+Pahom could already see the cap on the ground, with the money on it. | Pahom yerdeki kalpağı ve üstündeki parayı şimdiden görebiliyordu. | cap=kalpak
+He could see the chief sitting there and holding his sides. | Reisin orada oturmuş, karnını tuttuğunu görüyordu. | holding his sides=(gülmekten) karnını tutuyor
+Then he remembered his dream. | O an rüyasını hatırladı.
+"There is plenty of land," he thought, "but will God let me live on it? | "Toprak bol," diye düşündü, "ama Tanrı üstünde yaşamama izin verecek mi? | plenty of=bol; there is=var; land=toprak, arazi
+I have lost my life! I will never reach that spot!" | Hayatımı kaybettim! O noktaya asla varamayacağım!"
+
+As he came to the foot of the hill, it suddenly grew dark. | Tepenin eteğine vardığında ortalık birden karardı. | as=-iken, -diğinde; foot of the hill=tepenin eteği; grew dark=karardı
+He looked up, and the sun had already set. | Başını kaldırdı; güneş çoktan batmıştı. | looked up=yukarı baktı; set=batmış
+He gave a cry: "All my work has been for nothing!" | Haykırdı: "Bütün emeğim boşa gitti!" | gave a cry=haykırdı; for nothing=boşuna
+But then he remembered that the people on the hill could still see the sun. | Ama sonra tepedekilerin güneşi hâlâ görebildiğini hatırladı.
+He took a long breath and ran up the slope. | Derin bir nefes alıp yokuşu koşarak çıktı. | took a long breath=derin nefes aldı; ran up=koşarak çıktı
+At the top it was still light, and there was the cap. | Tepede hava hâlâ aydınlıktı ve kalpak oradaydı. | at the top=tepede; light=aydınlık; cap=kalpak; there was=işte oradaydı
+In front of it sat the chief, laughing. | Önünde reis oturmuş gülüyordu. | in front of=önünde
+Pahom's legs gave way beneath him, and he fell forward and touched the cap with his hands. | Pahom'un bacakları boşaldı; öne düştü ve elleriyle kalpağa dokundu. | gave way=boşaldı, taşımadı; fell forward=öne düştü; cap=kalpak
+
+"What a fine fellow!" cried the chief. "He has gained much land!" | "Ne yaman adam!" diye haykırdı reis. "Çok toprak kazandı!" | what a fine fellow=ne yaman adam; cried=haykırdı; land=toprak, arazi
+Pahom's servant came running and tried to lift him, but blood was flowing from his mouth. | Pahom'un hizmetçisi koşarak gelip onu kaldırmaya çalıştı ama ağzından kan akıyordu. | came running=koşarak geldi
+Pahom was dead. | Pahom ölmüştü.
+The Bashkirs shook their heads with pity. | Başkurtlar acıyarak başlarını salladı. | shook their heads=başlarını salladılar; with pity=acıyarak
+His servant picked up the spade and dug a grave long enough for Pahom to lie in, and buried him in it. | Hizmetçisi küreği alıp Pahom'un sığacağı uzunlukta bir mezar kazdı ve onu oraya gömdü. | picked up=eline aldı; long enough=yeterince uzun; lie=yatmak
+Six feet, from his head to his heels, was all the land he needed. | Bütün ihtiyacı olan toprak, baştan ayağa iki metreden azdı. | six feet=altı ayak (yaklaşık 1,80 m); land=toprak; from his head to his heels=baştan ayağa
