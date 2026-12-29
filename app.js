@@ -25,7 +25,7 @@ function toast(msg, label, fn) {
 /* ---------- Kayıtlar ---------- */
 const KEY = 'satirarasi';
 const SPEEDS = [120, 160, 200, 240];
-const blank = () => ({ v: 1, cards: {}, read: {}, pos: {}, drills: {}, set: { theme: 'auto', size: 0, wpm: SPEEDS[0], voice: '', showTr: false, quiz: 'mix' } });
+const blank = () => ({ v: 1, cards: {}, read: {}, pos: {}, drills: {}, set: { theme: 'auto', size: 0, wpm: SPEEDS[0], showTr: false, quiz: 'mix' } });
 function load() {
   const b = blank();
   try {
@@ -73,36 +73,6 @@ function grade(c, g) {
   save(); nav();
 }
 const days = n => n === 0 ? 'az sonra' : n < 30 ? n + ' gün' : Math.round(n / 30) + ' ay';
-
-/* ---------- Ses ---------- */
-const synth = window.speechSynthesis;
-const voices = () => synth ? synth.getVoices().filter(v => /^en/i.test(v.lang)) : [];
-let sayRun = 0;
-function hush() { sayRun++; clearTimeout(say.timer); if (synth && (synth.speaking || synth.pending)) synth.cancel(); }
-/* Tek kelimenin ya da kalıbın telaffuzu. */
-function say(word) {
-  if (!synth) { toast('Bu cihazda telaffuz sesi yok.'); return; }
-  const busy = synth.speaking || synth.pending;
-  hush();
-  const run = sayRun, vs = voices();
-  if (synth.getVoices().length && !vs.length) { toast('Cihazda İngilizce ses yok. Nasıl ekleneceği Ayarlar sayfasında yazıyor.', 'Aç', () => { location.hash = '#/settings'; }); return; }
-  const u = new SpeechSynthesisUtterance(word.replace(/\s*\.\.\.\s*/g, ', '));
-  // Ses seçilmediyse yalnızca dil verilir; cihaz kendi varsayılan İngilizce sesini kullanır.
-  const v = vs.find(x => x.voiceURI === S.set.voice);
-  u.lang = v ? v.lang.replace('_', '-') : 'en-US';
-  if (v) u.voice = v;
-  u.rate = 0.85;
-  const fail = () => { if (run === sayRun) { clearTimeout(say.timer); toast('Ses gelmedi. Sessiz modu ve ses düzeyini kontrol et.'); } };
-  let started = false;
-  u.onstart = () => { started = true; clearTimeout(say.timer); };
-  u.onend = () => { if (!started) fail(); }; // hiç başlamadan biten ses, çalmamış demektir
-  u.onerror = fail;
-  say.keep = u; // bazı tarayıcılar, tutulmayan sesi yarıda bırakır
-  const go = () => { if (run !== sayRun) return; synth.resume(); synth.speak(u); say.timer = setTimeout(fail, 4000); };
-  // iPhone sesi yalnızca dokunuş anında başlatır; bekleme sadece önceki ses kesildiyse gerekir.
-  if (busy) setTimeout(go, 80); else go();
-}
-const sayBtn = word => h('button', { class: 'btn', onclick: () => say(word) }, 'Telaffuzu dinle');
 
 /* ---------- İçerik ---------- */
 let DICT, DOCS = [];
@@ -191,7 +161,7 @@ function openSheet(s, i, se, d, box) {
       h('button', { class: 'x', 'aria-label': 'Kapat', onclick: closeSheet }, '×')),
     h('p', { class: 'mean' }, r.tr || 'Sözlükte yok'),
     info.length ? h('p', { class: 'soft small' }, info.join(' · ')) : '',
-    h('div', { class: 'row' }, r.name ? '' : add, sayBtn(r.shown), trBtn),
+    h('div', { class: 'row' }, r.name ? '' : add, sayBtn(r.shown, s.en), trBtn),
     tr);
   sheet.hidden = false;
   sheet.scrollTop = 0;
@@ -432,7 +402,6 @@ function mergeData(o) {
   save(); nav(); return n;
 }
 function pageSettings() {
-  const vs = voices();
   const file = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: async e => {
     const f = e.target.files[0]; if (!f) return;
     try { toast(`Birleştirildi. ${mergeData(JSON.parse(await f.text()))} kart güncellendi.`); }
@@ -444,11 +413,13 @@ function pageSettings() {
     h('div', { class: 'field' }, 'Yazı boyutu', seg([[-2, 'Küçük'], [0, 'Normal'], [3, 'Büyük'], [6, 'Çok büyük']], S.set.size, v => { S.set.size = v; save(); look(); }, 'Yazı boyutu'),
       h('p', { class: 'text', lang: 'en' }, 'The sea was quiet and very clear.')),
     h('h2', null, 'Kelime telaffuzu'),
-    h('p', { class: 'soft' }, vs.length ? 'Telaffuz, cihazının kendi İngilizce sesiyle okunur. Ses gelmiyorsa sessiz modu kapat, sesi aç, sonra listeden başka bir ses dene.'
-      : 'Bu cihazda İngilizce ses bulunamadı. iPhone: Ayarlar > Erişilebilirlik > Seslendirilen İçerik > Sesler. Android: Ayarlar içinde "Metin okuma" araması yap ve İngilizce ses verisini indir.'),
-    vs.length ? h('label', { class: 'field' }, 'Okuyan ses', h('select', { onchange: e => { S.set.voice = e.target.value; save(); say('beautiful'); } },
-      h('option', { value: '' }, 'Otomatik'), vs.map(v => h('option', { value: v.voiceURI, selected: v.voiceURI === S.set.voice }, `${v.name} (${v.lang})${v.localService ? '' : ', internet ister'}`)))) : '',
+    h('p', { class: 'soft' }, 'Kelimeleri gerçek insanlar okur ve internet gerekmez. Kaydı olmayan az sayıda kelimede cihazının kendi sesi denenir.'),
     h('button', { class: 'btn', onclick: () => say('beautiful') }, 'Sesi dene: beautiful'),
+    h('details', { class: 'small', style: 'margin-top:14px' }, h('summary', null, 'Kayıtları okuyanlar ve lisanslar'),
+      h('p', null, 'Kayıtlar Wikimedia Commons\'tan alındı; sessizlikleri kesildi, ses düzeyleri eşitlendi ve küçültüldü. Değiştirilmiş kayıtlar da aynı lisanslarla paylaşılır.'),
+      h('ul', null, (Voice.index ? Voice.index.credits : []).map(([who, n, lic]) => h('li', null, `${who}: ${n} kayıt (${lic})`))),
+      h('p', null, h('a', { href: 'audio/credits.txt', target: '_blank', rel: 'noopener' }, 'Kayıtların tam listesi'), ' · ',
+        ['by-sa/3.0', 'by-sa/4.0', 'by/4.0'].flatMap((l, i) => [i ? ', ' : '', h('a', { href: `https://creativecommons.org/licenses/${l}/`, target: '_blank', rel: 'noopener' }, 'CC ' + l.replace('/', ' ').toUpperCase())]))),
     h('h2', null, 'Telefon ve tablet arasında aktarma'),
     h('p', { class: 'soft' }, 'Kayıtların bu cihazda durur. Bir cihazda yedek al, dosyayı öbürüne gönder ve orada yükle. Yükleme silmez, iki listeyi birleştirir.'),
     h('div', { class: 'row' }, h('button', { class: 'btn', onclick: exportData }, 'Yedek al'), h('button', { class: 'btn', onclick: () => file.click() }, 'Yedek yükle'), file),
@@ -484,10 +455,10 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) nav(
 
 (async () => {
   look();
-  if (synth) synth.getVoices();
   try { await loadContent(); }
   catch (e) { view.replaceChildren(h('p', null, 'İçerik yüklenemedi. İnternete bağlanıp uygulamayı yeniden aç.')); return; }
   route();
+  loadVoice();
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   if ('serviceWorker' in navigator) {
     const had = !!navigator.serviceWorker.controller;
@@ -495,11 +466,19 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) nav(
       if (had) toast('Yeni içerik geldi.', 'Yenile', () => location.reload());
       else toast('İnternetsiz kullanıma hazır.');
     });
-    navigator.serviceWorker.register('sw.js').then(reg => {
-      // Yeni sürüm var mı: açılışta ve uygulama öne geldiğinde sorulur. İnternet yoksa sessizce geçer.
-      const ask = () => reg.update().catch(() => {});
-      ask();
-      document.addEventListener('visibilitychange', () => { if (!document.hidden) ask(); });
-    }).catch(() => {});
+    // Kurulum yarıda kalırsa (zayıf internet) artan aralıklarla yeniden denenir.
+    const install = n => {
+      const again = () => { if (n < 5) setTimeout(() => install(n + 1), 4000 * (n + 1)); };
+      navigator.serviceWorker.register('sw.js').then(reg => {
+        const watch = w => { if (w) w.addEventListener('statechange', () => { if (w.state === 'redundant' && !reg.active) again(); }); };
+        watch(reg.installing);
+        if (n) return;
+        // Yeni sürüm var mı: açılışta ve uygulama öne geldiğinde sorulur. İnternet yoksa sessizce geçer.
+        const ask = () => reg.update().catch(() => {});
+        if (reg.active) ask();
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) ask(); });
+      }).catch(again);
+    };
+    install(0);
   }
 })();
