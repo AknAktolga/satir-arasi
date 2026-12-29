@@ -1,4 +1,4 @@
-const CACHE = 'satirarasi-e3c886a241d7';
+const CACHE = 'satirarasi-b9421b859605';
 const FILES = ['./', 'app.css', 'app.js', 'content/dict.txt', 'content/drills.txt', 'content/fisherman.txt', 'content/index.txt', 'content/land.txt', 'content/league.txt', 'core.js', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'index.html', 'manifest.webmanifest', 'quiz.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));

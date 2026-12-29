@@ -126,7 +126,7 @@ function pageStudy(practice) {
       c.kind === 's' ? h('p', { class: 'sent', lang: 'en' }, c.sent)
         : h('div', null, h('p', null, h('strong', { lang: 'en' }, c.k), ': ' + c.tr), it.type === 'mean' ? h('p', { class: 'soft' }, c.sentTr) : marked(c)),
       when ? h('p', { class: 'soft small' }, when) : '',
-      h('div', { class: 'row' }, next, h('button', { class: 'btn', onclick: () => say([c.sent]) }, 'Cümleyi dinle')));
+      h('div', { class: 'row' }, next, c.kind === 'w' ? sayBtn(c.form || c.k) : ''));
     next.focus({ preventScroll: true });
     next.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   };

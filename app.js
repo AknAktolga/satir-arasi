@@ -24,12 +24,17 @@ function toast(msg, label, fn) {
 
 /* ---------- Kayıtlar ---------- */
 const KEY = 'satirarasi';
-const blank = () => ({ v: 1, cards: {}, read: {}, pos: {}, drills: {}, set: { theme: 'auto', size: 0, wpm: 100, voice: '', rate: 0.9, showTr: false, quiz: 'mix' } });
+const SPEEDS = [120, 160, 200, 240];
+const blank = () => ({ v: 1, cards: {}, read: {}, pos: {}, drills: {}, set: { theme: 'auto', size: 0, wpm: SPEEDS[0], voice: '', showTr: false, quiz: 'mix' } });
 function load() {
   const b = blank();
   try {
     const o = JSON.parse(localStorage.getItem(KEY));
-    if (o && o.v === 1) return { ...b, ...o, set: { ...b.set, ...o.set } };
+    if (o && o.v === 1) {
+      const set = { ...b.set, ...o.set };
+      if (!SPEEDS.includes(set.wpm)) set.wpm = SPEEDS[0];
+      return { ...b, ...o, set };
+    }
   } catch (e) { /* bozuk kayıt: boş başla */ }
   return b;
 }
@@ -73,27 +78,31 @@ const days = n => n === 0 ? 'az sonra' : n < 30 ? n + ' gün' : Math.round(n / 3
 const synth = window.speechSynthesis;
 const voices = () => synth ? synth.getVoices().filter(v => /^en/i.test(v.lang)) : [];
 let sayRun = 0;
-function hush() { sayRun++; if (synth) synth.cancel(); }
-function say(list, onAt, onEnd) {
-  if (!synth) { toast('Bu cihazda sesli okuma yok.'); return false; }
+function hush() { sayRun++; clearTimeout(say.timer); if (synth && (synth.speaking || synth.pending)) synth.cancel(); }
+/* Tek kelimenin ya da kalıbın telaffuzu. */
+function say(word) {
+  if (!synth) { toast('Bu cihazda telaffuz sesi yok.'); return; }
+  const busy = synth.speaking || synth.pending;
   hush();
   const run = sayRun, vs = voices();
-  if (synth.getVoices().length && !vs.length) { toast('Cihazda İngilizce ses yok. Ayarlar sayfasında nasıl ekleneceği yazıyor.'); return false; }
-  const v = vs.find(x => x.voiceURI === S.set.voice) || vs.find(x => x.localService && x.default) || vs.find(x => x.localService) || vs[0];
-  const step = i => {
-    if (run !== sayRun) return;
-    if (i >= list.length) { if (onEnd) onEnd(); return; }
-    if (onAt) onAt(i);
-    const u = new SpeechSynthesisUtterance(list[i]);
-    u.lang = v ? v.lang : 'en-US'; if (v) u.voice = v; u.rate = S.set.rate;
-    u.onend = () => step(i + 1);
-    u.onerror = () => { if (run === sayRun) { if (onEnd) onEnd(); toast('Ses çalınamadı.'); } };
-    say.keep = u;
-    synth.speak(u);
-  };
-  step(0);
-  return true;
+  if (synth.getVoices().length && !vs.length) { toast('Cihazda İngilizce ses yok. Nasıl ekleneceği Ayarlar sayfasında yazıyor.', 'Aç', () => { location.hash = '#/settings'; }); return; }
+  const u = new SpeechSynthesisUtterance(word.replace(/\s*\.\.\.\s*/g, ', '));
+  // Ses seçilmediyse yalnızca dil verilir; cihaz kendi varsayılan İngilizce sesini kullanır.
+  const v = vs.find(x => x.voiceURI === S.set.voice);
+  u.lang = v ? v.lang.replace('_', '-') : 'en-US';
+  if (v) u.voice = v;
+  u.rate = 0.85;
+  const fail = () => { if (run === sayRun) { clearTimeout(say.timer); toast('Ses gelmedi. Sessiz modu ve ses düzeyini kontrol et.'); } };
+  let started = false;
+  u.onstart = () => { started = true; clearTimeout(say.timer); };
+  u.onend = () => { if (!started) fail(); }; // hiç başlamadan biten ses, çalmamış demektir
+  u.onerror = fail;
+  say.keep = u; // bazı tarayıcılar, tutulmayan sesi yarıda bırakır
+  const go = () => { if (run !== sayRun) return; synth.resume(); synth.speak(u); say.timer = setTimeout(fail, 4000); };
+  // iPhone sesi yalnızca dokunuş anında başlatır; bekleme sadece önceki ses kesildiyse gerekir.
+  if (busy) setTimeout(go, 80); else go();
 }
+const sayBtn = word => h('button', { class: 'btn', onclick: () => say(word) }, 'Telaffuzu dinle');
 
 /* ---------- İçerik ---------- */
 let DICT, DOCS = [];
@@ -182,9 +191,7 @@ function openSheet(s, i, se, d, box) {
       h('button', { class: 'x', 'aria-label': 'Kapat', onclick: closeSheet }, '×')),
     h('p', { class: 'mean' }, r.tr || 'Sözlükte yok'),
     info.length ? h('p', { class: 'soft small' }, info.join(' · ')) : '',
-    h('div', { class: 'row' }, r.name ? '' : add, trBtn,
-      h('button', { class: 'btn', onclick: () => say([r.shown.replace('...', ' ')]) }, 'Kelimeyi dinle'),
-      h('button', { class: 'btn', onclick: () => say([s.en]) }, 'Cümleyi dinle')),
+    h('div', { class: 'row' }, r.name ? '' : add, sayBtn(r.shown), trBtn),
     tr);
   sheet.hidden = false;
   sheet.scrollTop = 0;
@@ -242,24 +249,10 @@ function pageStory(id) {
 }
 function pageRead(id, n) {
   const d = doc(id), i = +n; if (!d || !d.chapters[i]) return pageStories();
-  const ch = d.chapters[i], text = renderText(ch, d), list = allSents(ch);
+  const ch = d.chapters[i], text = renderText(ch, d);
   const old = S.pos[id] && S.pos[id].ch === i ? S.pos[id].s : 0;
   S.pos[id] = { ch: i, s: old, u: Date.now() }; save();
-  const mark = k => text.querySelectorAll('.s').forEach((x, j) => x.classList.toggle('say', j === k));
   const first = () => { const a = [...text.querySelectorAll('.s')]; const k = a.findIndex(x => x.getBoundingClientRect().bottom > 60); return k < 0 ? 0 : k; };
-  let playing = false;
-  const play = h('button', { class: 'btn' }, 'Sesli dinle');
-  const stop = () => { playing = false; play.textContent = 'Sesli dinle'; play.classList.remove('on'); mark(-1); };
-  play.onclick = () => {
-    if (playing) { hush(); stop(); return; }
-    const from = first();
-    playing = say(list.slice(from).map(s => s.en), k => {
-      mark(from + k);
-      const r = text.querySelectorAll('.s')[from + k].getBoundingClientRect();
-      if (r.bottom > innerHeight - 120 || r.top < 60) scrollBy({ top: r.top - innerHeight * 0.3, behavior: 'smooth' });
-    }, stop);
-    if (playing) { play.textContent = 'Durdur'; play.classList.add('on'); }
-  };
   let t;
   const onScroll = () => { clearTimeout(t); t = setTimeout(() => { S.pos[id] = { ch: i, s: first(), u: Date.now() }; save(); }, 300); };
   addEventListener('scroll', onScroll, { passive: true });
@@ -273,8 +266,7 @@ function pageRead(id, n) {
     location.hash = last ? '#/story/' + id : `#/read/${id}/${i + 1}`;
   };
   return [back('#/story/' + id, d.title), h('h1', { lang: 'en' }, ch.en),
-    h('div', { class: 'row' }, h('span', { class: 'soft' }, `Bölüm ${i + 1}/${d.chapters.length}`), play),
-    h('div', { style: 'height:18px' }), text,
+    h('p', { class: 'soft' }, `Bölüm ${i + 1}/${d.chapters.length}`), text,
     h('div', { class: 'row end' }, h('button', { class: 'btn main', onclick: done }, last ? 'Hikayeyi bitir' : 'Bitirdim, sonraki bölüm'),
       h('a', { class: 'btn', href: `#/reverse/${id}/${i}` }, 'Bu bölümü tersine çevir'))];
 }
@@ -291,7 +283,7 @@ function pageDrills() {
 }
 function pageDrill(id) {
   const d = doc(id); if (!d) return pageDrills();
-  const ch = d.chapters[0], list = allSents(ch);
+  const ch = d.chapters[0];
   let state = 'idle', raf = 0, cd = null, elapsed = 0, lastT = 0, lock = null;
   const flow = h('div', { class: 'flow' });
   const text = renderText(ch, d, () => state !== 'idle');
@@ -324,39 +316,29 @@ function pageDrill(id) {
     result.hidden = false;
   };
   const begin = () => {
-    closeSheet(); hush(); stopListen(); result.hidden = true;
+    closeSheet(); hush(); result.hidden = true;
     flow.classList.add('live'); flow.scrollTop = 0; state = 'count'; label(); place();
     let n = 3; const c = h('div', { class: 'count' }, n); flow.append(c);
     cd = setInterval(() => { if (--n) { c.textContent = n; return; } clearInterval(cd); c.remove(); run(); }, 800);
   };
   const go = h('button', { class: 'btn main', onclick: () => state === 'idle' ? begin() : state === 'run' ? pause() : state === 'pause' ? run() : null });
   const stopBtn = h('button', { class: 'btn', onclick: reset }, 'Baştan al');
-  let hearing = false;
-  const listen = h('button', { class: 'btn' }, 'Önce dinle');
-  const stopListen = () => { hearing = false; listen.textContent = 'Önce dinle'; listen.classList.remove('on'); text.querySelectorAll('.say').forEach(x => x.classList.remove('say')); };
-  listen.onclick = () => {
-    if (hearing) { hush(); stopListen(); return; }
-    const ss = text.querySelectorAll('.s');
-    hearing = say(list.map(s => s.en), k => { ss.forEach((x, j) => x.classList.toggle('say', j === k)); flow.scrollTo({ top: ss[k].getBoundingClientRect().top - flow.getBoundingClientRect().top + flow.scrollTop - flow.clientHeight * 0.3, behavior: 'smooth' }); }, stopListen);
-    if (hearing) { listen.textContent = 'Durdur'; listen.classList.add('on'); }
-  };
   const label = () => {
     view.classList.toggle('flowing', state !== 'idle');
     go.textContent = { idle: 'Akışı başlat', count: 'Hazırlan', run: 'Duraklat', pause: 'Devam et' }[state];
-    stopBtn.hidden = state === 'idle'; listen.hidden = state !== 'idle';
+    stopBtn.hidden = state === 'idle';
   };
   const result = h('p', { class: 'note', role: 'status', hidden: true });
   label();
   cleanup = () => { reset(); };
-  const speeds = [60, 80, 100, 120, 140, 160, 180].map(v => [v, v]);
   return [back('#/drills', 'Akan metinler'), h('h1', { lang: 'en' }, d.title),
     h('div', { class: 'note lesson' }, h('strong', null, d.focus), h('br'), d.note),
     h('div', { class: 'small soft speeds' }, 'Hız: dakikada kelime'),
-    seg(speeds, S.set.wpm, v => {
+    seg(SPEEDS.map(v => [v, v]), S.set.wpm, v => {
       const part = state === 'run' || state === 'pause' ? elapsed / total() : 0;
       S.set.wpm = v; save(); elapsed = part * total();
     }, 'Hız'),
-    h('div', { class: 'row' }, go, stopBtn, listen), flow, result,
+    h('div', { class: 'row' }, go, stopBtn), flow, result,
     h('div', { class: 'row end' }, h('a', { class: 'btn', href: `#/reverse/${id}/0` }, 'Türkçeden İngilizceye çalış'))];
 }
 
@@ -383,7 +365,7 @@ function pageReverse(id, n) {
     acts.append(h('button', { class: 'btn main', onclick: () => {
       en.hidden = false;
       acts.replaceChildren(h('button', { class: 'btn main', onclick: () => next(false) }, 'Söyleyebildim'),
-        h('button', { class: 'btn', onclick: () => next(true) }, 'Zorlandım'), h('button', { class: 'btn', onclick: () => say([s.en]) }, 'Dinle'));
+        h('button', { class: 'btn', onclick: () => next(true) }, 'Zorlandım'));
     } }, 'İngilizcesini göster'));
     box.replaceChildren(h('p', { class: 'soft' }, `${k + 1}/${list.length}`),
       h('div', { class: 'card' }, h('p', { class: 'big' }, s.tr), en), acts);
@@ -461,12 +443,12 @@ function pageSettings() {
     h('div', { class: 'field' }, 'Görünüm', seg([['auto', 'Cihaza uy'], ['light', 'Açık'], ['dark', 'Koyu']], S.set.theme, v => { S.set.theme = v; save(); look(); }, 'Görünüm')),
     h('div', { class: 'field' }, 'Yazı boyutu', seg([[-2, 'Küçük'], [0, 'Normal'], [3, 'Büyük'], [6, 'Çok büyük']], S.set.size, v => { S.set.size = v; save(); look(); }, 'Yazı boyutu'),
       h('p', { class: 'text', lang: 'en' }, 'The sea was quiet and very clear.')),
-    h('h2', null, 'Ses'),
-    h('p', { class: 'soft' }, vs.length ? 'Dinleme cihazının kendi sesini kullanır. İnternetsiz çalışması için cihaza inmiş bir ses seç.'
+    h('h2', null, 'Kelime telaffuzu'),
+    h('p', { class: 'soft' }, vs.length ? 'Telaffuz, cihazının kendi İngilizce sesiyle okunur. Ses gelmiyorsa sessiz modu kapat, sesi aç, sonra listeden başka bir ses dene.'
       : 'Bu cihazda İngilizce ses bulunamadı. iPhone: Ayarlar > Erişilebilirlik > Seslendirilen İçerik > Sesler. Android: Ayarlar içinde "Metin okuma" araması yap ve İngilizce ses verisini indir.'),
-    vs.length ? h('label', { class: 'field' }, 'Okuyan ses', h('select', { onchange: e => { S.set.voice = e.target.value; save(); say(['The sea was quiet and very clear.']); } },
+    vs.length ? h('label', { class: 'field' }, 'Okuyan ses', h('select', { onchange: e => { S.set.voice = e.target.value; save(); say('beautiful'); } },
       h('option', { value: '' }, 'Otomatik'), vs.map(v => h('option', { value: v.voiceURI, selected: v.voiceURI === S.set.voice }, `${v.name} (${v.lang})${v.localService ? '' : ', internet ister'}`)))) : '',
-    h('div', { class: 'field' }, 'Okuma hızı', seg([[0.7, 'Yavaş'], [0.9, 'Normal'], [1.05, 'Hızlı']], S.set.rate, v => { S.set.rate = v; save(); }, 'Okuma hızı')),
+    h('button', { class: 'btn', onclick: () => say('beautiful') }, 'Sesi dene: beautiful'),
     h('h2', null, 'Telefon ve tablet arasında aktarma'),
     h('p', { class: 'soft' }, 'Kayıtların bu cihazda durur. Bir cihazda yedek al, dosyayı öbürüne gönder ve orada yükle. Yükleme silmez, iki listeyi birleştirir.'),
     h('div', { class: 'row' }, h('button', { class: 'btn', onclick: exportData }, 'Yedek al'), h('button', { class: 'btn', onclick: () => file.click() }, 'Yedek yükle'), file),
@@ -513,6 +495,11 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) nav(
       if (had) toast('Yeni içerik geldi.', 'Yenile', () => location.reload());
       else toast('İnternetsiz kullanıma hazır.');
     });
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+    navigator.serviceWorker.register('sw.js').then(reg => {
+      // Yeni sürüm var mı: açılışta ve uygulama öne geldiğinde sorulur. İnternet yoksa sessizce geçer.
+      const ask = () => reg.update().catch(() => {});
+      ask();
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) ask(); });
+    }).catch(() => {});
   }
 })();

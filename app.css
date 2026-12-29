@@ -58,7 +58,6 @@ a.btn.main { color: var(--on-deep); }
 .w { cursor: pointer; border-radius: 3px; }
 .w.saved { box-shadow: inset 0 -2px 0 var(--saved); }
 .w.pick { background: var(--mark); }
-.s.say { background: color-mix(in srgb, var(--mark) 45%, transparent); }
 
 #sheet { position: fixed; left: 0; right: 0; bottom: 0; max-width: 720px; max-height: 58vh; overflow: auto; margin: 0 auto; background: var(--panel); border: 1px solid var(--rule); border-bottom: 0; border-radius: 14px 14px 0 0; box-shadow: 0 -8px 30px rgb(0 20 25 / .16); padding: 14px 20px calc(16px + env(safe-area-inset-bottom)); z-index: 10; }
 #sheet .top { display: flex; justify-content: space-between; gap: 12px; align-items: start; }
