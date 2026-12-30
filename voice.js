@@ -24,6 +24,7 @@ function hush() {
   sayRun++; clearTimeout(hush.timer); player.onended = player.onerror = null;
   if (!player.paused) player.pause();
   if (synth && (synth.speaking || synth.pending)) synth.cancel();
+  const done = hush.done; hush.done = null; if (done) done();
 }
 /* Aynı yazılıp farklı okunan kelimede doğru kaydı cümleden bulur. */
 function clipOf(w, sent) {
@@ -75,3 +76,65 @@ function sayDevice(text, run) {
   synth.resume(); synth.speak(u); hush.timer = setTimeout(fail, 4000);
 }
 const sayBtn = (text, sent) => h('button', { class: 'btn', onclick: () => say(text, sent) }, 'Telaffuzu dinle');
+
+/* ---------- Hikaye sesleri (cümle cümle) ----------
+   audio/stories.json: { hikaye: { f: dosya, len: [her cümlenin bayt uzunluğu] } }
+   Her hikayenin sesi ilk açılışta iner ve ayrı bir depoda kalır; güncellemeler onu silmez. */
+const STORE = 'hikaye-sesleri';
+const Story = { list: null, id: '', blob: null, at: [], wait: {} };
+async function storyList() {
+  if (!Story.list) {
+    const r = await fetch('audio/stories.json'); if (!r.ok) throw new Error('stories');
+    Story.list = await r.json();
+    if (window.caches) caches.open(STORE).then(async c => { // eski sürümden kalan dosyalar silinir
+      const keep = Object.values(Story.list).map(x => '/' + x.f);
+      for (const q of await c.keys()) if (!keep.some(f => q.url.endsWith(f))) await c.delete(q);
+    }).catch(() => {});
+  }
+  return Story.list;
+}
+const hasStory = async id => { const x = (await storyList())[id]; return !!(x && window.caches && await (await caches.open(STORE)).match('audio/' + x.f)); };
+/* İndirir (cihazda yoksa) ve dosyayı döndürür. Aynı anda iki kez indirmez. */
+function fetchStory(id) {
+  return Story.wait[id] || (Story.wait[id] = (async () => {
+    const x = (await storyList())[id]; if (!x) throw new Error(id);
+    const url = 'audio/' + x.f, c = window.caches ? await caches.open(STORE) : null;
+    let r = c && await c.match(url);
+    if (!r) {
+      r = await fetch(url); if (!r.ok) throw new Error(url);
+      if (c) await c.put(url, r.clone()).catch(() => {});
+    }
+    return r.blob();
+  })().finally(() => { delete Story.wait[id]; }));
+}
+async function loadStory(id) {
+  if (Story.id === id && Story.blob) return true;
+  try {
+    const blob = await fetchStory(id);
+    let at = 0; Story.at = Story.list[id].len.map(n => [at, at += n]);
+    Story.blob = blob; Story.id = id; return true;
+  } catch (e) { return false; }
+}
+/* k. cümleden başlar; next(k) sıradaki cümleyi söylerse devam eder. done: ses bitince ya da kesilince. */
+function playSentences(id, k, next, done) {
+  hush();
+  if (Story.id !== id || !Story.blob) {
+    loadStory(id).then(ok => toast(ok ? 'Ses hazır, bir daha bas.' : 'Ses indirilemedi. İnternete bağlanıp yeniden dene.'));
+    toast('Ses indiriliyor...'); return false;
+  }
+  const run = sayRun;
+  hush.done = done;
+  const play = i => {
+    if (run !== sayRun) return;
+    if (i != null && next) next(i); // next, bölüm bittiyse sesi kendisi keser
+    if (run !== sayRun) return;
+    if (i == null || !Story.at[i]) { hush(); return; }
+    if (clipUrl) URL.revokeObjectURL(clipUrl);
+    clipUrl = URL.createObjectURL(Story.blob.slice(...Story.at[i], 'audio/mpeg'));
+    player.onended = () => play(next ? i + 1 : null);
+    player.src = clipUrl;
+    player.play().catch(e => { if (run === sayRun && e.name !== 'AbortError') { toast(`Ses çalınamadı (${e.name}).`); hush(); } });
+  };
+  play(k);
+  return true;
+}

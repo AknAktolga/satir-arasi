@@ -129,7 +129,7 @@ function closeSheet() {
   document.querySelectorAll('.pick').forEach(x => x.classList.remove('pick'));
 }
 function openSheet(s, i, se, d, box) {
-  closeSheet();
+  hush(); closeSheet();
   const r = Core.look(s, i, DICT, d.names), id = cardId('w', r.key);
   const ws = se.querySelectorAll('.w');
   r.idx.forEach(k => ws[k].classList.add('pick'));
@@ -162,7 +162,8 @@ function openSheet(s, i, se, d, box) {
       h('button', { class: 'x', 'aria-label': 'Kapat', onclick: closeSheet }, '×')),
     h('p', { class: 'mean' }, r.tr || 'Sözlükte yok'),
     info.length ? h('p', { class: 'soft small' }, info.join(' · ')) : '',
-    h('div', { class: 'row' }, r.name ? '' : add, d.type === 'drill' ? '' : sayBtn(r.shown, s.en), trBtn),
+    h('div', { class: 'row' }, r.name ? '' : add, d.type === 'drill' ? '' : sayBtn(r.shown, s.en),
+      d.type === 'drill' ? '' : h('button', { class: 'btn', onclick: () => playSentences(d.id, +box.dataset.base + +se.dataset.s) }, 'Cümleyi dinle'), trBtn),
     tr);
   sheet.hidden = false;
   sheet.scrollTop = 0;
@@ -229,7 +230,34 @@ function pageRead(id, n) {
   let t;
   const onScroll = () => { clearTimeout(t); t = setTimeout(() => { S.pos[id] = { ch: i, s: first(), u: Date.now() }; save(); }, 300); };
   addEventListener('scroll', onScroll, { passive: true });
-  cleanup = () => { clearTimeout(t); removeEventListener('scroll', onScroll); };
+  cleanup = () => { clearTimeout(t); removeEventListener('scroll', onScroll); hush(); };
+  // Dinleme: görünen cümleden (ya da kaldığı yerden) bölüm sonuna kadar sırayla okur.
+  const base = d.chapters.slice(0, i).reduce((a, c) => a + allSents(c).length, 0), count = allSents(ch).length;
+  text.dataset.base = base;
+  loadStory(id);
+  let at = null, playing = false;
+  const mark = k => { text.querySelectorAll('.s.on').forEach(x => x.classList.remove('on')); if (k != null) text.querySelector(`.s[data-s="${k}"]`).classList.add('on'); };
+  const listen = h('button', { class: 'btn' }, '▶ Bölümü dinle');
+  const restart = h('button', { class: 'btn', hidden: true, onclick: () => { at = 0; play(); } }, 'Baştan');
+  const stopped = () => {
+    playing = false; mark(null);
+    listen.textContent = at == null ? '▶ Bölümü dinle' : '▶ Dinlemeye devam et';
+    restart.hidden = at == null;
+  };
+  const play = () => {
+    const from = at == null ? first() : at;
+    const ok = playSentences(id, base + from, g => {
+      const k = g - base;
+      if (k >= count) { at = null; hush(); return; }
+      at = k; mark(k);
+      const x = text.querySelector(`.s[data-s="${k}"]`).getBoundingClientRect();
+      if (x.top < 70 || x.bottom > innerHeight - 40) scrollBy({ top: x.top - 90, behavior: 'smooth' });
+    }, stopped);
+    if (!ok) return;
+    // Son cümleden sonra ses biter; bir sonraki basış baştan başlar.
+    playing = true; listen.textContent = '■ Durdur'; restart.hidden = true;
+  };
+  listen.onclick = () => { if (playing) hush(); else play(); };
   if (old > 0) setTimeout(() => { const x = text.querySelectorAll('.s')[old]; if (x) scrollTo(0, x.getBoundingClientRect().top + scrollY - 80); }, 0);
   const last = i === d.chapters.length - 1;
   const done = () => {
@@ -239,7 +267,7 @@ function pageRead(id, n) {
     location.hash = last ? '#/story/' + id : `#/read/${id}/${i + 1}`;
   };
   return [back('#/story/' + id, d.title), h('h1', { lang: 'en' }, ch.en),
-    h('p', { class: 'soft' }, `Bölüm ${i + 1}/${d.chapters.length}`), text,
+    h('p', { class: 'soft' }, `Bölüm ${i + 1}/${d.chapters.length}`), h('div', { class: 'row listen' }, listen, restart), text,
     h('div', { class: 'row end' }, h('button', { class: 'btn main', onclick: done }, last ? 'Hikayeyi bitir' : 'Sonraki bölüm'),
       h('a', { class: 'btn', href: `#/reverse/${id}/${i}` }, 'Bu bölümü tersine çevir'))];
 }
@@ -405,6 +433,27 @@ function mergeData(o) {
   for (const [k, v] of Object.entries(o.pos || {})) if (v && Number.isInteger(v.ch) && (!S.pos[k] || S.pos[k].u < num(v.u, 0))) S.pos[k] = { ch: v.ch, s: num(v.s, 0), u: num(v.u, 0) };
   save(); nav(); return n;
 }
+/* Ayarlar: hikaye seslerini tek seferde indirme. */
+function storyAudio() {
+  const info = h('p', { class: 'soft' }, 'Her hikayenin sesi, hikayeyi ilk açtığında iner.');
+  const state = h('p', { class: 'soft small', role: 'status' });
+  const all = h('button', { class: 'btn' }, 'Hepsini şimdi indir');
+  const show = async () => {
+    const ids = stories().map(d => d.id), list = await storyList();
+    const have = (await Promise.all(ids.map(hasStory))).filter(Boolean).length;
+    const mb = Math.round(ids.reduce((a, id) => a + list[id].len.reduce((x, n) => x + n, 0), 0) / 1048576);
+    state.textContent = `${have}/${ids.length} hikayenin sesi bu cihazda (hepsi yaklaşık ${mb} MB).`;
+    all.hidden = have === ids.length;
+  };
+  all.onclick = async () => {
+    all.disabled = true; all.textContent = 'İndiriliyor...';
+    try { for (const d of stories()) { await fetchStory(d.id); await show(); } }
+    catch (e) { toast('İndirme yarım kaldı. İnternet varken yeniden dene.'); }
+    all.disabled = false; all.textContent = 'Hepsini şimdi indir';
+  };
+  show().catch(() => {});
+  return [h('h2', null, 'Hikaye sesleri'), info, all, state];
+}
 function pageSettings() {
   const file = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: async e => {
     const f = e.target.files[0]; if (!f) return;
@@ -420,6 +469,7 @@ function pageSettings() {
     h('p', { class: 'soft' }, 'Kelimeler ve kalıplar tek bir sesle okunur, internet gerekmez. Bu bir insan kaydı değil, bilgisayarın ürettiği bir sestir.'),
     h('button', { class: 'btn', onclick: () => say('beautiful') }, 'Sesi dene: beautiful'),
     h('p', { class: 'soft small', style: 'margin-top:14px' }, 'Ses: Kokoro-82M modeli, "Heart" sesi (Apache 2.0 lisansı).'),
+    ...storyAudio(),
     h('h2', null, 'Telefon ve tablet arasında aktarma'),
     h('p', { class: 'soft' }, 'Kayıtların bu cihazda durur. Bir cihazda yedek al, dosyayı öbürüne gönder ve orada yükle. Yükleme silmez, iki listeyi birleştirir.'),
     h('div', { class: 'row' }, h('button', { class: 'btn', onclick: exportData }, 'Yedek al'), h('button', { class: 'btn', onclick: () => file.click() }, 'Yedek yükle'), file),
