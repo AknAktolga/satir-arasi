@@ -1,0 +1,134 @@
+id: zarathustra
+title: Zarathustra Comes Down
+tr: Zerdüşt Dağdan İniyor
+level: C1
+author: Friedrich Nietzsche
+kind: Uyarlama
+about: On yıl dağda yalnız yaşayan bilge insanların arasına iner: üstinsan, ip cambazı ve ruhun üç dönüşümü.
+names: Zarathustra
+---
+## Ten Years on the Mountain | Dağda On Yıl
+When Zarathustra was thirty years old, he left his home and the lake beside it and went into the mountains. | Zerdüşt otuz yaşına geldiğinde evini ve yanındaki gölü bırakıp dağlara çekildi. | beside=yanındaki
+There he enjoyed his spirit and his solitude, and for ten years he did not grow tired of them. | Orada ruhunun ve yalnızlığının tadını çıkardı; on yıl boyunca onlardan bıkmadı. | solitude=yalnızlık; grow tired of=-den bıkmak
+At last, however, his heart changed. | Ne var ki sonunda gönlü değişti.
+Rising one morning with the dawn, he stepped out before the sun and spoke to it: | Bir sabah şafakla kalktı, güneşin karşısına çıkıp ona şöyle seslendi: | rising=kalkarak; stepped out=dışarı çıktı
+"Great star! What would your happiness be if you had no one to shine upon? | "Ey büyük yıldız! Üzerine ışıyacağın kimse olmasaydı mutluluğun ne olurdu? | shine upon=üzerine ışımak
+For ten years you have climbed to my cave. | On yıldır mağarama kadar tırmandın.
+You would have grown weary of your light and of the journey, had it not been for me, my eagle, and my snake. | Ben, kartalım ve yılanım olmasaydık ışığından da yolculuğundan da usanırdın. | would have grown weary=usanırdın; had it not been for=olmasaydı
+But we waited for you every morning, took from you your overflow, and blessed you for it. | Oysa her sabah seni bekledik, taşan ışığını aldık ve bunun için seni kutsadık. | overflow=taşan fazlalık
+
+"Behold, I am weary of my wisdom, like a bee that has gathered too much honey. | "Bak, fazla bal toplamış bir arı gibi bilgeliğimden yoruldum. | behold=işte, bak; weary of=-den yorulmuş
+I need hands reaching out to take it. | Onu almak için uzanan ellere ihtiyacım var. | reaching out=uzanan
+I would give it away and share it until the wise among men are once again glad of their folly, and the poor glad of their riches. | İnsanların bilgeleri yeniden budalalıklarına, yoksulları da zenginliklerine sevinene dek onu dağıtmak, paylaşmak isterim. | give it away=dağıtmak; glad of=-den memnun
+For that I must descend into the depths, as you do in the evening when you sink behind the sea. | Bunun için derinlere inmeliyim; senin akşam denizin ardında batarken yaptığın gibi.
+Bless the cup that wants to overflow, so that the golden water may flow from it. | Taşmak isteyen kadehi kutsa ki altın su ondan aksın. | so that=-sin diye
+This cup wants to be empty again, and Zarathustra wants to be a man again." | Bu kadeh yeniden boşalmak istiyor; Zerdüşt yeniden insan olmak istiyor."
+Thus began Zarathustra's going down. | Zerdüşt'ün inişi böyle başladı. | thus=böylece; going down=iniş
+
+## The Old Man in the Forest | Ormandaki İhtiyar
+Zarathustra went down the mountain alone, meeting no one. | Zerdüşt kimseyle karşılaşmadan tek başına dağdan indi.
+But when he reached the forest, an old man suddenly stood before him. | Ama ormana vardığında karşısına ansızın bir ihtiyar dikildi. | stood before=önünde durdu
+The old man had left his holy hut to look for roots. | İhtiyar, kök toplamak için kutsal kulübesinden çıkmıştı. | look for=aramak
+"This wanderer is no stranger to me," said the old man. | "Bu yolcu bana yabancı değil," dedi. | wanderer=gezgin; no stranger=yabancı değil
+"Many years ago he passed by here. His name is Zarathustra, but he has changed. | "Yıllar önce buradan geçmişti. Adı Zerdüşt, ama değişmiş. | passed by=buradan geçti
+Then you carried your ashes up to the mountains. Will you now carry your fire down into the valleys? | O zaman küllerini dağlara taşıyordun. Şimdi ateşini vadilere mi indireceksin?
+Are you not afraid of the punishment reserved for those who bring fire?" | Ateş getirenlere ayrılan cezadan korkmuyor musun?" | reserved for=-e ayrılmış; those who=-enler
+
+Zarathustra answered, "I love mankind." | Zerdüşt cevap verdi: "İnsanları seviyorum." | mankind=insanlık
+"Why," said the holy man, "did I go into the forest and the desert? | "Peki ben," dedi ermiş, "ormana ve ıssızlığa neden çekildim? | holy man=ermiş
+Was it not because I loved men far too much? | İnsanları gereğinden çok sevdiğim için değil miydi? | far too much=gereğinden çok
+Now I love God; men I do not love. | Artık Tanrı'yı seviyorum; insanları sevmiyorum.
+Man is a thing too imperfect for me. Love of man would destroy me. | İnsan benim için fazla kusurlu bir şey. İnsan sevgisi beni mahvederdi. | imperfect=kusurlu
+Do not go to men, but stay in the forest. | İnsanlara gitme, ormanda kal.
+Go rather to the animals!" | Hiç değilse hayvanlara git!" | rather=daha iyisi
+
+"And what does the holy man do in the forest?" asked Zarathustra. | "Peki ermiş ormanda ne yapar?" diye sordu Zerdüşt.
+"I make songs and sing them," answered the old man, "and when I make songs I laugh, weep, and mutter: thus I praise God." | "Şarkılar yapar, söylerim," dedi ihtiyar. "Şarkı yaparken güler, ağlar, mırıldanırım: Tanrı'yı böyle överim." | weep=ağlamak; mutter=mırıldanmak; praise=övmek
+Then they parted, laughing as two boys laugh. | Sonra iki çocuk gibi gülüşerek ayrıldılar. | parted=ayrıldılar; as=gibi
+But when Zarathustra was alone, he said to his heart: "Can it be possible! | Ama Zerdüşt yalnız kalınca yüreğine şöyle dedi: "Olacak şey mi!
+This old saint in his forest has not yet heard that God is dead!" | Bu yaşlı ermiş ormanında Tanrı'nın öldüğünü henüz duymamış!" | not yet=henüz
+
+## The Market Place | Pazar Yeri
+When Zarathustra arrived at the nearest town, which lies at the edge of the forest, he found a great crowd in the market place. | Zerdüşt ormanın kıyısındaki en yakın kente varınca pazar yerinde büyük bir kalabalık buldu. | at the edge of=kıyısında; market place=pazar yeri
+It had been announced that a rope dancer would perform. | Bir ip cambazının gösteri yapacağı duyurulmuştu. | rope dancer=ip cambazı; had been announced=duyurulmuştu
+And Zarathustra spoke thus to the people: | Ve Zerdüşt halka şöyle seslendi:
+"I teach you the Superman. Man is something that is to be overcome. | "Size üstinsanı öğretiyorum. İnsan aşılması gereken bir şeydir. | superman=üstinsan; overcome=aşmak
+What have you done to overcome him? | Onu aşmak için ne yaptınız?
+All beings so far have created something beyond themselves. | Bütün varlıklar şimdiye dek kendilerinden öte bir şey yarattı. | so far=şimdiye dek; beyond themselves=kendilerinden öte
+Do you want to be the ebb of this great tide and go back to the beast rather than overcome man? | Bu büyük akıntının çekilen dalgası olup insanı aşmak yerine hayvana mı dönmek istiyorsunuz? | ebb=geri çekilme; rather than=-mek yerine
+What is the ape to man? A laughing stock, a thing of shame. | İnsan için maymun nedir? Bir alay konusu, bir utanç. | laughing stock=alay konusu
+And just so shall man be to the Superman. | Üstinsan için insan da işte öyle olacak. | just so=tıpkı öyle
+
+"Man is a rope stretched between the animal and the Superman, a rope over an abyss. | "İnsan, hayvanla üstinsan arasına gerilmiş bir iptir; uçurum üstünde bir ip. | stretched between=arasına gerilmiş; abyss=uçurum
+A dangerous crossing, a dangerous looking back, a dangerous trembling and halting. | Tehlikeli bir karşıya geçiş, tehlikeli bir geriye bakış, tehlikeli bir titreyiş ve duraksama.
+What is great in man is that he is a bridge and not a goal. | İnsanda büyük olan, onun bir amaç değil köprü oluşudur.
+What can be loved in man is that he is an overture and a going under." | İnsanda sevilebilecek olan, onun bir başlangıç ve bir batış oluşudur." | overture=başlangıç; going under=batış
+
+Then the people laughed at him. | Bunun üzerine halk ona güldü. | laughed at=-e güldü
+"There they stand," said Zarathustra to his heart, "and laugh. They do not understand me. I am not the mouth for these ears." | "İşte duruyor ve gülüyorlar," dedi Zerdüşt yüreğine. "Beni anlamıyorlar. Bu kulaklara göre ağız değilim." | there they stand=işte duruyorlar
+So he tried to speak to their pride by describing the most contemptible thing: the last man. | O zaman gururlarına seslenmek için en aşağılık şeyi anlattı: son insanı. | contemptible=aşağılık
+"The last man no longer longs for anything. | "Son insan artık hiçbir şeyi özlemez. | no longer=artık; longs for=özlemek
+'What is love? What is creation? What is a star?' asks the last man, and he blinks. | 'Sevgi nedir? Yaratmak nedir? Yıldız nedir?' diye sorar son insan ve göz kırpar. | blinks=göz kırpar
+He has his little pleasure for the day and his little pleasure for the night, and he takes care of his health. | Gündüz için küçük bir keyfi, gece için küçük bir keyfi vardır; sağlığına da özen gösterir. | takes care of=özen gösterir
+'We have discovered happiness,' say the last men, and they blink." | 'Mutluluğu bulduk,' der son insanlar ve göz kırparlar."
+But the crowd shouted with delight, "Give us this last man, O Zarathustra! | Ama kalabalık sevinçle bağırdı: "Bize bu son insanı ver ey Zerdüşt! | with delight=sevinçle
+You can keep your Superman!" | Üstinsan senin olsun!"
+
+## The Rope Dancer | İp Cambazı
+Just then something happened which made every mouth dumb and every eye fixed. | Tam o sırada bütün ağızları susturan, bütün gözleri kilitleyen bir şey oldu. | just then=tam o sırada; dumb=dilsiz
+The rope dancer had begun his work. | İp cambazı işine başlamıştı.
+He had come out of a small door and was walking along the rope, which was stretched between two towers. | Küçük bir kapıdan çıkmış, iki kule arasına gerilmiş ipte yürüyordu. | walking along=boyunca yürüyor
+When he was halfway across, the door opened again, and a fellow dressed like a clown sprang out and came quickly after him. | Yolun yarısındayken kapı yeniden açıldı; soytarı kılıklı biri fırlayıp hızla peşine düştü. | halfway across=yarı yolda; sprang out=dışarı fırladı; came quickly after him=hızla peşine düştü
+"Go on, lame foot!" he cried. "You are blocking the way for someone better than you!" | "Yürü topal!" diye bağırdı. "Senden iyisinin yolunu kapatıyorsun!" | go on=yürü; blocking the way=yolu kapatıyor
+With these words he gave a shout like a devil and jumped over the man who stood in his way. | Bunu der demez şeytan gibi bir çığlık atıp önündeki adamın üstünden atladı. | stood in his way=yolunda duruyordu
+
+The dancer, seeing his rival win, lost his head and his footing. | Cambaz, rakibinin kazandığını görünce aklını da dengesini de yitirdi. | rival=rakip; lost his head=aklını yitirdi; footing=ayağının bastığı yer
+He threw away his pole and fell, a whirl of arms and legs, faster even than the pole. | Sırığını fırlattı ve kol bacak girdabı hâlinde, sırıktan bile hızlı düştü. | a whirl of=bir ... girdabı
+The market place was like the sea in a storm: everyone fled in disorder. | Pazar yeri fırtınalı bir denize döndü: Herkes dağınık biçimde kaçtı. | fled=kaçtı; in disorder=karmakarışık
+Zarathustra, however, stayed where he was, and the body fell right beside him, broken but not yet dead. | Zerdüşt ise olduğu yerde kaldı; gövde tam yanına düştü, parçalanmış ama henüz ölmemişti. | right beside=tam yanına
+
+After a while the shattered man recovered consciousness and saw Zarathustra kneeling beside him. | Bir süre sonra paramparça adam kendine geldi ve yanında diz çökmüş Zerdüşt'ü gördü. | after a while=bir süre sonra; recovered consciousness=bilinci yerine geldi; kneeling=diz çökmüş
+"What are you doing there?" he said at last. "I knew long ago that the devil would trip me up. | "Orada ne yapıyorsun?" dedi sonunda. "Şeytanın bana çelme takacağını çoktan biliyordum. | long ago=çoktan; trip me up=çelme takmak
+Now he is dragging me to hell. Will you stop him?" | Şimdi beni cehenneme sürüklüyor. Onu durduracak mısın?"
+"On my honour, my friend," answered Zarathustra, "there is nothing of all that you speak of. | "Şerefim üzerine dostum," diye cevap verdi Zerdüşt, "söylediklerinin hiçbiri yok. | on my honour=şerefim üzerine; there is nothing=hiçbir şey yok
+There is no devil and no hell. Your soul will be dead even sooner than your body: fear nothing further." | Ne şeytan var ne cehennem. Ruhun bedeninden de önce ölecek: Artık hiçbir şeyden korkma."
+
+The man looked up distrustfully. | Adam kuşkuyla baktı. | distrustfully=kuşkuyla
+"If you speak the truth," he said, "I lose nothing when I lose my life. | "Doğru söylüyorsan," dedi, "canımı yitirince hiçbir şey yitirmiş olmam.
+I am not much more than an animal which has been taught to dance by blows and little food." | Dayakla ve az yemekle dans etmesi öğretilmiş bir hayvandan pek farkım yok." | by blows=dayakla; not much more than=-den pek fazla değil
+"Not at all," said Zarathustra. "You made danger your calling, and there is nothing contemptible in that. | "Hiç de değil," dedi Zerdüşt. "Tehlikeyi meslek edindin; bunda aşağılanacak bir şey yok. | not at all=hiç de değil; calling=meslek, uğraş
+Now you perish of your calling: therefore I will bury you with my own hands." | Şimdi mesleğin yüzünden ölüyorsun: Bu yüzden seni kendi ellerimle gömeceğim." | perish of=yüzünden ölmek; therefore=bu yüzden
+The dying man did not answer, but he moved his hand, as if he were seeking Zarathustra's hand to thank him. | Ölmekte olan adam cevap vermedi ama elini kımıldattı; teşekkür etmek için Zerdüşt'ün elini arar gibiydi. | as if=sanki; seeking=arıyor
+
+## Living Companions | Canlı Yoldaşlar
+Zarathustra lifted the dead man onto his back and set out on his way. | Zerdüşt ölüyü sırtına alıp yola koyuldu. | set out=yola koyuldu
+He walked through the whole night, past sleeping houses and barking dogs. | Uyuyan evlerin, havlayan köpeklerin yanından geçerek bütün gece yürüdü. | past=yanından
+At dawn he hid the body in a hollow tree and lay down to sleep with his head beneath it. | Şafakta bedeni kovuk bir ağaca sakladı ve başını ağacın dibine koyup uyudu. | hollow=kovuk
+When he woke, the forest was silent, and a new truth had dawned on him. | Uyandığında orman sessizdi ve içine yeni bir hakikat doğmuştu. | dawned on him=kafasına dank etti, içine doğdu
+
+"I need companions, living ones," he said, "not dead companions and corpses whom I carry with me wherever I will. | "Yoldaşlara ihtiyacım var, canlı olanlara," dedi. "Canımın istediği yere taşıdığım ölü yoldaşlara, cesetlere değil. | companions=yoldaşlar; corpses=cesetler; wherever I will=istediğim yere
+I need living companions who follow me because they want to follow themselves, and who go where I wish to go. | Bana, kendilerini izlemek istedikleri için beni izleyen ve gitmek istediğim yere giden canlı yoldaşlar gerek.
+Zarathustra shall not speak to the crowd, but to companions. | Zerdüşt kalabalığa değil, yoldaşlara konuşacak.
+To lure many away from the herd, for that I have come. | Birçoklarını sürüden ayartıp koparmak: Bunun için geldim. | lure ... away=ayartıp uzaklaştırmak; herd=sürü
+The herd will be angry with me. Shepherds will call me a robber. | Sürü bana öfkelenecek. Çobanlar bana haydut diyecek. | angry with=-e öfkeli; robber=haydut
+But the creator seeks companions, not corpses, nor herds, nor believers. | Oysa yaratan kişi yoldaş arar; ceset de sürü de inanan da değil.
+He seeks those who write new values on new tables." | Yeni levhalara yeni değerler yazanları arar." | those who=-enleri; values=değerler; tables=levhalar
+
+## The Three Changes | Üç Dönüşüm
+"Three changes of the spirit I name to you," said Zarathustra: "how the spirit becomes a camel, the camel a lion, and the lion at last a child. | "Size ruhun üç dönüşümünü anlatıyorum," dedi Zerdüşt: "Ruhun nasıl deve, devenin nasıl aslan, aslanın da sonunda nasıl çocuk olduğunu. | spirit=ruh
+"There is much that is heavy for the strong spirit that would bear burdens. | "Yük taşımak isteyen güçlü ruh için ağır olan çok şey vardır. | bear burdens=yük taşımak
+'What is heaviest?' it asks, and kneels down like a camel, wanting to be well loaded. | 'En ağır olan nedir?' diye sorar ve iyice yüklenmek için deve gibi diz çöker. | kneels down=diz çöker; loaded=yüklenmiş
+To humble oneself, to love those who despise us, to follow truth even when it makes us lonely: all these the camel takes upon itself. | Alçalmak, bizi hor görenleri sevmek, bizi yalnız bıraksa bile hakikatin peşinden gitmek: Deve bunların hepsini sırtlanır. | humble oneself=alçalmak; despise=hor görmek; takes upon itself=üstlenir
+And like the loaded camel it hurries into the desert. | Ve yüklü deve gibi çöle doğru aceleyle yol alır.
+
+"In the loneliest desert the second change occurs: here the spirit becomes a lion. | "En ıssız çölde ikinci dönüşüm olur: Ruh burada aslana dönüşür. | occurs=gerçekleşir
+It wants to capture freedom and be lord in its own desert. | Özgürlüğü ele geçirmek, kendi çölünde efendi olmak ister. | capture=ele geçirmek; lord=efendi
+It seeks its last master, a great dragon, and the dragon is called 'Thou shalt.' | Son efendisini, büyük bir ejderhayı arar; ejderhanın adı 'Yapmalısın'dır. | thou shalt=yapmalısın (eski dil)
+But the spirit of the lion says, 'I will.' | Aslanın ruhu ise 'İstiyorum' der.
+Why is the lion needed? To create new values, even the lion cannot yet do that. | Aslan neden gereklidir? Yeni değerler yaratmak: Bunu aslan bile henüz yapamaz.
+But to create for itself freedom for new creating, that the lion's strength can do. | Ama yeni yaratışlar için kendine özgürlük yaratmak: Bunu aslanın gücü başarır.
+
+"But tell me, what can the child do that even the lion could not? Why must the lion still become a child? | "Peki söyleyin, aslanın bile yapamadığı neyi çocuk yapabilir? Aslan neden bir de çocuk olmalıdır?
+The child is innocence and forgetting, a new beginning, a game, a wheel rolling by itself, a first movement, a sacred Yes. | Çocuk masumiyet ve unutuştur; yeni bir başlangıç, bir oyun, kendiliğinden dönen bir çark, ilk devinim, kutsal bir Evet'tir. | innocence=masumiyet; by itself=kendiliğinden; sacred=kutsal
+For the game of creating, a sacred Yes is needed: the spirit now wills its own will, and the one who had lost the world wins a world of his own." | Yaratma oyunu için kutsal bir Evet gerekir: Ruh artık kendi istemini ister; dünyayı yitirmiş olan, kendi dünyasını kazanır." | wills=ister, irade eder; of his own=kendine ait
+Thus spoke Zarathustra. | Böyle buyurdu Zerdüşt. | thus=böyle

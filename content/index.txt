@@ -1,4 +1,8 @@
 fisherman.txt
+duckling.txt
 land.txt
+magi.txt
 league.txt
+zarathustra.txt
 drills.txt
+drills2.txt

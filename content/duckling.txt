@@ -1,0 +1,154 @@
+id: duckling
+title: The Ugly Duckling
+tr: Çirkin Ördek Yavrusu
+level: A2
+author: H. C. Andersen
+kind: Uyarlama
+about: Kardeşlerine benzemeyen bir yavru, herkesin alay ettiği uzun bir yolculuktan sonra kim olduğunu öğrenir.
+---
+## The Big Egg | Büyük Yumurta
+It was a beautiful summer day in the country. | Kırlarda güzel bir yaz günüydü. | in the country=kırsalda
+The corn was yellow, and the grass was green. | Ekinler sarı, otlar yeşildi. | corn=ekin
+Near an old farm, a mother duck was sitting on her nest. | Eski bir çiftliğin yanında anne ördek yuvasında oturuyordu. | sitting on=üstünde oturuyor
+She had been there for many days, and she was very tired. | Günlerdir oradaydı ve çok yorgundu. | had been there=oradaydı
+Nobody came to visit her. | Kimse onu ziyarete gelmiyordu.
+The other ducks liked swimming better than sitting and talking. | Öbür ördekler oturup sohbet etmektense yüzmeyi seviyordu. | better than=-den daha çok
+
+At last, the eggs began to crack, one after another. | Sonunda yumurtalar birbiri ardına çatlamaya başladı. | at last=sonunda; one after another=birbiri ardına; crack=çatlamak
+"Peep, peep," said the little ducklings, and they put their heads out. | "Cik cik," dedi minik yavrular ve başlarını çıkardılar. | put their heads out=başlarını çıkardılar
+"How big the world is!" they cried. | "Dünya ne kadar büyükmüş!" diye bağırdılar. | cried=bağırdı
+"Do you think this is the whole world?" said their mother. | "Bütün dünya bu kadar mı sanıyorsunuz?" dedi anneleri. | the whole world=bütün dünya
+"It goes far beyond the garden, but I have never been so far." | "Bahçenin çok ötesine uzanır ama ben o kadar uzağa hiç gitmedim." | far beyond=çok ötesine; have never been=hiç gitmedim
+
+Then she looked at the nest and saw one more egg. | Sonra yuvaya baktı ve bir yumurta daha gördü. | looked at=baktı; one more=bir tane daha
+It was the biggest egg of all. | Hepsinden büyük yumurtaydı. | of all=hepsinin
+"How long will this take?" she said. | "Bu daha ne kadar sürecek?" dedi. | how long=ne kadar süre; take=sürmek
+An old duck came to see her. | Yaşlı bir ördek onu görmeye geldi.
+"That is a turkey's egg," said the old duck. | "O bir hindi yumurtası," dedi yaşlı ördek.
+"Leave it, and teach your other children to swim." | "Bırak onu, öbür çocuklarına yüzmeyi öğret." | teach ... to swim=yüzmeyi öğretmek
+"I have sat so long that I can sit a little longer," said the mother. | "Bu kadar oturdum, biraz daha oturabilirim," dedi anne. | a little longer=biraz daha
+
+Finally, the big egg broke open. | Sonunda büyük yumurta kırılıp açıldı. | broke open=kırılıp açıldı
+"Peep," said the young one, and he climbed out. | "Cik," dedi yavru ve dışarı tırmandı. | climbed out=tırmanarak çıktı
+He was very large and grey, and he was not pretty at all. | Çok iri ve griydi, hiç de güzel değildi. | not ... at all=hiç değil
+The mother looked at him for a long time. | Anne ona uzun uzun baktı. | for a long time=uzun süre; looked at=baktı
+"He doesn't look like the others," she thought. | "Öbürlerine benzemiyor," diye düşündü. | look like=benzemek
+"Is he really a young turkey? We will soon find out." | "Gerçekten hindi yavrusu mu? Yakında anlarız." | find out=öğrenmek
+
+## The Farm Yard | Çiftlik Avlusu
+The next day, the sun was shining on the green leaves. | Ertesi gün güneş yeşil yaprakların üstünde parlıyordu. | the next day=ertesi gün
+The mother duck took her family down to the water. | Anne ördek ailesini suya indirdi. | took ... down to=-e indirdi
+Splash! She jumped in, and the ducklings followed her one by one. | Cup! Suya atladı, yavrular da teker teker peşinden gitti. | jumped in=içine atladı; one by one=teker teker
+The water went over their heads, but they came up again and swam very well. | Su başlarını aştı ama yine yukarı çıktılar ve çok güzel yüzdüler. | came up=yukarı çıktı; went over=aştı
+The ugly grey one swam with them. | Çirkin gri yavru da onlarla yüzüyordu.
+"No, he is not a turkey," said the mother. | "Hayır, hindi değil," dedi anne.
+"See how well he uses his legs! He is my own child." | "Bacaklarını ne güzel kullanıyor, bak! O benim öz çocuğum." | my own=öz, kendi
+
+Then they went into the farm yard. | Sonra çiftlik avlusuna girdiler. | farm yard=çiftlik avlusu
+It was a very noisy place. | Çok gürültülü bir yerdi.
+Hens, ducks, and turkeys were all shouting at once. | Tavuklar, ördekler, hindiler aynı anda bağrışıyordu. | at once=aynı anda
+"Keep close to me," said the mother, "and be polite to the old duck over there." | "Yanımdan ayrılmayın," dedi anne, "şuradaki yaşlı ördeğe de kibar davranın." | keep close to=yanından ayrılmamak; over there=şuradaki; polite to=-e kibar
+The old duck looked at the family carefully. | Yaşlı ördek aileyi dikkatle süzdü. | looked at=baktı
+"Those are pretty children," she said, "all but one." | "Güzel çocuklar," dedi, "biri hariç hepsi." | all but one=biri hariç hepsi
+"He is not handsome," said the mother, "but he is good, and he swims beautifully." | "Yakışıklı değil," dedi anne, "ama iyi huylu ve çok güzel yüzüyor."
+
+But the others in the yard were not so kind. | Ama avludaki diğerleri o kadar iyi kalpli değildi. | not so=o kadar değil
+"Look at that big thing!" they laughed. | "Şu koca şeye bak!" diye güldüler. | look at=bak
+A turkey ran at him until his face was red. | Bir hindi yüzü kızarana kadar üstüne koştu. | ran at=üstüne koştu
+The ducks bit him, the hens pecked him, and a girl kicked him with her foot. | Ördekler onu ısırdı, tavuklar gagaladı, bir kız da ayağıyla tekmeledi.
+Even his brothers and sisters were unkind to him. | Kardeşleri bile ona kötü davrandı. | unkind to=-e kötü davranan
+"I wish the cat would take you!" they said. | "Keşke kedi seni kapsa!" dediler. | i wish=keşke
+At last, his mother said, "I wish you were far away." | Sonunda annesi bile, "Keşke uzaklarda olsaydın," dedi. | far away=uzaklarda; i wish=keşke
+That evening, the duckling flew over the fence and ran away. | O akşam yavru çitin üstünden uçup kaçtı. | ran away=kaçtı; flew over=üstünden uçtu
+
+## Alone | Yapayalnız
+The little birds in the bushes flew up in fear. | Çalılardaki küçük kuşlar korkuyla havalandı. | in fear=korkuyla; flew up=havalandı
+"That is because I am so ugly," thought the duckling. | "Çok çirkin olduğum için," diye düşündü yavru. | that is because=bunun nedeni
+He closed his eyes, but he kept running. | Gözlerini kapadı ama koşmayı bırakmadı. | kept running=koşmaya devam etti
+At night, he reached a wide marsh where wild ducks lived. | Gece, yaban ördeklerinin yaşadığı geniş bir bataklığa vardı. | at night=geceleyin
+He was too tired to go any farther. | Daha fazla gidemeyecek kadar yorgundu. | too tired to=-emeyecek kadar yorgun; any farther=daha uzağa
+In the morning, the wild ducks looked at their new friend. | Sabah yaban ördekleri yeni arkadaşlarına baktılar. | looked at=baktı
+"What kind of bird are you?" they asked. | "Sen ne tür bir kuşsun?" diye sordular. | what kind of=ne tür
+"You are terribly ugly, but that does not matter to us." | "Korkunç çirkinsin ama bizim için önemi yok." | does not matter=önemli değil
+
+The duckling only wanted to lie in the reeds and drink some water. | Yavru yalnızca sazların arasında yatıp biraz su içmek istiyordu.
+Two days later, he heard a loud bang. | İki gün sonra büyük bir patlama sesi duydu. | two days later=iki gün sonra
+Hunters were all around the marsh. | Bataklığın her yanı avcılarla doluydu. | all around=her yanında
+Blue smoke rose among the dark trees. | Koyu ağaçların arasından mavi bir duman yükseldi.
+Suddenly, a big dog came through the reeds. | Birden sazların arasından iri bir köpek çıktı. | came through=arasından çıktı
+Its tongue hung out of its mouth, and its eyes were terrible. | Dili ağzından sarkıyordu, gözleri korkunçtu. | hung out of=-den sarkıyordu
+It put its nose close to the duckling, showed its sharp teeth, and went away. | Burnunu yavruya yaklaştırdı, sivri dişlerini gösterdi ve çekip gitti. | went away=uzaklaştı; close to=yakınına
+"I am so ugly that even a dog does not want to bite me," said the duckling. | "O kadar çirkinim ki köpek bile beni ısırmak istemiyor," dedi yavru. | so ugly that=o kadar çirkin ki
+
+He lay very still until the noise stopped. | Gürültü dinene kadar kıpırdamadan yattı. | very still=hiç kıpırdamadan
+Then he ran and ran over the fields. | Sonra tarlaların üstünden koştu da koştu. | ran and ran=koştu da koştu
+The wind was so strong that he could hardly move. | Rüzgâr o kadar sertti ki güçlükle ilerliyordu. | so strong that=o kadar güçlü ki; hardly=güçlükle
+
+## The Old Woman's House | Yaşlı Kadının Evi
+Towards evening, he came to a poor little cottage. | Akşama doğru yoksul, küçük bir kulübeye vardı. | towards evening=akşama doğru; came to=vardı
+The door was broken, so he could slip inside. | Kapı bozuktu, içeri süzülebildi. | slip inside=içeri süzülmek
+An old woman lived there with her cat and her hen. | Orada yaşlı bir kadın, kedisi ve tavuğuyla yaşıyordu.
+The cat could purr, and the hen could lay eggs. | Kedi mırlayabiliyor, tavuk da yumurtlayabiliyordu. | lay eggs=yumurtlamak
+"Can you lay eggs?" asked the hen. | "Yumurtlayabilir misin?" diye sordu tavuk.
+"No," said the duckling. | "Hayır," dedi yavru.
+"Can you purr?" asked the cat. | "Mırlayabilir misin?" diye sordu kedi.
+"No," said the duckling again. | "Hayır," dedi yavru yine.
+"Then you should be quiet when clever people are talking," said the cat. | "O hâlde akıllılar konuşurken susmalısın," dedi kedi.
+
+The duckling sat in a corner and felt very sad. | Yavru bir köşeye oturdu, içi çok sıkıldı. | felt very sad=çok üzüldü
+He began to think of the fresh air and the sunshine. | Temiz havayı ve güneşi düşünmeye başladı. | think of=düşünmek
+He wanted to swim again, and at last he told the hen. | Yeniden yüzmek istiyordu, sonunda tavuğa söyledi.
+"What a silly idea!" said the hen. | "Ne saçma fikir!" dedi tavuk. | what a silly idea=ne saçma fikir
+"It is so lovely to swim," said the duckling. "The water closes over your head, and you dive to the bottom." | "Yüzmek öyle güzel ki," dedi yavru. "Su başının üstünde kapanır, dibe dalarsın." | closes over=üstünde kapanır; dive to the bottom=dibe dalmak
+"You have gone mad," said the hen. "Learn to lay eggs!" | "Sen delirmişsin," dedi tavuk. "Yumurtlamayı öğren!" | gone mad=delirmiş
+"You don't understand me," said the duckling. | "Beni anlamıyorsunuz," dedi yavru.
+"I think I will go out into the wide world." | "Sanırım geniş dünyaya açılacağım." | go out into=-e açılmak; wide world=geniş dünya
+"Yes, go," said the hen, and the duckling went. | "Git bakalım," dedi tavuk, yavru da gitti.
+
+## The Long Winter | Uzun Kış
+Autumn came, and the leaves turned yellow and brown. | Sonbahar geldi, yapraklar sarardı ve kahverengiye döndü. | turned yellow=sarardı
+The clouds were heavy, and the air was very cold. | Bulutlar ağırdı, hava çok soğuktu.
+One evening, a flock of large white birds flew out of the bushes. | Bir akşam büyük, beyaz bir kuş sürüsü çalılardan havalandı. | a flock of=bir ... sürüsü; flew out of=-den uçup çıktı
+The duckling had never seen anything so beautiful. | Yavru ömründe bu kadar güzel bir şey görmemişti. | had never seen=hiç görmemişti
+They had long, soft necks and shining wings. | Uzun, yumuşak boyunları ve parlak kanatları vardı.
+They gave a strange cry and flew to warm countries. | Tuhaf bir çığlık atıp sıcak ülkelere uçtular. | gave a strange cry=tuhaf bir çığlık attı
+The duckling turned round and round in the water. | Yavru suda döne döne yüzdü. | round and round=döne döne
+He did not know their name, but he loved them. | Adlarını bilmiyordu ama onları sevmişti.
+
+The winter grew colder and colder. | Kış gitgide soğudu. | colder and colder=gitgide daha soğuk
+The duckling had to swim all the time so that the water would not freeze. | Su donmasın diye yavru durmadan yüzmek zorunda kaldı. | had to=zorunda kaldı; all the time=durmadan; so that=-sin diye
+Every night, the open space became smaller. | Her gece açık kalan su biraz daha daraldı.
+At last he was so tired that he could not move, and he froze fast in the ice. | Sonunda o kadar yoruldu ki kıpırdayamadı ve buza saplanıp kaldı. | froze fast=donup saplandı; so tired that=o kadar yorgun ki
+Early the next morning, a farmer passed by and saw him. | Ertesi sabah erkenden yoldan geçen bir çiftçi onu gördü. | passed by=yanından geçti
+He broke the ice with his wooden shoe and carried the bird home. | Tahta pabucuyla buzu kırıp kuşu evine götürdü. | carried ... home=eve götürdü
+In the warm room, the duckling opened his eyes. | Sıcak odada yavru gözlerini açtı.
+The children wanted to play with him, but he thought they wanted to hurt him. | Çocuklar onunla oynamak istedi ama o canını yakacaklar sandı. | play with=ile oynamak
+He flew into the milk, then into the butter, and the woman screamed. | Önce sütün, sonra tereyağının içine daldı; kadın çığlık attı. | flew into=içine daldı
+Luckily the door was open, and he escaped into the snow. | Neyse ki kapı açıktı, karların içine kaçtı. | escaped into=-e kaçtı
+
+## The Swan | Kuğu
+It would be too sad to tell you all his troubles during that winter. | O kış çektiklerinin hepsini anlatmak fazla acıklı olurdu. | it would be=olurdu; troubles=dertler; too sad to=anlatılamayacak kadar acıklı
+He was lying in the marsh when the sun began to feel warm again. | Güneş yeniden ısıtmaya başladığında bataklıkta yatıyordu. | feel warm=ısıtmak
+Spring had come, and the birds were singing. | İlkbahar gelmişti, kuşlar ötüyordu. | had come=gelmişti
+He lifted his wings, and they were stronger than before. | Kanatlarını kaldırdı; eskisinden güçlüydüler. | stronger than before=eskisinden güçlü
+They carried him quickly to a large garden with apple trees and a quiet lake. | Onu çabucak elma ağaçlı, sakin gölü olan büyük bir bahçeye götürdüler.
+Three beautiful white swans came across the water. | Suyun üstünden üç güzel beyaz kuğu geldi. | came across=üstünden geldi
+The duckling remembered them and felt strangely unhappy. | Yavru onları hatırladı ve içine tuhaf bir hüzün çöktü. | strangely=tuhaf biçimde
+"I will fly to them," he said. "They may kill me because I am so ugly. | "Yanlarına gideceğim," dedi. "Çirkinim diye beni öldürebilirler.
+But it is better than being bitten by ducks and pecked by hens." | Ama ördeklerce ısırılıp tavuklarca gagalanmaktan iyidir." | better than=-den iyi
+
+He flew into the water and swam towards them. | Suya konup onlara doğru yüzdü. | swam towards=-e doğru yüzdü
+The swans saw him and came quickly. | Kuğular onu görüp hızla geldiler.
+"Kill me," said the poor bird, and he bent his head down. | "Öldürün beni," dedi zavallı kuş ve başını eğdi. | bent ... down=eğdi
+But what did he see in the clear water? | Peki berrak suda ne gördü? | clear water=berrak su
+He saw himself, and he was no longer a dark, grey, ugly bird. | Kendini gördü; artık koyu gri, çirkin bir kuş değildi. | no longer=artık değil
+He was a swan! | O bir kuğuydu!
+It does not matter if you are born in a duck yard, when you come from a swan's egg. | Kuğu yumurtasından çıktıysan ördek avlusunda doğmuş olman fark etmez. | does not matter=fark etmez; come from=-den çıkmak
+
+The other swans swam round him and touched him with their beaks. | Öbür kuğular çevresinde yüzüp gagalarıyla ona dokundu. | swam round=çevresinde yüzdü
+Some children ran into the garden with bread. | Birkaç çocuk ellerinde ekmekle bahçeye koştu. | ran into=-e koştu
+"There is a new one!" cried the youngest. | "Yeni bir tane var!" diye bağırdı en küçüğü. | there is=var; a new one=yeni bir tane
+"The new one is the most beautiful of all," they said. | "Yeni gelen hepsinden güzel," dediler. | the most beautiful of all=hepsinden güzel
+The young swan was shy and hid his head under his wing. | Genç kuğu utanıp başını kanadının altına sakladı.
+He was very happy, but he was not proud, because a good heart is never proud. | Çok mutluydu ama kibirlenmedi, çünkü iyi bir kalp asla kibirlenmez.
+"I never dreamed of so much happiness when I was the ugly duckling," he thought. | "Çirkin ördek yavrusuyken bu kadar mutluluğu hayal bile etmezdim," diye düşündü. | dreamed of=hayal etti; so much=bu kadar çok

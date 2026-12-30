@@ -1286,3 +1286,293 @@ b=B harfi
 closer=daha yakın
 older=daha büyük, daha eski
 busiest=en işlek
+admired=hayran olunan, hayranlık duydu
+admitted=kabul etti, itiraf etti
+advice=öğüt, tavsiye
+air=hava
+alive=canlı, hayatta
+alone=yalnız, tek başına
+anger=öfke
+ape=maymun
+ashes=küller
+attract=çekmek, cezbetmek
+august=ağustos
+baby=bebek
+bang=patlama sesi
+bark=havlamak
+beak=gaga
+beast=hayvan, canavar
+being=varlık
+believer=inanan
+beside=yanında
+between=arasında
+bit=parça, biraz; ısırdı
+bite=ısırmak
+bitten=ısırılmış
+bless=kutsamak
+blink=göz kırpmak
+born=doğmuş
+boy=erkek çocuk
+brain=beyin
+bridge=köprü
+brown=kahverengi
+bush=çalı
+butcher=kasap
+calm=sakin
+camel=deve
+carefully=dikkatle
+cat=kedi
+cave=mağara
+cent=sent
+chain=zincir, kordon
+chop=pirzola
+chorus=koro
+church=kilise
+climbed=tırmandı
+cloud=bulut
+clown=soytarı, palyaço
+comb=tarak
+company=şirket; topluluk
+contemptible=aşağılık
+corpse=ceset
+cost=mal olmak; bedel
+cottage=kulübe
+count=saymak
+create=yaratmak
+creation=yaratılış, yaratma
+creator=yaratıcı
+cross=karşıya geçmek
+crossing=geçiş
+damage=hasar
+dance=dans etmek; dans
+dancer=dansçı, cambaz
+danger=tehlike
+dangerous=tehlikeli
+darling=sevgilim
+decision=karar
+dell=Della'nın kısaltması
+depth=derinlik
+descend=inmek
+description=tarif
+desert=çöl
+design=tasarım
+difference=fark
+dog=köpek
+dollar=dolar
+downstairs=aşağıda, alt kat
+drag=sürüklemek
+dragon=ejderha
+duck=ördek
+duckling=ördek yavrusu
+during=sırasında
+eagerly=hevesle
+eagle=kartal
+earplug=kulak tıkacı
+ear=kulak
+eighty-seven=seksen yedi
+electric=elektrikli
+empty=boş
+english=İngilizce
+enjoy=tadını çıkarmak, keyif almak
+event=olay
+everybody=herkes
+exhausted=bitkin
+expensive=pahalı
+expression=ifade
+fast=hızlı; sıkıca
+feeling=duygu
+fence=çit
+fixed=sabitlenmiş
+flew=uçtu
+fly=uçmak; sinek
+folly=budalalık
+freedom=özgürlük
+freeze=donmak
+further=daha fazla, daha ileri
+game=oyun
+generosity=cömertlik
+girl=kız
+glove=eldiven
+goal=hedef, amaç
+grocer=bakkal
+haircut=saç kesimi
+halt=durmak
+handle=ele almak
+handsome=yakışıklı
+hat=şapka
+health=sağlık
+hell=cehennem
+hen=tavuk
+herd=sürü
+herself=kendisi (kadın)
+hid=sakladı
+holy=kutsal
+honey=bal
+horror=dehşet
+hug=kucaklamak
+hunter=avcı
+hurry=acele etmek
+hurt=incitmek, acımak
+ice=buz
+invent=icat etmek
+itself=kendisi (nesne)
+jacket=ceket
+jealous=kıskanç
+jewel=mücevher
+journey=yolculuk
+june=haziran
+kick=tekmelemek
+lame=topal
+lamp=lamba
+lazy=tembel
+leather=deri
+lion=aslan
+lit=yaktı, aydınlattı
+load=yüklemek
+loud=yüksek sesli, gürültülü
+lovely=güzel, hoş
+luckily=neyse ki
+map=harita
+market=pazar
+marsh=bataklık
+master=efendi, usta
+merry=neşeli
+metal=metal, maden
+million=milyon
+mirror=ayna
+movement=hareket
+naughty=yaramaz
+neck=boyun
+nervously=sinirli biçimde
+nest=yuva
+noise=gürültü
+noisy=gürültülü
+normally=normalde
+o=ey
+obey=itaat etmek
+off=uzağa; kapalı
+onto=üzerine
+overcoat=palto
+overcome=aşmak, üstesinden gelmek
+overflow=taşmak
+package=paket
+page=sayfa
+pan=tava
+parent=anne ya da baba
+party=parti
+peck=gagalamak
+peep=cik (kuş sesi); gözetlemek
+perform=gösteri yapmak, icra etmek
+photo=fotoğraf
+plan=plan; planlamak
+platinum=platin
+pleasure=keyif, zevk
+pole=sırık
+practise=alıştırma yapmak, çalışmak
+prayer=dua
+precious=değerli
+pride=gurur
+proud=gururlu
+punishment=ceza
+pure=saf, arı
+purr=mırlamak
+queen=kraliçe
+rare=ender
+reed=saz, kamış
+repair=onarmak
+reply=yanıtlamak; yanıt
+root=kök
+rope=ip
+rose=yükseldi; gül
+rubbish=çöp
+sacred=kutsal
+saint=aziz, ermiş
+schoolboy=okul çocuğu
+seek=aramak
+serious=ciddi
+set=takım; koymak, batmak
+shall=-ecek (resmi)
+shame=utanç
+sharp=keskin, sivri
+shatter=paramparça etmek
+shepherd=çoban
+shoe=ayakkabı
+shy=utangaç
+sing=şarkı söylemek
+snake=yılan
+snow=kar
+sofa=kanepe
+song=şarkı
+sort=ayıklamak; tür
+soul=ruh
+space=boşluk, alan
+spirit=ruh
+stable=ahır
+stair=merdiven basamağı
+star=yıldız
+strap=kayış
+strength=güç
+stretch=germek, uzanmak
+string=ip
+sunshine=güneş ışığı
+superman=üstinsan
+suppose=varsaymak
+surely=elbette, kesinlikle
+swan=kuğu
+tablet=tablet
+team=ekip
+tooth=diş
+terribly=korkunç derecede
+tide=gelgit, akıntı
+tongue=dil
+town=kasaba
+traffic=trafik
+treasure=hazine
+tremble=titremek
+truth=hakikat, gerçek
+turkey=hindi
+ugly=çirkin
+unwisely=akılsızca
+valuable=değerli
+value=değer
+wash=yıkamak
+waste=israf etmek
+waterfall=şelale
+wheel=tekerlek, çark
+wide=geniş
+wing=kanat
+wisdom=bilgelik
+wise=bilge
+wonderful=harika
+wonderfully=harika biçimde
+wrong=yanlış
+beings>being
+born>born
+climbed>climb
+counted, counting>count
+created, creating>create
+dragging>drag
+enjoyed>enjoy
+faster>fast
+fixed>fix
+fix=sabitlemek, dikmek
+hugged>hug
+hunters>hunter
+hurries>hurry
+invented>invent
+kicked>kick
+loaded>load
+pecked>peck
+planning, plans>plan
+practising>practise
+replied>reply
+roots>root
+shattered>shatter
+shepherds>shepherd
+sorts>sort
+stretched>stretch
+teeth>tooth
+thieves>thief
+washed>wash
+wasted>waste
+wisest>wise

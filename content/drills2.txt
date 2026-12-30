@@ -1,0 +1,234 @@
+id: d011
+type: drill
+title: My Room
+tr: Odam
+level: A2
+focus: There is / there are
+note: Bir şeyin var olduğunu söylerken tekil için "there is", çoğul için "there are" kullanılır. Soruda yer değiştirirler: Is there a chair? Olumsuzda: There isn't a chair. There aren't any chairs.
+---
+My room is small, but I like it very much. | Odam küçük ama onu çok seviyorum.
+There is a bed next to the window. | Pencerenin yanında bir yatak var. | there is=var; next to=yanında
+There is a wooden desk in the corner. | Köşede tahta bir masa var. | there is=var
+On the desk, there are two books, a lamp, and an old cup. | Masanın üstünde iki kitap, bir lamba ve eski bir fincan var. | there are=var
+There isn't a television, and I don't want one. | Televizyon yok, istemiyorum da. | there isn't=yok
+Are there any pictures on the wall? | Duvarda resim var mı? | are there=var mı
+Yes, there are three. | Evet, üç tane var. | there are=var
+One is a photo of my parents. | Biri anne babamın fotoğrafı.
+The other two are maps of places I want to see. | Diğer ikisi görmek istediğim yerlerin haritaları. | the other two=diğer ikisi
+
+Under the bed, there is a box. | Yatağın altında bir kutu var. | there is=var
+There are old letters in it. | İçinde eski mektuplar var. | there are=var
+Is there a chair? | Sandalye var mı? | is there=var mı
+Of course there is, but my cat usually sits on it. | Tabii var, ama genellikle kedim oturur. | of course=tabii
+So I sit on the floor, and there is nothing wrong with that. | O yüzden ben yerde otururum, bunda da bir sorun yok. | nothing wrong=sorun yok
+===
+id: d012
+type: drill
+title: Asking the Way
+tr: Yol Sormak
+level: A2
+focus: Yol sormak ve tarif etmek
+note: Kibarca sormak için "Excuse me, how do I get to...?" ya da "Is there a ... near here?" de. Tarif emir kipiyle verilir: Go straight on. Turn left. Take the second street.
+---
+Excuse me, can you help me? | Affedersiniz, bana yardım edebilir misiniz? | excuse me=affedersiniz
+I'm looking for the train station. | Tren istasyonunu arıyorum. | looking for=arıyorum; train station=tren istasyonu
+Of course. It's not far from here. | Tabii. Buradan uzak değil. | of course=tabii; far from=-den uzak
+Go straight on until you see a big church. | Büyük bir kilise görene kadar dümdüz gidin. | go straight on=dümdüz git
+Then turn left at the corner. | Sonra köşeden sola dönün. | turn left=sola dön
+Take the second street on the right. | Sağdaki ikinci sokağa girin. | on the right=sağdaki
+The station is opposite the post office. | İstasyon postanenin karşısında. | opposite=karşısında; post office=postane
+You can't miss it. | Kaçırmanız imkânsız. | can't miss=kaçırmak imkânsız
+
+How long does it take on foot? | Yürüyerek ne kadar sürer? | how long does it take=ne kadar sürer; on foot=yürüyerek
+About ten minutes. | On dakika kadar.
+Is there a bus? | Otobüs var mı? | is there=var mı
+Yes, but the bus is slower than your legs today. | Var ama bugün otobüs sizin bacaklarınızdan yavaş. | slower than=-den yavaş
+There is a lot of traffic. | Trafik çok yoğun. | a lot of=çok
+Thank you very much. | Çok teşekkür ederim. | thank you=teşekkür ederim
+You're welcome. Have a good trip! | Rica ederim. İyi yolculuklar! | you're welcome=rica ederim; have a good trip=iyi yolculuklar
+===
+id: d013
+type: drill
+title: Right Now
+tr: Şu Anda
+level: A2
+focus: Şimdiki zaman
+note: Tam şu anda olan şeyler için am / is / are + fiil-ing kullanılır: I am reading. Her zaman yapılanlar için geniş zaman kullanılır: I read every day.
+names: Leo
+---
+It's Sunday morning, and everyone is doing something. | Pazar sabahı ve herkes bir şey yapıyor.
+My father is making breakfast. | Babam kahvaltı hazırlıyor.
+He is singing, but he isn't singing very well. | Şarkı söylüyor ama pek iyi söylemiyor.
+My mother is reading the news on her tablet. | Annem tabletinden haberleri okuyor.
+My little brother Leo is looking for his shoe. | Küçük kardeşim Leo ayakkabısını arıyor. | looking for=arıyor
+He looks for it every morning. | Onu her sabah arar. | looks for=arar
+The dog is sleeping on the shoe, but nobody knows that yet. | Köpek ayakkabının üstünde uyuyor ama henüz kimse bilmiyor. | sleeping on=üstünde uyuyor
+
+What am I doing? | Ben ne mi yapıyorum?
+I'm sitting at the table and writing these lines. | Masada oturmuş bu satırları yazıyorum. | at the table=masada
+Normally, I sleep late on Sundays. | Normalde pazarları geç kalkarım. | sleep late=geç kalkmak
+Today I'm not sleeping, because the singing is too loud. | Bugün uyumuyorum, çünkü şarkı çok gürültülü. | too loud=fazla gürültülü
+Are you listening to me, Leo? | Beni dinliyor musun Leo? | listening to=dinliyor
+The dog is waking up. | Köpek uyanıyor. | waking up=uyanıyor
+Now everyone is laughing. | Şimdi herkes gülüyor.
+===
+id: d014
+type: drill
+title: Advice for a Tired Friend
+tr: Yorgun Bir Arkadaşa Öğütler
+level: B1
+focus: Öğüt: should ve ought to
+note: Öğüt verirken "should" + yalın fiil kullanılır: You should rest. Daha yumuşak olsun diye "Maybe you should..." ya da "Why don't you...?" denir. "Had better" daha güçlü bir uyarıdır.
+---
+You look exhausted. You should sit down for a minute. | Bitkin görünüyorsun. Bir dakika oturmalısın. | you look=görünüyorsun; sit down=oturmak
+Have you been sleeping enough lately? | Son zamanlarda yeterince uyuyor musun? | lately=son zamanlarda
+I don't think you should drink another coffee. | Bence bir kahve daha içmemelisin. | another=bir tane daha
+Maybe you should try going to bed an hour earlier. | Belki bir saat erken yatmayı denemelisin. | try going=gitmeyi denemek; an hour earlier=bir saat erken
+You shouldn't take your phone with you. | Telefonunu yanına almamalısın. | take ... with you=yanına almak
+Why don't you read a few pages instead? | Onun yerine neden birkaç sayfa okumuyorsun? | why don't you=neden ... -miyorsun; a few=birkaç; instead=onun yerine
+You ought to talk to your manager, too. | Müdürünle de konuşmalısın. | ought to=-malısın
+Nobody can do the work of three people. | Kimse üç kişilik iş yapamaz.
+
+I know it isn't easy to say no. | Hayır demenin kolay olmadığını biliyorum.
+But you had better learn, before your body says it for you. | Ama öğrensen iyi olur, bedenin senin yerine söylemeden önce. | had better=-sen iyi olur
+If I were you, I would take a short walk now. | Senin yerinde olsam şimdi kısa bir yürüyüş yapardım. | if i were you=senin yerinde olsam; take a ... walk=yürüyüş yapmak
+We don't have to talk. | Konuşmak zorunda değiliz. | don't have to=zorunda değil
+Sometimes the best advice is just some fresh air. | Bazen en iyi öğüt biraz temiz havadır. | fresh air=temiz hava
+===
+id: d015
+type: drill
+title: Before I Arrived
+tr: Ben Varmadan Önce
+level: B1
+focus: Past perfect: geçmişin geçmişi
+note: Geçmişteki bir olaydan daha önce olanı anlatmak için had + fiilin üçüncü hâli kullanılır: When I arrived, the film had started. Film önce başladı, ben sonra vardım.
+names: Nora
+---
+When I arrived at Nora's party, everything had already happened. | Nora'nın partisine vardığımda her şey olup bitmişti. | arrived at=-e vardım; had already happened=çoktan olmuştu
+Someone had eaten the last piece of cake. | Biri son pasta dilimini yemişti. | piece of=dilim
+The music had stopped, and half of the guests had left. | Müzik durmuş, konukların yarısı gitmişti. | half of=yarısı
+Nora had taken off her shoes and fallen asleep on the sofa. | Nora ayakkabılarını çıkarmış, kanepede uyuyakalmıştı. | taken off=çıkarmış; fallen asleep=uyuyakalmış
+I asked what had happened. | Ne olduğunu sordum. | had happened=olmuştu
+Her brother told me that the neighbours had complained twice. | Kardeşi, komşuların iki kez şikâyet ettiğini söyledi.
+The dog had jumped onto the table and knocked over the drinks. | Köpek masaya atlayıp içecekleri devirmişti. | jumped onto=-in üstüne atladı; knocked over=devirmek
+
+I had spent two hours in traffic. | Ben iki saatimi trafikte geçirmiştim. | spent ... in=-de geçirdim
+I had even bought flowers on the way. | Yolda çiçek bile almıştım. | on the way=yolda
+By the time I gave them to her, they had started to die. | Ona verdiğimde solmaya başlamışlardı. | by the time=-diğinde; started to=-meye başladı
+She opened one eye and smiled. | Tek gözünü açıp gülümsedi.
+"You're early," she said. "The next party is in June." | "Erken geldin," dedi. "Gelecek parti haziranda." | the next=gelecek
+I had never felt so late and so early at the same time. | Aynı anda bu kadar geç ve bu kadar erken kaldığımı hiç hissetmemiştim. | at the same time=aynı anda
+===
+id: d016
+type: drill
+title: How Long Have You Been Waiting?
+tr: Ne Kadardır Bekliyorsun?
+level: B1
+focus: Present perfect continuous: -dir ... -yor
+note: Geçmişte başlayıp hâlâ süren işlerde have/has been + fiil-ing kullanılır. Süre için "for" (for two years), başlangıç noktası için "since" (since May) gelir.
+names: Sam, Monday
+---
+How long have you been waiting here? | Ne kadardır burada bekliyorsun? | how long=ne kadar süredir
+I've been standing at this stop for forty minutes. | Kırk dakikadır bu durakta dikiliyorum. | i've been standing=dikiliyorum; for forty minutes=kırk dakikadır
+It has been raining since noon. | Öğleden beri yağmur yağıyor. | has been raining=yağıyor; since noon=öğleden beri
+The old man next to me has been reading the same page all this time. | Yanımdaki yaşlı adam bunca zamandır aynı sayfayı okuyor. | next to=yanımdaki; all this time=bunca zamandır
+Maybe he has been thinking about something else. | Belki başka bir şey düşünüyordur. | thinking about=düşünüyor
+My friend Sam has been learning English for two years. | Arkadaşım Sam iki yıldır İngilizce öğreniyor. | for two years=iki yıldır
+Sam has been living in this city since last Monday. | Sam geçen pazartesiden beri bu şehirde yaşıyor. | since last=geçen ... beri
+
+And what have I been doing? | Peki ben ne yapıyordum?
+I've been counting yellow cars. | Sarı arabaları sayıyordum.
+I've been trying not to look at my watch. | Saatime bakmamaya çalışıyordum. | trying not to=-memeye çalışmak
+I have looked at it twelve times. | On iki kez baktım. | looked at=baktım
+Here comes the bus at last. | İşte sonunda otobüs geliyor. | here comes=işte geliyor; at last=sonunda
+It's the wrong one. | Yanlış otobüs. | the wrong one=yanlış olan
+===
+id: d017
+type: drill
+title: The Job Interview
+tr: İş Görüşmesi
+level: B2
+focus: Resmi ve kibar anlatım
+note: Resmi konuşmada "I would say", "I tend to", "Could you tell me..." gibi yumuşatıcılar kullanılır. Zayıf yanı anlatırken ardından ne yaptığını eklemek iyi izlenim bırakır: ..., so I have started...
+---
+Thank you for taking the time to see me. | Bana zaman ayırdığınız için teşekkür ederim. | thank you for=için teşekkür ederim; taking the time=zaman ayırmak
+To begin with, could you tell us a little about yourself? | Başlangıç olarak, bize biraz kendinizden söz eder misiniz? | to begin with=başlangıç olarak
+I've been working in customer support for about five years. | Yaklaşık beş yıldır müşteri destek alanında çalışıyorum. | customer support=müşteri desteği
+I would say that my main strength is staying calm under pressure. | En güçlü yanım baskı altında sakin kalmak diyebilirim. | i would say=diyebilirim; under pressure=baskı altında
+And is there anything you find difficult? | Peki zorlandığınız bir şey var mı?
+I tend to take on too much, so I have started saying what I cannot do. | Gereğinden fazla iş üstlenme eğilimim var; bu yüzden yapamayacaklarımı söylemeye başladım. | tend to=eğiliminde olmak; take on=üstlenmek
+
+What attracted you to this position in particular? | Sizi özellikle bu pozisyona çeken neydi? | in particular=özellikle
+I was impressed by the way your company handles complaints. | Şirketinizin şikâyetleri ele alış biçiminden etkilendim. | impressed by=-den etkilenmiş; the way=biçimi
+Where do you see yourself in a few years' time? | Birkaç yıl sonra kendinizi nerede görüyorsunuz? | a few years=birkaç yıl
+I'd like to be leading a small team, provided that I have earned it. | Hak etmiş olmam koşuluyla küçük bir ekibi yönetiyor olmak isterim. | provided that=koşuluyla
+Is there anything you would like to ask us? | Bize sormak istediğiniz bir şey var mı?
+Yes, I was wondering how you help new people settle in. | Evet, yeni gelenlerin alışmasına nasıl yardımcı olduğunuzu merak ediyordum. | i was wondering=merak ediyordum; settle in=alışmak
+That's a very good question. | Çok iyi bir soru.
+===
+id: d018
+type: drill
+title: Reported Speech
+tr: O Ne Dedi?
+level: B2
+focus: Dolaylı anlatım
+note: Birinin sözünü aktarırken zaman çoğunlukla bir adım geriye gider: "I am tired" → She said she was tired. will → would, can → could. Sorularda düz cümle sırası kullanılır: He asked where I lived.
+names: Friday
+---
+My neighbour stopped me on the stairs yesterday. | Komşum dün beni merdivende durdurdu.
+He said that the lift had been broken for a week. | Asansörün bir haftadır bozuk olduğunu söyledi.
+He told me that someone would come on Friday. | Bana cuma günü birinin geleceğini söyledi.
+Then he asked if I had noticed a strange smell. | Sonra tuhaf bir koku fark edip etmediğimi sordu. | asked if=-ip -mediğini sordu
+I said I hadn't noticed anything. | Hiçbir şey fark etmediğimi söyledim.
+He wanted to know where I had put my rubbish. | Çöpümü nereye koyduğumu öğrenmek istedi. | wanted to know=öğrenmek istedi
+I replied that I always took it out in the morning. | Onu hep sabahları çıkardığımı söyledim. | took it out=dışarı çıkardım
+
+He admitted that he might have been wrong. | Yanılmış olabileceğini kabul etti. | might have been=olabilirdi
+He explained that his nose was not as good as it used to be. | Burnunun eskisi kadar iyi olmadığını anlattı. | not as good as=kadar iyi değil; used to be=eskiden
+He asked me not to tell the others. | Başkalarına söylememi istedi. | asked me not to=-mememi istedi
+I promised that I wouldn't. | Söylemeyeceğime söz verdim.
+Of course, he then told everybody himself. | Tabii sonra herkese kendisi anlattı. | of course=tabii
+By evening, I was being asked about the smell by people I had never met. | Akşama doğru hiç tanımadığım insanlar bana kokuyu soruyordu. | was being asked=bana soruluyordu; by evening=akşama doğru
+===
+id: d019
+type: drill
+title: Wishes and Regrets
+tr: Keşkeler
+level: B2
+focus: Wish ve if only
+note: Şimdiki durumdan yakınırken wish + geçmiş zaman: I wish I had more time. Geçmişteki pişmanlıkta wish + had + üçüncü hâl: I wish I had listened. Başkasının davranışından şikâyette wish + would: I wish you would stop.
+---
+I wish I lived closer to the sea. | Keşke denize daha yakın yaşasam. | i wish=keşke
+I wish I could remember people's names. | Keşke insanların adlarını hatırlayabilsem.
+If only I didn't have to wake up so early! | Ah, bu kadar erken kalkmak zorunda olmasam! | if only=keşke, ah bir; wake up=uyanmak
+I wish I had learned to cook when my grandmother was still alive. | Keşke büyükannem hayattayken yemek yapmayı öğrenseydim.
+I wish I hadn't said what I said last night. | Dün gece o söylediğimi keşke söylemeseydim. | last night=dün gece
+My neighbour wishes I would stop practising the drums. | Komşum davul çalışmayı bırakmamı diliyor.
+I wish my neighbour would buy some earplugs. | Ben de keşke komşum kulak tıkacı alsa diyorum.
+
+Some wishes cost nothing and change nothing. | Kimi dilekler bedavadır ve hiçbir şeyi değiştirmez.
+Others are really plans that we are afraid to make. | Kimileriyse aslında yapmaya korktuğumuz planlardır. | afraid to=-mekten korkan
+I can't have learned my grandmother's recipes from her, but I can still try them. | Büyükannemin tariflerini ondan öğrenmiş olamam ama yine de deneyebilirim.
+I can't live by the sea this year, but I can go there in August. | Bu yıl deniz kıyısında yaşayamam ama ağustosta gidebilirim. | by the sea=deniz kıyısında
+And the drums? I wish I could say I'll stop. | Ya davul? Keşke bırakacağım diyebilsem.
+===
+id: d020
+type: drill
+title: The Paragraph on Sleep
+tr: Uyku Üzerine
+level: B2
+focus: Bağlaçlar: although, whereas, therefore
+note: although / even though "-e rağmen", whereas "oysa" (karşılaştırma), therefore / as a result "bu yüzden", moreover "üstelik" demektir. despite ve in spite of ardından isim ya da -ing alır.
+---
+Although everybody sleeps, very few people think about why. | Herkes uyuduğu hâlde nedenini düşünen çok azdır. | although=-e rağmen; very few=çok az
+While we rest, the brain is far from idle. | Biz dinlenirken beyin hiç de boş durmaz. | far from=hiç de ... değil; idle=aylak
+It sorts the events of the day, whereas the body repairs itself. | Günün olaylarını ayıklar; beden ise kendini onarır. | whereas=oysa, ise; itself=kendini
+Moreover, what we learn before bed tends to stay with us. | Üstelik yatmadan önce öğrendiklerimiz aklımızda kalma eğilimindedir. | moreover=üstelik; tends to=eğilimindedir; stay with=aklında kalmak
+Therefore, staying up all night before an exam is rarely a good idea. | Bu yüzden sınav öncesi sabahlamak nadiren iyi fikirdir. | therefore=bu yüzden; staying up=uyanık kalmak
+
+Despite knowing this, many of us still do it. | Bunu bilmemize rağmen çoğumuz yine yapar. | despite=-e rağmen
+We treat sleep as if it were wasted time. | Uykuya boşa geçen zamanmış gibi davranırız. | treat ... as if=sanki ... gibi davranmak
+In fact, the opposite is closer to the truth. | Aslında gerçeğe daha yakın olan bunun tersidir. | in fact=aslında; the opposite=tersi
+A tired person not only works more slowly but also makes worse decisions. | Yorgun insan yalnızca yavaş çalışmaz, daha kötü kararlar da verir. | not only ... but also=yalnızca ... değil aynı zamanda
+As a result, an extra hour in bed may save three hours at the desk. | Sonuç olarak yatakta fazladan bir saat, masa başında üç saat kazandırabilir. | as a result=sonuç olarak
+So the next time someone calls you lazy, you may answer that you are working. | Biri sana bir daha tembel derse çalıştığını söyleyebilirsin. | the next time=bir dahaki sefere
