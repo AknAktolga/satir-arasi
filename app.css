@@ -75,7 +75,6 @@ a.btn.main { color: var(--on-deep); }
 .note { border-left: 4px solid var(--saved); padding: 2px 0 2px 14px; margin: 14px 0; }
 .flow { height: calc(100dvh - 290px); min-height: 220px; overflow: auto; margin: 12px 0; padding: 0 2px; border-block: 1px solid var(--rule); position: relative; }
 .flow .text { font-size: calc(var(--size) * 1.25); line-height: 1.7; padding: 24px 0 50vh; }
-.flow.live .w { cursor: default; }
 .flow.live { overflow: hidden; }
 .flow.live .text { padding: 0; will-change: transform; }
 .flow.live .w.saved { box-shadow: none; }

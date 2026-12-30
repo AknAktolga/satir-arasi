@@ -93,7 +93,7 @@ const allSents = ch => ch.paras.flat();
 const tidy = x => (x.match(/"/g) || []).length % 2 ? x.replace(/^"|"$/, '') : x;
 
 /* ---------- Metin ve kelime penceresi ---------- */
-function renderText(ch, d, live) {
+function renderText(ch, d, canTap) {
   const box = h('div', { class: 'text', lang: 'en' });
   let n = 0;
   for (const p of ch.paras) {
@@ -115,9 +115,8 @@ function renderText(ch, d, live) {
   }
   const list = allSents(ch);
   box.addEventListener('click', e => {
-    if (live && live()) return;
     const w = e.target.closest('.w');
-    if (!w) return;
+    if (!w || (canTap && !canTap())) return;
     const se = w.closest('.s');
     openSheet(list[+se.dataset.s], +w.dataset.i, se, d, box);
   });
@@ -163,7 +162,7 @@ function openSheet(s, i, se, d, box) {
       h('button', { class: 'x', 'aria-label': 'Kapat', onclick: closeSheet }, '×')),
     h('p', { class: 'mean' }, r.tr || 'Sözlükte yok'),
     info.length ? h('p', { class: 'soft small' }, info.join(' · ')) : '',
-    h('div', { class: 'row' }, r.name ? '' : add, sayBtn(r.shown, s.en), trBtn),
+    h('div', { class: 'row' }, r.name ? '' : add, d.type === 'drill' ? '' : sayBtn(r.shown, s.en), trBtn),
     tr);
   sheet.hidden = false;
   sheet.scrollTop = 0;
@@ -241,7 +240,7 @@ function pageRead(id, n) {
   };
   return [back('#/story/' + id, d.title), h('h1', { lang: 'en' }, ch.en),
     h('p', { class: 'soft' }, `Bölüm ${i + 1}/${d.chapters.length}`), text,
-    h('div', { class: 'row end' }, h('button', { class: 'btn main', onclick: done }, last ? 'Hikayeyi bitir' : 'Bitirdim, sonraki bölüm'),
+    h('div', { class: 'row end' }, h('button', { class: 'btn main', onclick: done }, last ? 'Hikayeyi bitir' : 'Sonraki bölüm'),
       h('a', { class: 'btn', href: `#/reverse/${id}/${i}` }, 'Bu bölümü tersine çevir'))];
 }
 
@@ -260,7 +259,8 @@ function pageDrill(id) {
   const ch = d.chapters[0];
   let state = 'idle', raf = 0, cd = null, elapsed = 0, lastT = 0, lock = null;
   const flow = h('div', { class: 'flow' });
-  const text = renderText(ch, d, () => state !== 'idle');
+  // Akarken bir kelimeye dokununca metin durur ve anlamı açılır.
+  const text = renderText(ch, d, () => { if (state === 'run') pause(); return state !== 'count'; });
   flow.append(text);
   const count = text.querySelectorAll('.w').length;
   const total = () => count / S.set.wpm * 60000;
@@ -279,9 +279,9 @@ function pageDrill(id) {
     place();
     raf = requestAnimationFrame(step);
   };
-  const run = () => { state = 'run'; label(); awake(true); lastT = performance.now(); cancelAnimationFrame(raf); raf = requestAnimationFrame(step); };
+  const run = () => { closeSheet(); state = 'run'; label(); awake(true); lastT = performance.now(); cancelAnimationFrame(raf); raf = requestAnimationFrame(step); };
   const pause = () => { cancelAnimationFrame(raf); state = 'pause'; label(); awake(false); };
-  const reset = () => { cancelAnimationFrame(raf); clearInterval(cd); flow.querySelectorAll('.count').forEach(x => x.remove()); state = 'idle'; elapsed = 0; flow.classList.remove('live'); text.style.transform = ''; awake(false); label(); };
+  const reset = () => { closeSheet(); cancelAnimationFrame(raf); clearInterval(cd); flow.querySelectorAll('.count').forEach(x => x.remove()); state = 'idle'; elapsed = 0; flow.classList.remove('live'); text.style.transform = ''; awake(false); label(); };
   const finish = () => {
     reset();
     const p = S.drills[id] || { n: 0 };
@@ -414,7 +414,7 @@ function pageSettings() {
   } });
   return [toMenu(), h('h1', null, 'Ayarlar'),
     h('div', { class: 'field' }, 'Görünüm', seg([['dark', 'Koyu'], ['light', 'Açık']], S.set.theme, v => { S.set.theme = v; save(); look(); }, 'Görünüm')),
-    h('div', { class: 'field' }, 'Yazı boyutu', seg([[-2, 'Küçük'], [0, 'Normal'], [3, 'Büyük'], [6, 'Çok büyük']], S.set.size, v => { S.set.size = v; save(); look(); }, 'Yazı boyutu'),
+    h('div', { class: 'field' }, 'Yazı boyutu', seg([[-4, 'Çok küçük'], [-2, 'Küçük'], [0, 'Normal'], [3, 'Büyük'], [6, 'Çok büyük']], S.set.size, v => { S.set.size = v; save(); look(); }, 'Yazı boyutu'),
       h('p', { class: 'text', lang: 'en' }, 'The sea was quiet and very clear.')),
     h('h2', null, 'Kelime telaffuzu'),
     h('p', { class: 'soft' }, 'Kelimeler ve kalıplar tek bir sesle okunur, internet gerekmez. Bu bir insan kaydı değil, bilgisayarın ürettiği bir sestir.'),
