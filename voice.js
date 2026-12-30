@@ -1,8 +1,8 @@
 'use strict';
-/* Kelime telaffuzu. Önce uygulamadaki insan kayıtları çalınır; kaydı olmayan
-   kelimede cihazın kendi İngilizce sesi denenir.
-   audio/index.json: { packs: [dosya], clips: { kelime: [paket, başlangıç, uzunluk] },
-                       alt: { kelime: [[okunduğu kayıt, [cümle parçası]]] }, credits: [[ad, adet, lisanslar]] } */
+/* Kelime ve kalıp telaffuzu. Uygulamadaki hazır sesler çalınır (tek ses: Kokoro "Heart");
+   sesi olmayan metinde cihazın kendi İngilizce sesi denenir.
+   audio/index.json: { packs: [dosya], clips: { metin: [paket, başlangıç, uzunluk] },
+                       alt: { kelime: [[okunacak kayıt, [cümle parçası]]] } } */
 const Voice = { index: null, packs: [], failed: false };
 const synth = window.speechSynthesis;
 const player = new Audio();
@@ -31,10 +31,12 @@ function clipOf(w, sent) {
   for (const [as, bits] of (Object.hasOwn(x.alt, w) ? x.alt[w] : [])) if (sent && bits.some(b => sent.includes(b))) return as ? x.clips[as] || null : null;
   return Object.hasOwn(x.clips, w) ? x.clips[w] : null;
 }
-/* Kalıpta kelimeler sırayla çalınır; biri eksikse hepsi cihaz sesine bırakılır. */
+/* Kalıbın kendi kaydı varsa tek parça çalınır; yoksa kelimeler sırayla. */
 function clipsFor(text, sent) {
-  const ws = Core.tokens(text).flatMap(t => t.n.split('-'));
-  const cs = ws.map(w => clipOf(w, sent));
+  const ws = Core.tokens(text).map(t => t.n);
+  const whole = ws.length ? clipOf(ws.join(' '), sent) : null;
+  if (whole) return [whole];
+  const cs = ws.flatMap(w => w.split('-')).map(w => clipOf(w, sent));
   return cs.length && cs.every(Boolean) ? cs : null;
 }
 function say(text, sent) {
@@ -60,7 +62,7 @@ function say(text, sent) {
   play(0);
 }
 function sayDevice(text, run) {
-  const none = 'Bu kelimenin kaydı yok, cihazının sesi de çalışmadı.';
+  const none = 'Bu kelimenin sesi yok, cihazının sesi de çalışmadı.';
   if (!synth) { toast(none); return; }
   const u = new SpeechSynthesisUtterance(text.replace(/\s*\.\.\.\s*/g, ', '));
   u.lang = 'en-US'; u.rate = 0.85;
