@@ -24,15 +24,17 @@ function toast(msg, label, fn) {
 
 /* ---------- Kayıtlar ---------- */
 const KEY = 'satirarasi';
-const SPEEDS = [120, 160, 200, 240];
-const blank = () => ({ v: 1, cards: {}, read: {}, pos: {}, drills: {}, set: { theme: 'auto', size: 0, wpm: SPEEDS[0], showTr: false, quiz: 'mix' } });
+const SPEEDS = [90, 120, 150, 180, 240];
+const SPEED_NAMES = ['Yavaş', 'Normal', 'Akıcı', 'Hızlı', 'Çok hızlı'];
+const blank = () => ({ v: 1, cards: {}, read: {}, pos: {}, drills: {}, set: { theme: 'dark', size: 0, wpm: 120, showTr: false, quiz: 'mix' } });
 function load() {
   const b = blank();
   try {
     const o = JSON.parse(localStorage.getItem(KEY));
     if (o && o.v === 1) {
       const set = { ...b.set, ...o.set };
-      if (!SPEEDS.includes(set.wpm)) set.wpm = SPEEDS[0];
+      if (!SPEEDS.includes(set.wpm)) set.wpm = 120;
+      if (set.theme !== 'light') set.theme = 'dark';
       return { ...b, ...o, set };
     }
   } catch (e) { /* bozuk kayıt: boş başla */ }
@@ -192,8 +194,10 @@ function filtered(docs, kind, draw) {
 }
 const isRead = (d, i) => !!S.read[d.id + '/' + i];
 
+const toMenu = () => back('#/', 'Menü');
+
 function pageStories() {
-  return [h('h1', null, 'Hikayeler'),
+  return [toMenu(), h('h1', null, 'Hikayeler'),
     h('p', { class: 'soft' }, 'Bir kelimeye dokun, o cümledeki anlamını gör.'),
     ...filtered(stories(), 'story', d => {
       const n = d.chapters.filter((_, i) => isRead(d, i)).length;
@@ -208,7 +212,7 @@ function pageStory(id) {
   const next = d.chapters.findIndex((_, i) => !isRead(d, i));
   const go = S.pos[id] ? S.pos[id].ch : Math.max(0, next);
   const words = d.chapters.reduce((a, c) => a + allSents(c).reduce((x, s) => x + Core.tokens(s.en).length, 0), 0);
-  return [back('#/', 'Hikayeler'), h('h1', { lang: 'en' }, d.title),
+  return [back('#/stories', 'Hikayeler'), h('h1', { lang: 'en' }, d.title),
     h('p', { class: 'soft' }, `${d.tr} · ${d.author} · ${d.kind} · ${d.level} · ${words.toLocaleString('tr')} kelime`),
     h('p', null, d.about),
     h('a', { class: 'btn main', href: `#/read/${id}/${go}` }, S.pos[id] ? 'Kaldığın yerden devam et' : 'Okumaya başla'),
@@ -242,7 +246,7 @@ function pageRead(id, n) {
 }
 
 function pageDrills() {
-  return [h('h1', null, 'Akan metinler'),
+  return [toMenu(), h('h1', null, 'Akan metinler'),
     h('p', { class: 'soft' }, 'Metin senin hızında akar, sen sesli okursun. Her metin tek bir konuyu öğretir.'),
     ...filtered(drills(), 'drill', d => {
       const p = S.drills[d.id];
@@ -304,7 +308,7 @@ function pageDrill(id) {
   return [back('#/drills', 'Akan metinler'), h('h1', { lang: 'en' }, d.title),
     h('div', { class: 'note lesson' }, h('strong', null, d.focus), h('br'), d.note),
     h('div', { class: 'small soft speeds' }, 'Hız: dakikada kelime'),
-    seg(SPEEDS.map(v => [v, v]), S.set.wpm, v => {
+    seg(SPEEDS.map((v, i) => [v, [h('span', null, SPEED_NAMES[i]), h('small', null, v)]]), S.set.wpm, v => {
       const part = state === 'run' || state === 'pause' ? elapsed / total() : 0;
       S.set.wpm = v; save(); elapsed = part * total();
     }, 'Hız'),
@@ -361,8 +365,8 @@ function pageWords() {
     }));
   };
   fill('');
-  if (!all.length) return [h('h1', null, 'Kelimelerim'), h('p', null, 'Listen boş. Bir hikaye aç, bilmediğin kelimeye dokun ve "Listeme ekle"ye bas.'), h('a', { class: 'btn main', href: '#/' }, 'Hikayelere git')];
-  return [h('h1', null, 'Kelimelerim'),
+  if (!all.length) return [toMenu(), h('h1', null, 'Kelimelerim'), h('p', null, 'Listen boş. Bir hikaye aç, bilmediğin kelimeye dokun ve "Listeme ekle"ye bas.'), h('a', { class: 'btn main', href: '#/stories' }, 'Hikayelere git')];
+  return [toMenu(), h('h1', null, 'Kelimelerim'),
     h('p', null, n ? `Bugün tekrar edilecek ${n} kart var.` : 'Bugünkü tekrarlar bitti. Kartlar zamanı gelince yeniden çıkacak.'),
     n ? h('a', { class: 'btn main', href: '#/study' }, 'Çalışmaya başla') : h('a', { class: 'btn', href: '#/practice' }, 'Yine de alıştırma yap'),
     h('label', { class: 'field' }, `Listemde ara (${all.length})`, h('input', { type: 'search', autocomplete: 'off', oninput: e => fill(e.target.value.trim()) })), ul];
@@ -408,8 +412,8 @@ function pageSettings() {
     catch (err) { toast('Bu dosya okunamadı. Uygulamanın verdiği yedek dosyasını seç.'); }
     e.target.value = '';
   } });
-  return [h('h1', null, 'Ayarlar'),
-    h('div', { class: 'field' }, 'Görünüm', seg([['auto', 'Cihaza uy'], ['light', 'Açık'], ['dark', 'Koyu']], S.set.theme, v => { S.set.theme = v; save(); look(); }, 'Görünüm')),
+  return [toMenu(), h('h1', null, 'Ayarlar'),
+    h('div', { class: 'field' }, 'Görünüm', seg([['dark', 'Koyu'], ['light', 'Açık']], S.set.theme, v => { S.set.theme = v; save(); look(); }, 'Görünüm')),
     h('div', { class: 'field' }, 'Yazı boyutu', seg([[-2, 'Küçük'], [0, 'Normal'], [3, 'Büyük'], [6, 'Çok büyük']], S.set.size, v => { S.set.size = v; save(); look(); }, 'Yazı boyutu'),
       h('p', { class: 'text', lang: 'en' }, 'The sea was quiet and very clear.')),
     h('h2', null, 'Kelime telaffuzu'),
@@ -424,26 +428,46 @@ function pageSettings() {
 
 /* ---------- Gezinme ---------- */
 function look() {
-  const dark = S.set.theme === 'dark' || (S.set.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
-  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  const theme = S.set.theme === 'light' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = theme;
+  document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#f3f5f5' : '#121416';
   const base = innerWidth >= 760 ? 22 : 20;
   document.documentElement.style.setProperty('--size', base + S.set.size + 'px');
 }
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', look);
 addEventListener('resize', look);
-const TABS = [['#/', 'Hikayeler', ['', 'story', 'read']], ['#/drills', 'Akan metin', ['drills', 'drill', 'reverse']], ['#/words', 'Kelimeler', ['words', 'study', 'practice']], ['#/settings', 'Ayarlar', ['settings']]];
-const parts = () => location.hash.replace(/^#\/?/, '').split('/');
-function nav() {
-  const cur = parts()[0], n = due().length;
-  $('#nav').replaceChildren(...TABS.map(([href, t, keys]) => h('a', { href, 'aria-current': keys.includes(cur) ? 'page' : null }, h('span', null, t, href === '#/words' && n ? h('b', null, ' ' + n) : ''))));
+
+/* ---------- Giriş menüsü ---------- */
+const ICONS = {
+  stories: '<path d="M3 5.5C6 4 9 4 12 6c3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5zM12 6v13.5"/>',
+  drills: '<path d="M4 6h16M4 11h11M4 16h10M19 12v8m-2.5-2.5L19 20l2.5-2.5"/>',
+  words: '<path d="M7 4h10a1 1 0 011 1v15l-6-4-6 4V5a1 1 0 011-1z"/>',
+  settings: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'
+};
+const dueText = () => { const n = due().length; return n ? `${n} tekrar bekliyor` : 'Tekrar et'; };
+function tile(route, title, sub, id) {
+  const box = h('span');
+  box.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[route]}</svg>`;
+  return h('a', { class: 'tile', href: '#/' + route }, box.firstChild, h('span', null, title, h('small', { id }, sub)));
 }
-const ROUTES = { '': pageStories, story: pageStory, read: pageRead, drills: pageDrills, drill: pageDrill, reverse: pageReverse, words: pageWords, study: () => pageStudy(false), practice: () => pageStudy(true), settings: pageSettings };
+function pageMenu() {
+  return [h('h1', { class: 'brand' }, 'Satır ', h('span', null, 'Arası')),
+    h('p', { class: 'soft' }, 'Ne çalışmak istiyorsun?'),
+    h('nav', { class: 'menu', 'aria-label': 'Bölümler' },
+      tile('stories', 'Hikayeler', 'Oku, anla'),
+      tile('drills', 'Akan Metin', 'Sesli oku'),
+      tile('words', 'Kelimelerim', dueText(), 'due'),
+      tile('settings', 'Ayarlar', 'Görünüm, yedek'))];
+}
+/* Kart sayısı değişince menüdeki yazıyı tazeler. */
+function nav() { const el = $('#due'); if (el) el.textContent = dueText(); }
+const parts = () => location.hash.replace(/^#\/?/, '').split('/');
+const ROUTES = { '': pageMenu, stories: pageStories, story: pageStory, read: pageRead, drills: pageDrills, drill: pageDrill, reverse: pageReverse, words: pageWords, study: () => pageStudy(false), practice: () => pageStudy(true), settings: pageSettings };
 function route() {
   if (cleanup) { cleanup(); cleanup = null; }
   hush(); closeSheet();
   const [p, ...a] = parts();
   scrollTo(0, 0);
-  view.replaceChildren(...(ROUTES[p] || pageStories)(...a).filter(Boolean));
+  view.replaceChildren(...(ROUTES[p] || pageMenu)(...a).filter(Boolean));
   nav();
 }
 addEventListener('hashchange', route);

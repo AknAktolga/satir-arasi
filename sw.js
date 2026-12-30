@@ -1,4 +1,4 @@
-const CACHE = 'satirarasi-8f879c3d4d5f';
+const CACHE = 'satirarasi-12cb6a27c15c';
 const FILES = ['./', 'app.css', 'app.js', 'audio/1092cb2d20df.bin', 'audio/645fb12db0d9.bin', 'audio/b862decc9c47.bin', 'audio/c24c68810da8.bin', 'audio/index.json', 'content/dict.txt', 'content/drills.txt', 'content/fisherman.txt', 'content/index.txt', 'content/land.txt', 'content/league.txt', 'core.js', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'index.html', 'manifest.webmanifest', 'quiz.js', 'voice.js'];
 // Sound packs are named after their content, so an update reuses the copy already on the device.
 const isPack = f => f.endsWith('.bin');
